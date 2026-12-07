@@ -92,7 +92,7 @@
   <div class="inner">
     <span class="pill" style="margin-inline:auto"><span class="dot"></span> 100% on-device · no upload</span>
     <h1 class="mt-1">The <span class="grad-text">Edge Lab</span>.</h1>
-    <p class="lead">Four live tools — micro-audit, matrix vision, sensor node and Edge Forge — running on <em>this</em> device, computed in your browser. No simulation. This is the honest, evidence-first lens Ionity brings to infrastructure — pointed, for a moment, at you.</p>
+    <p class="lead">Five live tools — micro-audit, PdM watch, matrix vision, sensor node and Edge Forge — running on <em>this</em> device, computed in your browser. No simulation. This is the honest, evidence-first lens Ionity brings to infrastructure — pointed, for a moment, at you.</p>
   </div>
 </section>
 <section class="wrap" id="edge" data-act="Run scan">
@@ -111,6 +111,39 @@
     <h3>What it actually measures</h3>
     <p class="mt-1">Real browser APIs and live in-browser measurements — GPU &amp; renderer, CPU threads, device memory, a compute benchmark, display refresh sampled from frame timing, measured network round-trips and throughput, battery and storage.</p>
     <p class="note mt-2">Privacy by design: nothing is transmitted. The scan reads only what your browser already exposes and times work locally. This is the honest version of a “scan” — no fabricated radar, no fake device list.</p>
+  </div>
+</div></section>
+<hr class="divider wrap">
+<section class="wrap" id="pdm" data-act="PdM Watch">
+  <div class="section-head reveal"><span class="kicker">predictive maintenance</span><h2>Catch the fault <span class="grad-text">before the breakdown</span></h2><p>The detector an Ionity PdM node runs in the field, pointed at <em>this</em> device. It learns a normal signature from a real sensor, then flags drift the moment the signal leaves it.</p></div>
+<style>
+.pd-fig{position:relative;height:220px;background:#04050a;border:1px solid var(--line);border-radius:var(--radius-s);overflow:hidden}
+.pd-fig canvas{position:absolute;inset:0;width:100%;height:100%}
+.pd-ctrl{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1rem}
+#pdm .metric .v{white-space:nowrap}
+</style>
+<div class="feature split reveal">
+  <div class="hud">
+    <div class="hud-head"><span class="t">ionity · pdm watch</span><span class="pill live"><span class="dot"></span> <span id="pdStatus" data-kind="idle">DORMANT</span></span></div>
+    <div class="pd-fig"><canvas id="pdCanvas" role="img" aria-label="Live signal trace against the learned normal band"></canvas></div>
+    <div class="metric-grid mt-2" style="grid-template-columns:repeat(2,1fr)">
+      <div class="metric"><div class="k">SIGNAL LEVEL</div><div class="v live" id="pdLevel">—</div></div>
+      <div class="metric"><div class="k">ANOMALY SCORE</div><div class="v live" id="pdScore">—</div></div>
+      <div class="metric"><div class="k">MACHINE HEALTH</div><div class="bar"><i id="pdHealthBar"></i></div><div class="v" id="pdHealth">—</div></div>
+      <div class="metric"><div class="k">SOURCE</div><div class="v" id="pdSource">—</div></div>
+    </div>
+    <div class="pd-ctrl">
+      <button class="btn btn-primary" id="pdStart">Start PdM watch</button>
+      <button class="btn btn-ghost" id="pdRelearn" hidden>Relearn baseline</button>
+      <button class="btn btn-ghost" id="pdSrc" hidden>Use microphone</button>
+    </div>
+    <div class="terminal" id="pdTerm" aria-live="polite"><div class="ln"><span class="ts">[ready]</span> press “Start PdM watch” — the signal is measured and scored on this device.</div></div>
+  </div>
+  <div>
+    <h3>How it <span class="grad-text">catches a failing machine</span></h3>
+    <p class="mt-1">A healthy machine has a steady vibration signature. For three seconds the watch learns that signature from this device’s accelerometer, or its microphone where there is no motion sensor. After that every reading is scored against the learned baseline: drift first, then a confirmed anomaly.</p>
+    <p class="mt-1" id="pdHint">Start the watch, let it learn, then disturb the device to introduce a fault.</p>
+    <p class="note mt-2">Real signal only: no synthetic waveform, no scripted alarm. Audio is analysed for level and never recorded; nothing is transmitted. On a production node the same score feeds a maintenance work order.</p>
   </div>
 </div></section>
 <hr class="divider wrap">
@@ -337,6 +370,7 @@
 <script src="assets/js/edge-diagnostics.js?v=192" defer></script>
 <script src="assets/js/matrix-cam.js?v=192" defer></script>
 <script src="assets/js/sensor-node.js?v=192" defer></script>
+<script src="assets/js/pdm-watch.js?v=1" defer></script>
 <script src="assets/js/neural-gpu.js?v=192" defer></script>
 <script src="assets/js/disciplines-graph.js?v=192" defer></script>
 <script src="assets/js/edge-forge.js?v=192" defer></script>
