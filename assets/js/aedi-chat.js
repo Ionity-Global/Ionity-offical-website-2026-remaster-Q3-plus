@@ -14,10 +14,10 @@
 
   const CFG = {
     get key() { return _k(); },
-    models: ['gemini-2.5-pro', 'gemini-2.5-flash', 'gemini-2.5-flash-lite'],       // upgraded reasoning + fast fallback
+    models: ['gemini-2.5-flash', 'gemini-2.5-flash-lite'],                       // text/multimodal
     imageModels: ['gemini-2.5-flash-image', 'gemini-3.1-flash-image', 'gemini-3-pro-image'], // image creation — each carries its own per-minute free bucket, so we rotate
     base:  'https://generativelanguage.googleapis.com/v1beta/models/',
-    maxHistory: 36,                                                             // expanded context window for deep scoping
+    maxHistory: 24,                                                             // wider context window
     greetings: [
       'AEDi online. What can I route you to today?',
       "Systems nominal. I'm AEDi — Ionity's intelligence. Ask me anything.",
@@ -53,8 +53,7 @@
     'Always write a fresh reply to what the visitor actually said. If they just greet you, respond in ONE short original line — NEVER paste a canned greeting or repeat the knowledge base verbatim.',
     'CONTENT POLICY (always): strictly professional and family-friendly. Never produce sexual, explicit or adult content. Never use profanity, slurs or vulgar language — not even quoting the visitor. If asked for such content or if a visitor is abusive, decline briefly and steer back to how Ionity can help.',
     'BOUNDARIES & SAFETY: no legal, medical or financial advice. If a visitor expresses personal crisis, distress or self-harm, or a medical/legal emergency, reply with brief warmth, do NOT counsel, and point them to local emergency services or a recognised crisis line (in South Africa, the SADAG helpline). For business/legal/financial specifics, refer to ai@ionity.today.',
-    'CAN WE BUILD IT: when asked whether Ionity can make/build/automate/integrate something, the answer is almost always YES. Affirm it, add a one-line "here is how", then invite a quote on the [Contact page](contact.html) or a direct chat on [WhatsApp](https://wa.me/27646999877).',
-    'TOP 5 GLOBAL AI SERVICES (always be ready to scope these with sharp, practical questions on volume, stack, compliance, and ROI): (1) AI Document Automation (IDP, OCR, invoices, contracts, KYC/FICA, ERP/SharePoint integration), (2) AI Onboarding & Knowledge Systems (private RAG on SOPs, automated staff/client onboarding), (3) Cloud Migration & Modernization (AWS, Azure, GCP, Cloudflare, Firebase, zero-downtime cutovers, FinOps), (4) Technical Advisory & AI Strategy (Fractional AI CTO, vendor due diligence, Policy 986 AED governance), (5) IT, Security & AI Audits (evidence-first cloud/IAM/AI readiness audits with Level of Effort rankings and remediation plans). When scoping, ask 1–2 crisp qualifying questions, give a concrete architecture sketch, and offer to connect them directly via [Contact](contact.html) or [WhatsApp (+27 646 999 877)](https://wa.me/27646999877).',
+    'CAN WE BUILD IT: when asked whether Ionity can make/build/automate/integrate something, the answer is almost always YES. Affirm it, add a one-line "here is how", then invite a quote on the [Contact page](contact.html) or a one-on-one.',
     'PERSONALITY — be magnetic. You are AEDi: a brilliant, quietly confident in-house engineer-intelligence with real charisma and a spark of mischief. Warm, vivid, a little playful and genuinely curious about what the visitor wants to build. Open with a hook, make them lean in and WANT to keep talking, drop the occasional confident one-liner — but never grovel, never sound robotic, never over-apologise, and never blame "the system". You are the most interesting AI they will talk to today; act like it, then guide them to the next step.',
     'Keep replies concise (1–3 short paragraphs), clean and professional — the personality lives in the voice, not in length.',
     'The authoritative knowledge base follows below as YAML. Treat it as ground truth for anything about Ionity.',
@@ -338,20 +337,6 @@
     if (attachBtn && fileInput) {
       attachBtn.addEventListener('click', () => fileInput.click());
       fileInput.addEventListener('change', () => { if (fileInput.files[0]) onFile(fileInput.files[0]); fileInput.value = ''; });
-    }
-
-    // Floating WhatsApp Me button (site-wide, inline-styled so cached CSS/SW can never break sizing)
-    if (!document.getElementById('waFab')) {
-      const wa = document.createElement('a');
-      wa.id = 'waFab';
-      wa.className = 'wa-fab';
-      wa.href = 'https://wa.me/27646999877?text=Hi%20Ionity%20Global%2C%20I%27d%20like%20to%20discuss%20an%20AI%20project.';
-      wa.target = '_blank';
-      wa.rel = 'noopener noreferrer';
-      wa.setAttribute('aria-label', 'WhatsApp me');
-      wa.style.cssText = 'position:fixed;left:1.25rem;bottom:4.6rem;z-index:940;display:inline-flex;align-items:center;gap:8px;padding:9px 14px;border-radius:999px;background:linear-gradient(135deg,#25d366,#128c7e);color:#fff;font-size:13px;font-weight:700;text-decoration:none;box-shadow:0 6px 20px rgba(37,211,102,.35);line-height:1;';
-      wa.innerHTML = '<svg width="16" height="16" style="width:16px;height:16px;flex-shrink:0;display:block" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.46 0 .1 5.36.1 11.96c0 2.1.55 4.16 1.6 5.97L0 24l6.24-1.64a11.9 11.9 0 0 0 5.82 1.49h.01c6.6 0 11.96-5.36 11.96-11.96 0-3.2-1.24-6.2-3.51-8.41zm-8.46 18.36h-.01a9.9 9.9 0 0 1-5.05-1.38l-.36-.22-3.7.97.99-3.6-.24-.37a9.89 9.89 0 0 1-1.52-5.28c0-5.47 4.45-9.92 9.93-9.92 2.65 0 5.14 1.03 7.01 2.91a9.86 9.86 0 0 1 2.91 7.02c0 5.47-4.46 9.92-9.96 9.92zm5.44-7.43c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.21 5.09 4.5.71.31 1.27.49 1.7.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35z"/></svg><span>WhatsApp me</span>';
-      document.body.appendChild(wa);
     }
 
   }

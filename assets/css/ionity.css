@@ -1493,35 +1493,3 @@ button.free-card { font:inherit; text-align:left; cursor:pointer; width:100%; }
 .hero .inner { max-width:min(78ch, 100%); }
 .hero .inner h1 { font-size:clamp(2rem,1.3rem + 2.6vw,3.7rem); }
 .hero .inner .lead { max-width:56ch; }
-
-
-/* Floating WhatsApp Me Button (positioned cleanly above/beside AEDi launcher) */
-.wa-fab {
-  position: fixed;
-  right: 1.25rem;
-  bottom: 5.4rem;
-  z-index: 940;
-  display: inline-flex;
-  align-items: center;
-  gap: 0.55rem;
-  padding: 0.65rem 1rem;
-  border-radius: 999px;
-  background: linear-gradient(135deg, #25d366, #128c7e);
-  color: #ffffff;
-  font-size: 0.8rem;
-  font-weight: 700;
-  letter-spacing: 0.03em;
-  text-decoration: none;
-  box-shadow: 0 8px 24px rgba(37, 211, 102, 0.35);
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
-}
-.wa-fab:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 12px 28px rgba(37, 211, 102, 0.5);
-  color: #ffffff;
-}
-.wa-fab svg {
-  width: 17px;
-  height: 17px;
-  flex-shrink: 0;
-}
