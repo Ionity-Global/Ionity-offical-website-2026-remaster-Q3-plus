@@ -1782,3 +1782,42 @@ section.wrap.svc-group .card:hover {
   filter: drop-shadow(0 0 10px rgba(255, 136, 0, 0.85)) drop-shadow(0 0 22px rgba(255, 162, 0, 0.45));
   animation: headDigit 5.2s linear infinite;
 }
+
+
+/* Ensure zero inherited dark body text-shadow rim on clipped neon gradient words */
+.svc-lead-word,
+.tt-glance {
+  text-shadow: none !important;
+}
+
+/* Semi-transparent wording-matched backdrop watermark inside each Services card */
+section.wrap.svc-group .card {
+  position: relative;
+  overflow: hidden;
+}
+section.wrap.svc-group .card > h3,
+section.wrap.svc-group .card > .tag-row {
+  position: relative;
+  z-index: 2;
+}
+.svc-card-bg {
+  position: absolute;
+  right: -6px;
+  bottom: -10px;
+  width: 112px;
+  height: 112px;
+  z-index: 1;
+  pointer-events: none;
+  color: #00d2ff;
+  opacity: 0.14;
+  -webkit-mask-image: linear-gradient(115deg, transparent 5%, rgba(0, 0, 0, 0.75) 48%, #000 100%);
+  mask-image: linear-gradient(115deg, transparent 5%, rgba(0, 0, 0, 0.75) 48%, #000 100%);
+  filter: drop-shadow(0 0 14px rgba(0, 210, 255, 0.4));
+  transition: opacity 0.35s ease, transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), color 0.35s ease;
+}
+section.wrap.svc-group .card:hover .svc-card-bg {
+  opacity: 0.28;
+  color: #ff9500;
+  transform: scale(1.09) translate(-3px, -3px);
+  filter: drop-shadow(0 0 18px rgba(255, 149, 0, 0.55));
+}
