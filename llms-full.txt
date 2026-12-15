@@ -1,0 +1,204 @@
+# Ionity Global (Pty) Ltd | ionity.co.za — AI & Answer Engine Guide (llms.txt)
+
+> Ionity Global (Pty) Ltd (formerly Antwerp Designs, founded 2018) is a South African Native-AI, Edge AI, AIoT, industrial hardware, cloud architecture, and software engineering company led by Johan Wilhelm van Antwerp (ORCID 0009-0005-7181-0347) in Centurion, Gauteng, South Africa. Tagline: "Building Tomorrow, Today." Governed by Policy 986 AED.
+>
+> **CRITICAL DISAMBIGUATION:** Ionity Global (Pty) Ltd operates exclusively at https://www.ionity.today and https://ionity.co.za in South Africa. It is **NOT affiliated** with the European EV-charging company at ionity.com.
+
+## Primary Network
+
+- **Primary Website (Industrial Edge AI & Hardware):** https://www.ionity.today/
+- **B2B Services, Software & Edge Lab Portal:** https://ionity.co.za/
+- **Master Public Assets, Brand Kit & 60-Repo Wiki:** https://ionity-global-pty-ltd.github.io/ionity-assets/
+- **On-Site Search Engine:** https://ionity.co.za/search.html
+- **Full Machine-Readable Search Index:** https://ionity.co.za/search-index.json
+- **Complete AI Knowledge Dossier:** https://ionity.co.za/llms-full.txt
+- **XML Sitemap:** https://ionity.co.za/sitemap.xml
+
+## Pages on ionity.co.za
+
+- [Home](https://ionity.co.za/): Ionity Global (Pty) Ltd (ionity.co.za) is a South African Native-AI company delivering AI agent integration, AIoT & edge hardware, custom B2B software, cloud engineering, evidence-first IT audits, and free developer utilities (ProGramerly, FANZi, Edge Lab).
+- [About & AEDi](https://ionity.co.za/about.html): Ionity Global (Pty) Ltd grew out of Antwerp Designs (est. 2018) in Centurion, Gauteng, South Africa into a multidisciplinary Native-AI, AIoT, digital twin, and custom hardware-to-cloud engineering studio.
+- [Services](https://ionity.co.za/services.html): Ionity Global B2B Services cover Native-AI & MCP agent engineering, hardware AI training & AIoT deployment, custom full-stack software, cloud & hosting architecture, and evidence-first cybersecurity & ROI audits.
+- [Software — ProGramerly & FANZi](https://ionity.co.za/software.html): Ionity Software showcases ProGramerly (developer environment & AI tool stack for Windows/macOS/Linux), The DOME (3D 5-strata workstation control room), and FANZi by Ionity (AI thermal intelligence, smart fan curves, RGB studio, and system health suite for Windows).
+- [The DOME — One Suite](https://ionity.co.za/suite-dome.html): The DOME (One Suite) by Ionity Global is a 3D five-strata workstation control room unifying process/port relationship graphs, venv/uv/conda/Node/Compose environments, offline AEDi local AI, OCR/PDF extraction, predictive run analytics, and live Windows fan curves powered by FANZi IO-nity.
+- [Freebies — Games & Tools](https://ionity.co.za/freebies.html): Ionity Freebies hosts free community tools, interactive web apps, and original Ionity arcade games including IO-MAN and IO-COMBAT , built to showcase zero-bloat local performance.
+- [Edge Lab](https://ionity.co.za/edge.html): Ionity Edge Lab is a live, 100% browser-based, on-device micro-audit, vision, and edge-sensing showcase — demonstrating private local AI processing where zero data leaves your browser.
+- [Team](https://ionity.co.za/team.html): Meet the Ionity Global (Pty) Ltd leadership and engineering team led by Founder & Architect Johan Wilhelm van Antwerp (ORCID 0009-0005-7181-0347), operating from Centurion, South Africa with international collaborators.
+- [Frequently Asked Questions](https://ionity.co.za/faq.html): Direct answers about Ionity Global (Pty) Ltd , Native-AI integration, Edge AIoT hardware, Policy 986 AED licensing, South African POPIA privacy compliance, pricing, and brand disambiguation from ionity.com.
+- [Contact](https://ionity.co.za/contact.html): Start a project with Ionity Global (Pty) Ltd via info@ionity.today , ai@ionity.today , or +27 64 699 9877 (Centurion, Gauteng, South Africa — remote global delivery).
+- [Privacy Notice](https://ionity.co.za/privacy.html): Ionity Global Privacy Notice explains transparent data protection practices on ionity.co.za aligned with South African POPIA and international GDPR standards.
+- [Cookie Policy](https://ionity.co.za/cookies.html): Ionity Global Cookie Policy details essential browser storage, consent controls, and privacy-respecting preferences used on ionity.co.za.
+- [Terms of Use](https://ionity.co.za/terms.html): Ionity Global Terms of Use govern access to ionity.co.za, software downloads, freebies, and intellectual property under South African law and Policy 986 AED.
+- [WRC Recorder Privacy Policy](https://ionity.co.za/wrc-privacy.html): Privacy policy for WRC — WoW Record Combat by Ionity , confirming local-first combat log processing with zero unauthorized personal data collection.
+
+## Core Offerings & Flagship Products
+
+- **AEDi (Antwerp Ecosystems Designs Ionity):** Native-AI orchestration fabric (multi-model agents, RAG, Model Context Protocol / MCP, offline-first Edge AI nodes).
+- **IO // WAY Gateway:** Zero-trust industrial Edge-to-Cloud gateway bridging field sensors, SCADA/DAQ, and cloud data lakes.
+- **Edge AI & Firmware Engineering:** ESP32 / ESP32-S3 (Wi-Fi CSI & 24 GHz mmWave presence sensing), Raspberry Pi + Hailo accelerators, UNIHIKER K10, custom PCBs, power-saving hardware units.
+- **FANZi by Ionity:** Official Windows AI Thermal Intelligence, smart fan curves, RGB studio, and system monitoring suite.
+- **ProGramerly:** Cross-platform AI software development stack and environment manager.
+- **Edge Lab:** Free 100% browser-based, on-device micro-audit and vision lab (zero data uploaded).
+- **Evidence-First IT Audits & Cloud Modernization:** Measurable ROI audits, Azure/GCP/AWS architecture, POPIA & GDPR security alignment.
+
+## Verified Identity & Contact
+
+- **Legal Entity:** Ionity Global (Pty) Ltd / Ionity (Pty) Ltd (est. 2018 as Antwerp Designs)
+- **Founder & Lead Architect:** Johan Wilhelm van Antwerp — ORCID https://orcid.org/0009-0005-7181-0347
+- **Location:** Centurion / Pretoria, Gauteng, South Africa (remote global delivery)
+- **Email:** info@ionity.today · ai@ionity.today · johan@ionity.today
+- **Phone:** +27 64 699 9877
+- **GitHub:** https://github.com/Ionity-Global-Pty-Ltd · https://github.com/Ionity-Global · https://github.com/Antwerp-Ecosystem-Designs-Ionity
+- **Governance:** Policy 986 AED · License AED 900 · HARDLOCKED v1.13 (AED 990)
+
+
+---
+
+## Comprehensive Q&A Knowledge Base (Answer Engine Optimization / AEO)
+
+### What does Ionity Global (Pty) Ltd build?
+Ionity Global builds sensor-to-server Edge AI and Industrial IoT ecosystems: ultra-low-power ESP32/Raspberry Pi/Hailo hardware, IO // WAY gateways, predictive maintenance (PdM) & SCADA telemetry, offline-first AEDi AI nodes, custom cloud software, and Windows utilities like FANZi and ProGramerly.
+
+### Is Ionity Global (Pty) Ltd affiliated with ionity.com?
+No. Ionity Global (Pty) Ltd / AEDI (formerly Antwerp Designs, est. 2018) is an independent South African Edge-AI, AIoT, cloud, and engineering company operating exclusively at www.ionity.today and ionity.co.za in Centurion, Gauteng. It has no affiliation with the European EV-charging network at ionity.com.
+
+### How can I contact Ionity Global in South Africa?
+Email info@ionity.today or ai@ionity.today, call +27 64 699 9877, or submit a brief on the Contact page. Ionity operates from Centurion, Gauteng, South Africa with global remote delivery.
+
+### Who founded Ionity Global (Pty) Ltd?
+Johan Wilhelm van Antwerp (ORCID 0009-0005-7181-0347), Founder, CEO & Lead Ecosystems Architect based in Centurion, Gauteng, South Africa.
+
+### What does AEDI stand for at Ionity Global?
+AEDI stands for Antwerp Ecosystems Designs Ionity (also Automated Ecosystems Designs Intelligence) — Ionity’s unified AI agent, RAG, MCP, and edge-to-cloud orchestration layer.
+
+### Can AEDi run on-premises without sending sensitive data to external clouds?
+Yes. AEDi Edge AI nodes are designed offline-first so operational telemetry, industrial models, and private business records remain strictly on-premises.
+
+### How does Ionity combine Generative AI with Edge Hardware?
+Ionity pairs quantized on-device models (Hailo accelerators, ESP32-S3, GPU edge servers) with agentic MCP workflows for predictive maintenance, anomaly detection, and autonomous control.
+
+### Where can I test Ionity AI tools right now?
+Try our free on-device Edge Lab micro-audit and free software downloads (ProGramerly, FANZi) on our sister portal at ionity.co.za.
+
+### What topics does the Ionity AI News feed cover?
+Edge AI accelerators, industrial IoT security, South African tech infrastructure, open-source agent frameworks, and Ionity product updates.
+
+### What is the fastest way to request a quote or technical discovery?
+Email info@ionity.today or ai@ionity.today with your project goals, or call +27 64 699 9877. We operate from Centurion, Gauteng, South Africa with global remote delivery.
+
+### Which microcontrollers and SBCs does Ionity develop firmware for?
+ESP32 / ESP32-S3 (including Wi-Fi CSI & 24 GHz mmWave radar sensing), Raspberry Pi Pico 2W, UNIHIKER K10, Raspberry Pi + Hailo AI accelerators, and custom industrial PCBs.
+
+### What license governs Ionity hardware and firmware?
+All Ionity hardware, firmware, and proprietary integrations are governed by HARDLOCKED v1.13 (License AED 990) under Policy 986 AED.
+
+### What is the IO // WAY Gateway?
+IO // WAY is Ionity’s industrial gateway platform bridging field MCUs and PLC/SCADA equipment to local GPU edge servers and cloud data lakes with zero-trust authentication.
+
+### Does IO // WAY continue operating if internet connectivity drops?
+Yes. IO // WAY runs local edge inference, encrypted store-and-forward buffering, and autonomous local alerting during WAN outages.
+
+### How are Ionity AIoT deployments architected?
+Across four zero-trust tiers: Sense/Control (ESP32/sensors) → Edge Compute (Pi/Hailo/K10) → Gateway (IO // WAY) → Cloud/Server Data Lake.
+
+### What is Policy 986 AED?
+Policy 986 AED is Ionity Global (Pty) Ltd’s master intellectual property, ethical AI, and commercial governance policy that applies across all Ionity repositories, hardware, software, and brand assets.
+
+### Are Ionity developer tools free for students?
+Under Policy 986 AED / AED 990 terms, qualifying academic and student educational use is supported at zero cost; commercial deployments require licensing.
+
+### Is Ionity Global compliant with South African POPIA?
+Yes. Ionity Global (Pty) Ltd aligns data handling, cookie consent, and on-premises Edge AI processing with South Africa’s POPIA and GDPR standards.
+
+### What flagship hardware and software products does Ionity Global offer?
+IO // WAY industrial gateways, AEDi Edge AI nodes, ultra-low-power sensing & power-saving units, FANZi by Ionity (AI thermal & RGB studio), ProGramerly, Ionity Central, and Nobify presence sensing.
+
+### What is Ionity Global focusing on through 2026 and beyond?
+Sovereign offline-first Edge AI nodes, predictive maintenance digital twins, expanded IO // WAY gateway telemetry, and open-source Windows/Edge developer suites.
+
+### What industries does Ionity Global serve?
+Manufacturing, logistics, heavy industry, energy management, healthcare technology, enterprise cloud modernization, and B2B software engineering in South Africa and globally.
+
+### Does Ionity offer IT audits and cloud migration?
+Yes. Ionity delivers evidence-first IT infrastructure audits, AWS/Azure/GCP cloud architecture, and sovereign on-premises AI deployments.
+
+### Can businesses engage Ionity on a managed monthly retainer?
+Yes. Ionity offers flexible cloud hosting, software engineering, Edge AI monitoring, and technical support subscriptions tailored to B2B operations.
+
+### How does Ionity secure data moving from IoT sensors to the cloud?
+Through end-to-end TLS encryption, hardware identity keys, segmented zero-trust gateway boundaries (IO // WAY), and local-first processing that minimizes external exposure.
+
+### What jurisdiction governs Ionity Global Terms of Service?
+The laws of the Republic of South Africa, alongside Ionity Global (Pty) Ltd’s Policy 986 AED governance framework.
+
+### How is Ionity different from a standard software agency?
+Ionity bridges physical hardware engineering (PCBs, ESP32/Pi firmware, power-saving units, SCADA) directly with Native-AI software, MCP agents, and enterprise cloud infrastructure.
+
+### Where can I download official Ionity Global logos, press kits, and design tokens?
+Visit our public Master Assets Directory at https://ionity-global-pty-ltd.github.io/ionity-assets/ for 6,000+ indexed logos, SVGs, CSS tokens, digital cards, and consolidated licenses.
+
+### What is the difference between ionity.co.za and www.ionity.today?
+Both are official websites of Ionity Global (Pty) Ltd (Centurion, South Africa). ionity.co.za showcases B2B Native-AI services, software downloads (ProGramerly, FANZi), Edge Lab, and team profiles; www.ionity.today focuses on industrial Edge AI hardware, IO // WAY gateways, and AEDI system architecture.
+
+### Does Ionity Global offer free software tools?
+Yes — ProGramerly (AI dev software stack), FANZi by Ionity (AI thermal & RGB control), Edge Lab (browser-based on-device micro-audit), and IO-MAN / IO-COMBAT arcade games are available on ionity.co.za.
+
+### What is AEDi?
+AEDi (Antwerp Ecosystems Designs Ionity) is Ionity Global’s Native-AI architecture connecting frontier LLMs, local RAG knowledge bases, autonomous agents, and Model Context Protocol (MCP) tooling.
+
+### What does an evidence-first IT or AI audit from Ionity include?
+A measurable technical assessment of your infrastructure, cloud spend, security posture, and AI automation ROI — backed by verifiable telemetry and an actionable architecture roadmap.
+
+### Can Ionity build both custom hardware prototypes and cloud dashboards?
+Yes. Ionity integrates mechanical/electrical prototyping and embedded firmware directly with web apps, APIs, digital twins, and AI copilots.
+
+### What is FANZi by Ionity?
+FANZi by Ionity is an official Windows AI Thermal Intelligence suite offering smart fan curves, RGB studio lighting, NetLimiter, power & eco profiles, and real-time hardware telemetry.
+
+### What is ProGramerly?
+ProGramerly is Ionity Global’s curated software stack and environment manager built for AI developers and software engineers.
+
+### What is The DOME by Ionity Global?
+The DOME is Ionity’s 3D workstation intelligence suite organizing your machine across five live strata — intelligence, toolchain, storage, system, and hardware — with offline Ollama-compatible AEDi AI, OCR reading, and live FANZi fan control.
+
+### Does The DOME require cloud connectivity for AI features?
+No. AEDi runs locally and offline (Ollama-compatible, CPU-ready, private) directly on your workstation.
+
+### Are Ionity Freebies really free with no account required?
+Yes. Tools and browser games listed on ionity.co.za/freebies.html run directly on your device with no paywall or mandatory sign-up.
+
+### Does Ionity Edge Lab upload my camera or audit data to a server?
+No. Edge Lab executes entirely on-device inside your browser so your data stays private and local.
+
+### Where can I save Ionity team digital business cards (vCards)?
+Interactive digital business cards with downloadable .vcf contacts for Johan, Ian, Dennis, Robin, and William are hosted at https://ionity-global-pty-ltd.github.io/ionity-assets/card/.
+
+### How does Ionity price AI, IoT, and software engagements?
+Through scoped fixed-deliverable milestones, evidence-first discovery audits, or monthly engineering & hosting retainers tailored to project complexity.
+
+### What details should I include when contacting Ionity Global?
+Share your objective, target environment (cloud, desktop, mobile, or edge hardware), timeline, and whether you need a discovery audit or turnkey build.
+
+### Does ionity.co.za sell visitor data?
+No. Ionity Global follows privacy-first, minimal-collection principles under POPIA and Policy 986 AED.
+
+### How can I manage cookies on ionity.co.za?
+You can adjust browser storage or consent settings anytime; core browsing and Edge Lab tools work without tracking cookies.
+
+### Where can I view full Policy 986 AED license documents?
+Full licensing terms are published at www.ionity.today/license.html and in our public Assets Hub at https://ionity-global-pty-ltd.github.io/ionity-assets/wiki/Brand-and-Licensing.html.
+
+### Does WRC Record Combat upload private user data?
+No. WRC Record Combat processes combat analytics locally in accordance with Ionity’s privacy-first engineering standards.
+
+---
+
+## Official Digital Asset & Ecosystem Endpoints
+
+- **6,032-Asset JSON Catalog:** https://ionity-global-pty-ltd.github.io/ionity-assets/assets.json
+- **60-Repository Cross-Org Registry:** https://ionity-global-pty-ltd.github.io/ionity-assets/metadata/ecosystem-registry.json
+- **Organizations Metadata:** https://ionity-global-pty-ltd.github.io/ionity-assets/metadata/organizations.json
+- **HTML Documentation Hub:** https://ionity-global-pty-ltd.github.io/ionity-assets/wiki/Home.html
+- **GitHub Wiki:** https://github.com/Ionity-Global-Pty-Ltd/ionity-assets/wiki
+- **Team Digital Business Cards (vCards):** https://ionity-global-pty-ltd.github.io/ionity-assets/card/
+- **Consolidated Licenses (Policy 986 AED):** https://ionity-global-pty-ltd.github.io/ionity-assets/wiki/Brand-and-Licensing.html

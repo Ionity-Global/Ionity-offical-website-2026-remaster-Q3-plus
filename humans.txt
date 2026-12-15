@@ -1,36 +1,23 @@
 /* TEAM */
-  Director & Founder: Johan Wilhelm van Antwerp
-  LinkedIn: in/ionity
-  Gravatar: ionity
-  Site: https://ionity.co.za
-  Contact: ai@ionity.today
+Founder, CEO & Lead Architect: Johan Wilhelm van Antwerp
+Organisation: Ionity Global (Pty) Ltd / Ionity (Pty) Ltd / AEDI
+Contact: info [at] ionity.today | ai [at] ionity.today
+ORCID: https://orcid.org/0009-0005-7181-0347
+GitHub: https://github.com/Ionity-Global-Pty-Ltd | https://github.com/Ionity-Global | https://github.com/AntwerpDesignsIonity
+LinkedIn: https://www.linkedin.com/in/ionity | https://www.linkedin.com/in/johanvanantwerp
+YouTube: https://www.youtube.com/@Ionityglobal
+Location: Centurion / Pretoria, Gauteng, South Africa
 
-/* COMPANY */
-  Ionity Global (Pty) Ltd — a Native-AI company.
-  Native-AI · AIoT · Cloud · Edge · Audit & Forensics · Hardware.
-  Solutionists across mechanical, electrical and IT.
-  Lineage: Antwerp Designs (product design, since 2018) → Ionity Global.
-  AI fabric: AEDi (Antwerp Ecosystem Designs Ionity / Automated Ecosystems Designs Intelligence).
-  Policy: 986 AED.
+/* SITE */
+Primary: https://ionity.co.za/
+Sister Portal: https://www.ionity.today/
+Assets & Wiki: https://ionity-global-pty-ltd.github.io/ionity-assets/
+Last Update: 2026-12-15
+Language: English (en-ZA) / Afrikaans
+Standards: HTML5, Schema.org JSON-LD, OpenSearch, llms.txt, AEO Speakable, POPIA & GDPR aligned
 
-/* TECH */
-  Hand-built static site. No framework, no tracker bloat.
-  Vanilla HTML/CSS/JS. Restrained Web-Audio interface cues (off by default). On-device edge micro-audit.
-  Built Native-AI, with frontier AI models in the loop.
-  Last updated: 2026-06-26
-
-/* LINKS - AEDI addendum 2026-07-12 (appended; nothing above changed) */
-  YouTube: https://www.youtube.com/@Ionityglobal
-  GitHub orgs: Ionity-Global | Ionity-Global-Pty-Ltd | Antwerp-Ecosystem-Designs-Ionity
-  GitHub enterprise: https://github.com/enterprises/ionity-global
-  ORCID: 0009-0005-7181-0347
-  Network: https://www.ionity.world | https://ionityearth.shop
-  Link registry: ionity-links.json / .yml (ionity-assets repo + Meta-Data-AEDI)
-  Registry addendum: 2026/07/12
-
-/* SITE v19.2 - addendum 2026-10-03 (appended; nothing above changed) */
-  Release: v19.2 — refinement & smoothing pass over the remaster (cache key 192)
-  New pages: /software.html (ProGramerly -> https://ionity.digital) · /freebies.html (IO-MAN -> https://www.ionity.fun)
-  New: Pillar 05 · Now trending (2026) — nine services on /services.html
-  New: AEDi Edge AI Node display loop (X870M build) on the home page
-  UX: cross-document view transitions, spotlight cards, blur-in reveals, 8-item nav, 5-column footer
+/* GOVERNANCE */
+Policy: Policy 986 AED | License AED 900 | HARDLOCKED AED 990
+Rights: (c) 2018-2026 Antwerp Designs | Ionity Global (Pty) Ltd — All Rights Reserved — TM2
+Notice: Ionity Global (Pty) Ltd is NOT affiliated with ionity.com.
+Motto: Building Tomorrow, Today. | Anything is Possible with God.

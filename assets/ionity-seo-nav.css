@@ -1,0 +1,496 @@
+/* ============================================================================
+ * IONITY GLOBAL (PTY) LTD — UNIVERSAL SEO, AEO, BREADCRUMBS, RELATED & SEARCH UI
+ * Strictly namespaced (.ion-*) so zero existing site styles are affected.
+ * Policy 986 AED | (c) 2018-2026 Ionity Global (Pty) Ltd / AEDI
+ * ============================================================================ */
+
+.ion-bc-bar {
+  position: relative !important;
+  top: auto !important;
+  left: auto !important;
+  right: auto !important;
+  bottom: auto !important;
+  height: auto !important;
+  min-height: 0 !important;
+  display: block !important;
+  z-index: 18;
+  width: 100% !important;
+  margin: 0 !important;
+  padding: var(--ion-bc-top, 124px) clamp(16px, 4vw, 48px) 14px !important;
+  background: linear-gradient(180deg, rgba(8, 12, 20, 0.92) 0%, rgba(8, 12, 20, 0.62) 100%);
+  border-bottom: 1px solid rgba(0, 210, 255, 0.18);
+  font-family: 'DM Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  box-sizing: border-box;
+}
+.ion-bc-inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px 18px;
+}
+.ion-bc-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  font-size: 12.5px;
+  line-height: 1.4;
+  color: #9aa9be;
+}
+.ion-bc-list li {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.ion-bc-list li + li::before {
+  content: '›';
+  color: rgba(0, 210, 255, 0.65);
+  font-weight: 700;
+}
+.ion-bc-list a {
+  color: #cfe0f5;
+  text-decoration: none;
+  transition: color 0.15s;
+}
+.ion-bc-list a:hover {
+  color: #00d2ff;
+  text-decoration: underline;
+}
+.ion-bc-list [aria-current="page"] {
+  color: #00d2ff;
+  font-weight: 600;
+}
+
+.ion-search-trigger {
+  height: 32px;
+  padding: 0 12px;
+  border-radius: 999px;
+  border: 1px solid rgba(0, 210, 255, 0.34);
+  background: rgba(15, 22, 36, 0.88);
+  color: #d7e7fa;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  transition: border-color 0.15s, background 0.15s, color 0.15s;
+}
+.ion-search-trigger:hover {
+  border-color: #00d2ff;
+  background: rgba(0, 210, 255, 0.14);
+  color: #ffffff;
+}
+.ion-search-trigger svg {
+  width: 14px;
+  height: 14px;
+  stroke: #00d2ff;
+  fill: none;
+  stroke-width: 2;
+  stroke-linecap: round;
+}
+.ion-search-trigger kbd {
+  padding: 1px 6px;
+  border-radius: 5px;
+  font-family: 'JetBrains Mono', ui-monospace, Consolas, monospace;
+  font-size: 10px;
+  color: #8ea2bd;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+/* Floating quick-search button (positioned right-side clear of bottom-left cookie/chat widgets) */
+.ion-search-fab {
+  position: fixed;
+  right: 18px;
+  bottom: 84px;
+  left: auto;
+  z-index: 9990;
+  height: 40px;
+  padding: 0 14px;
+  border-radius: 999px;
+  border: 1px solid rgba(0, 210, 255, 0.45);
+  background: rgba(11, 16, 26, 0.92);
+  backdrop-filter: blur(12px);
+  color: #ecf3fc;
+  font-family: 'DM Sans', 'Inter', system-ui, sans-serif;
+  font-size: 12.5px;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.48), 0 0 0 1px rgba(0, 210, 255, 0.15);
+  transition: transform 0.16s, border-color 0.16s, box-shadow 0.16s;
+}
+.ion-search-fab:hover {
+  transform: translateY(-2px);
+  border-color: #00d2ff;
+  box-shadow: 0 14px 34px rgba(0, 210, 255, 0.28);
+}
+.ion-search-fab svg {
+  width: 15px;
+  height: 15px;
+  stroke: #00d2ff;
+  fill: none;
+  stroke-width: 2;
+  stroke-linecap: round;
+}
+.ion-search-fab kbd {
+  padding: 1px 6px;
+  border-radius: 5px;
+  font-family: 'JetBrains Mono', ui-monospace, Consolas, monospace;
+  font-size: 10px;
+  color: #8ea2bd;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+/* ── AEO Quick Answers + Related Resources Section ── */
+.ion-aeo-section {
+  position: relative;
+  z-index: 5;
+  width: 100%;
+  padding: 48px clamp(16px, 4vw, 48px) 52px;
+  background: linear-gradient(180deg, rgba(11, 15, 24, 0.94) 0%, #090d14 100%);
+  border-top: 1px solid rgba(0, 210, 255, 0.22);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  color: #e6eef8;
+  font-family: 'DM Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  text-align: left;
+}
+.ion-aeo-wrap {
+  max-width: 1240px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+.ion-aeo-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 12px 20px;
+}
+.ion-aeo-kicker {
+  margin: 0 0 6px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.11em;
+  text-transform: uppercase;
+  color: #00d2ff;
+}
+.ion-aeo-title {
+  margin: 0;
+  font-size: clamp(20px, 2.4vw, 26px);
+  font-weight: 700;
+  color: #ffffff;
+  line-height: 1.2;
+}
+.ion-aeo-answer-box {
+  padding: 18px 20px;
+  border-radius: 14px;
+  border: 1px solid rgba(0, 210, 255, 0.26);
+  border-left: 3px solid #00d2ff;
+  background: rgba(17, 24, 39, 0.85);
+}
+.ion-aeo-answer {
+  margin: 0;
+  font-size: 14.5px;
+  line-height: 1.68;
+  color: #d6e4f5;
+}
+.ion-aeo-answer strong {
+  color: #ffffff;
+}
+
+.ion-faq-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 12px;
+}
+.ion-faq-item {
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: rgba(18, 25, 39, 0.86);
+  padding: 14px 16px;
+}
+.ion-faq-item summary {
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 700;
+  color: #f3f7fc;
+  list-style: none;
+}
+.ion-faq-item summary::-webkit-details-marker { display: none; }
+.ion-faq-item summary::before {
+  content: '▸';
+  display: inline-block;
+  margin-right: 8px;
+  color: #00d2ff;
+  transition: transform 0.15s;
+}
+.ion-faq-item[open] summary::before { transform: rotate(90deg); }
+.ion-faq-a {
+  margin: 9px 0 0;
+  font-size: 13.5px;
+  line-height: 1.62;
+  color: #b4c4da;
+}
+.ion-faq-a a { color: #00d2ff; text-decoration: none; }
+.ion-faq-a a:hover { text-decoration: underline; }
+
+.ion-rel-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(235px, 1fr));
+  gap: 12px;
+}
+.ion-rel-card {
+  padding: 16px;
+  border-radius: 13px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: rgba(18, 25, 39, 0.86);
+  text-decoration: none;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  transition: border-color 0.16s, transform 0.16s, background 0.16s;
+}
+.ion-rel-card:hover {
+  border-color: #00d2ff;
+  background: rgba(24, 34, 52, 0.96);
+  transform: translateY(-2px);
+  text-decoration: none;
+}
+.ion-rel-tag {
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #00d4b8;
+}
+.ion-rel-card strong {
+  font-size: 14.5px;
+  color: #ffffff;
+  line-height: 1.3;
+}
+.ion-rel-card span:last-child {
+  font-size: 12.5px;
+  line-height: 1.5;
+  color: #9bb0ca;
+}
+
+.ion-eco-strip {
+  padding-top: 14px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px 18px;
+  font-size: 12px;
+  color: #8ea1b8;
+}
+.ion-eco-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+.ion-eco-links a {
+  color: #82dfff;
+  text-decoration: none;
+  font-weight: 600;
+}
+.ion-eco-links a:hover { text-decoration: underline; }
+
+/* ── Spotlight Instant Search Modal ── */
+.ion-search-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 99999;
+  display: grid;
+  place-items: start center;
+  padding: clamp(24px, 8vh, 80px) 16px 24px;
+  background: rgba(4, 7, 14, 0.78);
+  backdrop-filter: blur(8px);
+  font-family: 'DM Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+}
+.ion-search-backdrop[hidden] { display: none !important; }
+
+.ion-search-dialog {
+  width: min(740px, 100%);
+  max-height: 80vh;
+  border-radius: 16px;
+  border: 1px solid rgba(0, 210, 255, 0.35);
+  background: #0d121d;
+  color: #edf3fb;
+  box-shadow: 0 32px 88px rgba(0, 0, 0, 0.72);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+.ion-search-input-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 16px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  background: #121928;
+}
+.ion-search-input-row svg {
+  width: 19px;
+  height: 19px;
+  stroke: #00d2ff;
+  fill: none;
+  stroke-width: 2;
+  stroke-linecap: round;
+  flex: none;
+}
+.ion-search-input-row input {
+  flex: 1;
+  min-width: 0;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 15.5px;
+}
+.ion-search-input-row input::placeholder { color: #7e90a8; }
+.ion-search-close {
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  background: rgba(255, 255, 255, 0.06);
+  color: #b7c8dd;
+  border-radius: 7px;
+  padding: 3px 9px;
+  font-size: 11px;
+  font-family: 'JetBrains Mono', monospace;
+  cursor: pointer;
+}
+.ion-search-close:hover { border-color: #00d2ff; color: #ffffff; }
+
+.ion-search-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding: 10px 16px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+  background: #0f1522;
+}
+.ion-search-tab {
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: transparent;
+  color: #9cb0c9;
+  border-radius: 999px;
+  padding: 4px 11px;
+  font-size: 11.5px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.ion-search-tab.active {
+  border-color: #00d2ff;
+  background: rgba(0, 210, 255, 0.16);
+  color: #00d2ff;
+}
+
+.ion-search-results {
+  overflow-y: auto;
+  padding: 10px 12px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.ion-search-item {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  padding: 11px 13px;
+  border-radius: 10px;
+  border: 1px solid transparent;
+  text-decoration: none;
+  color: inherit;
+  transition: background 0.12s, border-color 0.12s;
+}
+.ion-search-item:hover,
+.ion-search-item.active {
+  background: rgba(0, 210, 255, 0.1);
+  border-color: rgba(0, 210, 255, 0.35);
+  text-decoration: none;
+}
+.ion-search-item-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+.ion-search-item strong {
+  font-size: 14px;
+  color: #ffffff;
+}
+.ion-search-badge {
+  flex: none;
+  padding: 2px 7px;
+  border-radius: 6px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  background: rgba(0, 212, 184, 0.14);
+  color: #00d4b8;
+  border: 1px solid rgba(0, 212, 184, 0.28);
+}
+.ion-search-snippet {
+  font-size: 12.5px;
+  line-height: 1.48;
+  color: #9cb0c9;
+}
+.ion-search-snippet mark,
+.ion-search-item strong mark {
+  background: rgba(0, 210, 255, 0.28);
+  color: #ffffff;
+  border-radius: 3px;
+  padding: 0 2px;
+}
+.ion-search-url {
+  font-family: 'JetBrains Mono', ui-monospace, Consolas, monospace;
+  font-size: 10.5px;
+  color: #6b819d;
+}
+.ion-search-empty {
+  padding: 28px 14px;
+  text-align: center;
+  color: #8fa3bd;
+  font-size: 13.5px;
+}
+.ion-search-footer {
+  padding: 10px 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  background: #101624;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 11.5px;
+  color: #8093ac;
+}
+.ion-search-footer a {
+  color: #00d2ff;
+  font-weight: 600;
+  text-decoration: none;
+}
+.ion-search-footer a:hover { text-decoration: underline; }
+
+@media (max-width: 640px) {
+  .ion-bc-bar { padding-top: 68px; }
+  .ion-search-fab kbd,
+  .ion-search-trigger kbd { display: none; }
+}

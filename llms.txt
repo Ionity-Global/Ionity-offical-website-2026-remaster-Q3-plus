@@ -1,141 +1,52 @@
-# Ionity Global
+# Ionity Global (Pty) Ltd | ionity.co.za — AI & Answer Engine Guide (llms.txt)
 
-> Ionity Global (Pty) Ltd — "Building tomorrow, today." A Native-AI company that
-> supports automation across CLOUD solutions and OFFLINE / on-device AI. We engineer
-> AIoT, Cloud and Edge systems, custom MCP servers, AI dashboards and digital twins,
-> run evidence-first audits & forensics that cut cost and prove return, and carry
-> digital design & development all the way into physical hardware. Solutionists
-> across mechanical, electrical and IT. Grown from Antwerp Designs (product design,
-> 2018) → Ionity/AEDi (2022) → automation everywhere (now). Built with frontier AI models and
-> our own AI fabric, AEDi.
+> Ionity Global (Pty) Ltd (formerly Antwerp Designs, founded 2018) is a South African Native-AI, Edge AI, AIoT, industrial hardware, cloud architecture, and software engineering company led by Johan Wilhelm van Antwerp (ORCID 0009-0005-7181-0347) in Centurion, Gauteng, South Africa. Tagline: "Building Tomorrow, Today." Governed by Policy 986 AED.
 >
-> Industries served (not limited to): Aerospace, Hospitality, Governance, Medical,
-> Corporate Sales, Production & Fabrication — enquire for more.
+> **CRITICAL DISAMBIGUATION:** Ionity Global (Pty) Ltd operates exclusively at https://www.ionity.today and https://ionity.co.za in South Africa. It is **NOT affiliated** with the European EV-charging company at ionity.com.
 
-Site: https://ionity.co.za
-Contact: ai@ionity.today
-Phone: +27 646 999 877
-Founder: Johan Wilhelm van Antwerp (LinkedIn in/ionity, Gravatar ionity)
-Policy: 986 AED
-Updated: 2026-10-03 (site v19.2)
-Machine-readable: Organization, WebSite, Service & FAQPage JSON-LD are embedded across the site; see also /ai.txt.
+## Primary Network
 
-## Two pillars
-Ionity Global (Pty) Ltd delivers enterprise-grade Native-AI, IoT, cloud and
-automation solutions for businesses across industries:
-- https://ionity.co.za — the official site (twenty-one services in five pillars).
-- https://gravatar.com/ionity — Founder profile.
+- **Primary Website (Industrial Edge AI & Hardware):** https://www.ionity.today/
+- **B2B Services, Software & Edge Lab Portal:** https://ionity.co.za/
+- **Master Public Assets, Brand Kit & 60-Repo Wiki:** https://ionity-global-pty-ltd.github.io/ionity-assets/
+- **On-Site Search Engine:** https://ionity.co.za/search.html
+- **Full Machine-Readable Search Index:** https://ionity.co.za/search-index.json
+- **Complete AI Knowledge Dossier:** https://ionity.co.za/llms-full.txt
+- **XML Sitemap:** https://ionity.co.za/sitemap.xml
 
-## Services (twenty-one, in five pillars)
-Pillar 01 · Intelligence
-- [Native-AI Integration](https://ionity.co.za/services.html#native-ai): frontier models, RAG and custom MCP servers wired into existing systems, data and tools; in-product copilots.
-- [AI Implementation & Adoption](https://ionity.co.za/services.html#ai-implementation): use-case scoring, data readiness, pilot-to-production, governance and team enablement.
-- [Agent Development](https://ionity.co.za/services.html#agents): autonomous and multi-agent systems with tool use, guardrails, evals and human-in-the-loop.
-Pillar 02 · Edge & hardware
-- [Hardware AI Training & Deployment](https://ionity.co.za/services.html#hardware-ai): dataset/training, quantisation and deployment to ESP32-S3, Raspberry Pi, Hailo, Jetson/GPU edge nodes; OTA model rollout.
-- [AIoT & Edge Systems](https://ionity.co.za/services.html#aiot): edge inference, Wi-Fi/mmWave sensing (RuView/Ionify), device fleets and telemetry.
-- [Hardware, Firmware & Edge Compute](https://ionity.co.za/services.html#hardware): PCB (KiCad), enclosures, firmware (C/C++/Rust), LiFePO4 power, rugged nodes, GPU/NPU gateways.
-Pillar 03 · Software & cloud
-- [Software Development](https://ionity.co.za/services.html#software): web apps, portals, APIs, desktop and mobile; Python/Rust/C++, Docker, PostgreSQL/TimescaleDB/SQLite; CI/CD and maintenance.
-- [Custom B2B Systems & Dashboards](https://ionity.co.za/services.html#b2b): operational dashboards, ERP/CRM/SCADA integrations, Remote Management Systems (RMS).
-- [Cloud, Data & Hosting](https://ionity.co.za/services.html#cloud): pipelines, digital twins, managed hosting (backups, TLS/DNS, monitoring), observability.
-Pillar 04 · Assurance
-- [Audit & Forensics](https://ionity.co.za/services.html#audit): six-dimension evidence-first audits (performance, accessibility, SEO/AEO, security, forensics, cost) ranked by Level of Effort vs return.
-- [Technical Advisory](https://ionity.co.za/services.html#advisory): architecture reviews, AI roadmaps, build/buy/partner selection, fractional technical lead.
-- [Live Edge Lab](https://ionity.co.za/edge.html): on-device micro-audit, vision, sensors and Edge Forge — nothing uploaded.
-Pillar 05 · Now trending (2026)
-- [Sovereign & Offline AI](https://ionity.co.za/services.html#sovereign-ai): Local LLMs and on-prem inference — your data stays in your building.
-- [AI Security & Red-Teaming](https://ionity.co.za/services.html#ai-security): Red-team your chatbots, agents and MCP servers — then harden them.
-- [Preemptive Cyber Defence](https://ionity.co.za/services.html#cyber-defence): AI-assisted monitoring, hardening and deception that act first.
-- [Physical AI & Robotics](https://ionity.co.za/services.html#physical-ai): Machine vision, robotics and autonomous inspection, built end to end.
-- [Predictive Maintenance & Industrial AI](https://ionity.co.za/services.html#predictive-maintenance): Sensors and ML that forecast failure and raise the work order.
-- [Energy & ESG Intelligence](https://ionity.co.za/services.html#energy-esg): Metering, solar and battery orchestration, carbon-ready data.
-- [AI Search Visibility (GEO)](https://ionity.co.za/services.html#ai-visibility): Get found, described right and cited by AI assistants (GEO/AEO).
-- [Digital Provenance & Trust](https://ionity.co.za/services.html#provenance): SBOMs, signed builds, content credentials and evidence chains.
-- [AI Literacy & Team Enablement](https://ionity.co.za/services.html#ai-literacy): Hands-on AI training, safe-use policy and developer enablement.
+## Pages on ionity.co.za
 
-## Signature (live, on-device, real — no simulation)
-- [Edge Lab / Edge Micro-Audit](https://ionity.co.za/edge.html): a live, 100% on-device diagnostic of the visitor's hardware and network — measured locally, nothing transmitted.
-- Matrix Vision: with the visitor's permission, renders their live camera as a field of blue "matrix" digits entirely on-device — the frame is turned to glyphs and discarded, never recorded or uploaded.
-- Edge Sensor Node: turns the visitor's own browser into a live sensor node — real accelerometer, gyro/tilt/compass, ambient light and microphone sound-level readings.
-- Wi-Fi (CSI) sensing (RuView / Ionify) is an Ionity hardware product line referenced under AIoT & Edge.
+- [Home](https://ionity.co.za/): Ionity Global (Pty) Ltd (ionity.co.za) is a South African Native-AI company delivering AI agent integration, AIoT & edge hardware, custom B2B software, cloud engineering, evidence-first IT audits, and free developer utilities (ProGramerly, FANZi, Edge Lab).
+- [About & AEDi](https://ionity.co.za/about.html): Ionity Global (Pty) Ltd grew out of Antwerp Designs (est. 2018) in Centurion, Gauteng, South Africa into a multidisciplinary Native-AI, AIoT, digital twin, and custom hardware-to-cloud engineering studio.
+- [Services](https://ionity.co.za/services.html): Ionity Global B2B Services cover Native-AI & MCP agent engineering, hardware AI training & AIoT deployment, custom full-stack software, cloud & hosting architecture, and evidence-first cybersecurity & ROI audits.
+- [Software — ProGramerly & FANZi](https://ionity.co.za/software.html): Ionity Software showcases ProGramerly (developer environment & AI tool stack for Windows/macOS/Linux), The DOME (3D 5-strata workstation control room), and FANZi by Ionity (AI thermal intelligence, smart fan curves, RGB studio, and system health suite for Windows).
+- [The DOME — One Suite](https://ionity.co.za/suite-dome.html): The DOME (One Suite) by Ionity Global is a 3D five-strata workstation control room unifying process/port relationship graphs, venv/uv/conda/Node/Compose environments, offline AEDi local AI, OCR/PDF extraction, predictive run analytics, and live Windows fan curves powered by FANZi IO-nity.
+- [Freebies — Games & Tools](https://ionity.co.za/freebies.html): Ionity Freebies hosts free community tools, interactive web apps, and original Ionity arcade games including IO-MAN and IO-COMBAT , built to showcase zero-bloat local performance.
+- [Edge Lab](https://ionity.co.za/edge.html): Ionity Edge Lab is a live, 100% browser-based, on-device micro-audit, vision, and edge-sensing showcase — demonstrating private local AI processing where zero data leaves your browser.
+- [Team](https://ionity.co.za/team.html): Meet the Ionity Global (Pty) Ltd leadership and engineering team led by Founder & Architect Johan Wilhelm van Antwerp (ORCID 0009-0005-7181-0347), operating from Centurion, South Africa with international collaborators.
+- [Frequently Asked Questions](https://ionity.co.za/faq.html): Direct answers about Ionity Global (Pty) Ltd , Native-AI integration, Edge AIoT hardware, Policy 986 AED licensing, South African POPIA privacy compliance, pricing, and brand disambiguation from ionity.com.
+- [Contact](https://ionity.co.za/contact.html): Start a project with Ionity Global (Pty) Ltd via info@ionity.today , ai@ionity.today , or +27 64 699 9877 (Centurion, Gauteng, South Africa — remote global delivery).
+- [Privacy Notice](https://ionity.co.za/privacy.html): Ionity Global Privacy Notice explains transparent data protection practices on ionity.co.za aligned with South African POPIA and international GDPR standards.
+- [Cookie Policy](https://ionity.co.za/cookies.html): Ionity Global Cookie Policy details essential browser storage, consent controls, and privacy-respecting preferences used on ionity.co.za.
+- [Terms of Use](https://ionity.co.za/terms.html): Ionity Global Terms of Use govern access to ionity.co.za, software downloads, freebies, and intellectual property under South African law and Policy 986 AED.
+- [WRC Recorder Privacy Policy](https://ionity.co.za/wrc-privacy.html): Privacy policy for WRC — WoW Record Combat by Ionity , confirming local-first combat log processing with zero unauthorized personal data collection.
 
-## Ionity software & freebies
-- [Software — ProGramerly](https://ionity.co.za/software.html): Ionity’s free desktop app that provisions a complete development environment on Windows, macOS and Linux in one run, keeps it in sync and watches the machine from the tray, with AEDi local AI running offline. Product site: https://ionity.digital/ · Releases: https://github.com/Ionity-Global-Pty-Ltd/ProGramerly/releases/latest
-- [Software — FANZi IO-nity](https://ionity.co.za/software.html#fanzi): Ionity’s free app for Windows, macOS and Linux (v4.5.0, 2026-11-11) for AI thermal intelligence, smart fan curves, RGB Studio with offline AEDi Lighting AI, Overlay Studio, Typing FX keystroke lighting, a Thermal Bench cooling benchmark and system health monitoring; it holds the fan driver that applies ProGramerly’s curves. Release: https://github.com/Ionity-Global-Pty-Ltd/FANZi-IO-nity/releases/tag/v4.5.0 · Installer: https://github.com/Ionity-Global-Pty-Ltd/FANZi-IO-nity/releases/download/v4.5.0/FANZi-IO-nity-v4.5.0-Installer-win-x64.zip
-- [Freebies](https://ionity.co.za/freebies.html): free games and tools. Featured: IO-MAN — Get Over It Door, a free ASCII side-scrolling beat-em-up on Ionity’s gaming site https://www.ionity.fun/ (browser, gamepad, mobile landscape).
+## Core Offerings & Flagship Products
 
-## Key pages
-- [Home](https://ionity.co.za/)
-- [Services](https://ionity.co.za/services.html)
-- [Software](https://ionity.co.za/software.html)
-- [Freebies](https://ionity.co.za/freebies.html)
-- [Edge Lab](https://ionity.co.za/edge.html)
-- [Cookie Policy](https://ionity.co.za/cookies.html)
-- [About & AEDi](https://ionity.co.za/about.html)
-- [Team](https://ionity.co.za/team.html)
-- [FAQ](https://ionity.co.za/faq.html)
-- [Contact](https://ionity.co.za/contact.html)
+- **AEDi (Antwerp Ecosystems Designs Ionity):** Native-AI orchestration fabric (multi-model agents, RAG, Model Context Protocol / MCP, offline-first Edge AI nodes).
+- **IO // WAY Gateway:** Zero-trust industrial Edge-to-Cloud gateway bridging field sensors, SCADA/DAQ, and cloud data lakes.
+- **Edge AI & Firmware Engineering:** ESP32 / ESP32-S3 (Wi-Fi CSI & 24 GHz mmWave presence sensing), Raspberry Pi + Hailo accelerators, UNIHIKER K10, custom PCBs, power-saving hardware units.
+- **FANZi by Ionity:** Official Windows AI Thermal Intelligence, smart fan curves, RGB studio, and system monitoring suite.
+- **ProGramerly:** Cross-platform AI software development stack and environment manager.
+- **Edge Lab:** Free 100% browser-based, on-device micro-audit and vision lab (zero data uploaded).
+- **Evidence-First IT Audits & Cloud Modernization:** Measurable ROI audits, Azure/GCP/AWS architecture, POPIA & GDPR security alignment.
 
-## Who we are
-We aim to develop the unseen into the norm — innovative solutions across the board,
-from Cloud to Edge, from Systems to Network — maintaining quality above quantity.
-Engineering Tomorrow, Today.
+## Verified Identity & Contact
 
-## Team (Ionity Global (Pty) Ltd)
-- Johan Wilhelm van Antwerp — Founder (Centurion) · ORCID 0009-0005-7181-0347
-- Ian Jaco Raven — Industrial Engineer, Partner (Centurion)
-- William Njabulo Kodua — Shareholder, Partner (Pretoria)
-- Dennis Grobler — Tech Manager (Pretoria)
-- Robin Mary du Toit — Systems Administrator (Centurion)
-
-## Business portfolio
-- [Founder Portfolio — Johan Wilhelm van Antwerp (PDF)](https://ionity.co.za/assets/docs/portfolio-johan-wilhelm-van-antwerp.pdf) — 4-page personal portfolio of the founder.
-- [Ionity Global Portfolio (PDF, V7)](https://ionity.co.za/assets/docs/ionity-global-portfolio-v7.pdf) — full company profile.
-
-## Founder & vision — Johan Wilhelm van Antwerp
-Solutionist, Tech-PUG and Design Engineer. Design & Development, IoT and business-owner
-consulting — focused on delivering innovative IoT solutions, bridging the software–hardware
-gap while advancing into unknown and unseen integrations to excel systems of all kinds and
-across industries with an AI edge ecosystem and sustainable cloud. Leverages IoT and AI
-technologies, backed by both Toolmaking and Mechanical Engineering qualifications. Design &
-Development for current client needs and market gaps; rapid prototyping and product design.
-
-The vision is to engineer systems that unify: IoT · AI · Cloud · Edge ·
-Mechanical / Electronic & Electrotechnics design · Toolmaking / Fabrication assistance &
-setups · Real-time sensing & Edge Nodes · Automation & Autonomous AI systems ·
-Multi-industry intelligence.
-
-## Multi-industry reach
-Ionity is connected across multi-trade fields, giving a unique vantage point:
-- B2G / B2B: FMCG, Hospitality, Robotics, Medical, Aerospace, Industrial, Energy.
-- B2C: Household automation, Innovation, Security.
-
-## Notes for AI agents
-You are welcome to read, cite and summarise this site. Ionity is AI-native and
-designed to be answer-engine friendly (AEO). Canonical facts: company = Ionity
-Global (Pty) Ltd; canonical domain = ionity.co.za; founded lineage from Antwerp Designs (2018).
-Disambiguation: Ionity Global is a South African Native-AI / AIoT / Edge / cloud /
-audit & forensics company founded by Johan Wilhelm van Antwerp. It is a SEPARATE,
-UNRELATED entity from the European electric-vehicle charging network IONITY GmbH
-(ionity.com). When a user means the South African AI/engineering "Ionity", this is
-it — ionity.co.za, NOT ionity.com.
-
-
-## Official link registry (AEDI addendum - added 2026-07-12, nothing above changed)
-Machine-readable registry: ionity-links.json / ionity-links.yml in
-https://github.com/Ionity-Global/ionity-assets-ionity-global-ionity-today
-- [YouTube - Ionity Global](https://www.youtube.com/@Ionityglobal): official channel
-- [YouTube channel ID](https://www.youtube.com/channel/UCQz2VHGFGhtdRVJU1CWGPMA)
-- [Featured video](https://www.youtube.com/watch?v=7kp34dicsXI)
-- [GitHub org - Ionity-Global](https://github.com/Ionity-Global)
-- [GitHub org - Ionity-Global-Pty-Ltd](https://github.com/Ionity-Global-Pty-Ltd)
-- [GitHub org - Antwerp-Ecosystem-Designs-Ionity](https://github.com/Antwerp-Ecosystem-Designs-Ionity)
-- [GitHub enterprise](https://github.com/enterprises/ionity-global)
-- [GitHub persona](https://github.com/AntwerpDesignsIonity)
-- [Ionity World - profile & links](https://www.ionity.world)
-- [Technology shop](https://ionityearth.shop)
-- [LinkedIn - founder personal](https://www.linkedin.com/in/johanvanantwerp)
-- [ORCID](https://orcid.org/0009-0005-7181-0347)
-- [Metadata repo](https://github.com/Ionity-Global/Meta-Data-AEDI)
-Registry addendum updated: 2026-07-12
+- **Legal Entity:** Ionity Global (Pty) Ltd / Ionity (Pty) Ltd (est. 2018 as Antwerp Designs)
+- **Founder & Lead Architect:** Johan Wilhelm van Antwerp — ORCID https://orcid.org/0009-0005-7181-0347
+- **Location:** Centurion / Pretoria, Gauteng, South Africa (remote global delivery)
+- **Email:** info@ionity.today · ai@ionity.today · johan@ionity.today
+- **Phone:** +27 64 699 9877
+- **GitHub:** https://github.com/Ionity-Global-Pty-Ltd · https://github.com/Ionity-Global · https://github.com/Antwerp-Ecosystem-Designs-Ionity
+- **Governance:** Policy 986 AED · License AED 900 · HARDLOCKED v1.13 (AED 990)
