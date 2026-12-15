@@ -1762,3 +1762,16 @@ section.wrap.svc-group .card:hover {
     linear-gradient(135deg, rgba(255, 149, 0, 0.95), rgba(0, 210, 255, 0.8) 55%, rgba(255, 149, 0, 0.5)) border-box !important;
   box-shadow: 0 14px 36px rgba(0, 0, 0, 0.48), 0 0 24px rgba(255, 149, 0, 0.22), 0 0 20px rgba(0, 210, 255, 0.14);
 }
+
+
+/* Bright orange first word with animated glare on Services cards */
+.svc-lead-word {
+  background: linear-gradient(110deg, #ff8c00 18%, #fff1d6 48%, #ff9500 65%, #ff6a00 88%);
+  background-size: 240% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+  filter: drop-shadow(0 0 10px rgba(255, 149, 0, 0.55));
+  animation: ttGlance 3.8s ease-in-out infinite;
+}
