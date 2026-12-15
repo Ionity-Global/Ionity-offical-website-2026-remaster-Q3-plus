@@ -1493,3 +1493,256 @@ button.free-card { font:inherit; text-align:left; cursor:pointer; width:100%; }
 .hero .inner { max-width:min(78ch, 100%); }
 .hero .inner h1 { font-size:clamp(2rem,1.3rem + 2.6vw,3.7rem); }
 .hero .inner .lead { max-width:56ch; }
+
+
+/* Mobile fitting guard — prevent horizontal overflow */
+html, body { overflow-x: clip; max-width: 100%; }
+@media (max-width: 768px) {
+  .product-hero, .wrap, .browser, .browser img { max-width: 100%; }
+  .cta-row { flex-wrap: wrap; }
+}
+
+
+/* Clean rounded corners on browser preview cards */
+.browser {
+  border-radius: 16px !important;
+  overflow: hidden !important;
+}
+.browser img {
+  display: block;
+}
+
+
+/* Larger footer IONITY logo */
+footer.foot .brand .wm {
+  height: 76px !important;
+  width: auto !important;
+  max-width: 220px !important;
+}
+
+
+/* Animated shimmer / glance on "tomorrow, today" */
+.tt-glance {
+  background: linear-gradient(110deg, #00d2ff 20%, #ffffff 48%, #4da6ff 62%, #00d2ff 85%);
+  background-size: 240% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 0 10px rgba(0, 210, 255, 0.5));
+  animation: ttGlance 3.4s ease-in-out infinite;
+}
+@keyframes ttGlance {
+  0% { background-position: 120% 0; }
+  100% { background-position: -120% 0; }
+}
+
+
+/* Sticky marquee banner pinned below header on scroll */
+.marquee.marquee-sticky {
+  position: sticky;
+  top: 76px;
+  z-index: 800;
+  background: rgba(7, 8, 13, 0.84);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+
+/* Big faded right-side icons + animated lightning effect on AI Anatomy cards */
+.anatomy-card {
+  position: relative;
+  overflow: hidden;
+}
+.anatomy-bg-fx {
+  position: absolute;
+  right: 18px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 148px;
+  height: 148px;
+  pointer-events: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0.22;
+  color: var(--ac, #00d2ff);
+  -webkit-mask-image: linear-gradient(90deg, transparent 0%, rgba(0,0,0,0.85) 45%, #000 100%);
+  mask-image: linear-gradient(90deg, transparent 0%, rgba(0,0,0,0.85) 45%, #000 100%);
+  transition: opacity 0.35s ease, transform 0.35s ease;
+}
+.anatomy-card:hover .anatomy-bg-fx {
+  opacity: 0.38;
+  transform: translateY(-50%) scale(1.06);
+}
+.anatomy-bg-fx svg.bg-ico {
+  width: 132px;
+  height: 132px;
+  filter: drop-shadow(0 0 18px var(--ac, #00d2ff));
+}
+.anatomy-bolt {
+  position: absolute;
+  right: 52px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 58px;
+  height: 58px;
+  pointer-events: none;
+  color: #ffffff;
+  filter: drop-shadow(0 0 8px var(--ac, #00d2ff)) drop-shadow(0 0 18px var(--ac, #00d2ff));
+  opacity: 0;
+  animation: ionLightning 4.8s infinite;
+}
+.anatomy-step:nth-child(2) .anatomy-bolt { animation-delay: 1.2s; }
+.anatomy-step:nth-child(3) .anatomy-bolt { animation-delay: 2.4s; }
+.anatomy-step:nth-child(4) .anatomy-bolt { animation-delay: 3.6s; }
+
+@keyframes ionLightning {
+  0%, 84%, 100% { opacity: 0; transform: translateY(-50%) scale(0.92); }
+  86% { opacity: 0.95; transform: translateY(-50%) scale(1.08); }
+  88% { opacity: 0.15; transform: translateY(-50%) scale(0.98); }
+  90% { opacity: 0.85; transform: translateY(-50%) scale(1.04); }
+  93% { opacity: 0; transform: translateY(-50%) scale(0.95); }
+}
+@media (max-width: 640px) {
+  .anatomy-bg-fx { width: 96px; height: 96px; right: 8px; opacity: 0.14; }
+  .anatomy-bg-fx svg.bg-ico { width: 88px; height: 88px; }
+  .anatomy-bolt { right: 24px; width: 38px; height: 38px; }
+}
+
+
+/* Slightly smaller, cleaner footer typography */
+footer.foot .foot-grid a {
+  font-size: 0.78rem !important;
+  line-height: 1.45 !important;
+}
+footer.foot .foot-grid h5 {
+  font-size: 0.68rem !important;
+  margin-bottom: 0.55rem !important;
+}
+footer.foot .blurb {
+  font-size: 0.78rem !important;
+  line-height: 1.5 !important;
+}
+
+
+/* Compact spacing on Services page */
+section.hero.hero-tight {
+  min-height: 36svh !important;
+  padding-top: 6.2rem !important;
+  padding-bottom: 2.2rem !important;
+}
+section.wrap.svc-group {
+  padding-top: 2.2rem !important;
+  padding-bottom: 2.2rem !important;
+}
+section.wrap.svc-group .grid {
+  gap: 1rem !important;
+  margin-top: 1.1rem !important;
+}
+section.wrap.svc-group .card {
+  padding: 1.25rem !important;
+}
+section.wrap.svc-group .lead {
+  font-size: 0.94rem !important;
+}
+
+
+/* Closed feedback loop on AI Anatomy connector (node 4 loops back up to node 1) */
+ol.anatomy {
+  position: relative;
+}
+ol.anatomy::after {
+  content: "";
+  position: absolute;
+  left: -18px;
+  top: 28px;
+  bottom: 24px;
+  width: 46px;
+  border-left: 2px dashed rgba(255, 171, 64, 0.45);
+  border-top: 2px solid rgba(77, 166, 255, 0.55);
+  border-bottom: 2px solid rgba(255, 171, 64, 0.55);
+  border-radius: 24px 0 0 24px;
+  pointer-events: none;
+  z-index: 0;
+}
+ol.anatomy > li:last-child::after,
+ol.anatomy > li:last-child::before {
+  display: none !important;
+}
+
+
+/* Bright orange Pillar kickers + headings + custom right-corner emblems on Services segments */
+section.svc-group {
+  position: relative;
+  overflow: hidden;
+  border-top: 1px solid rgba(255, 149, 0, 0.22);
+}
+section.svc-group > .kicker,
+article.card.pillar > .kicker {
+  color: #ff9500 !important;
+  text-shadow: 0 0 14px rgba(255, 149, 0, 0.7);
+}
+section.svc-group > .kicker::before,
+article.card.pillar > .kicker::before {
+  background: #ff9500 !important;
+  box-shadow: 0 0 10px rgba(255, 149, 0, 0.8);
+}
+section.svc-group > h2 {
+  padding-right: 92px;
+}
+.svc-corner-ico {
+  position: absolute;
+  top: 1.5rem;
+  right: 1.5rem;
+  width: 60px;
+  height: 60px;
+  padding: 13px;
+  border-radius: 14px;
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.06), rgba(0, 210, 255, 0.04));
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-top-color: rgba(0, 210, 255, 0.45);
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(10px);
+  color: #e6f7ff;
+  pointer-events: none;
+  transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+section.svc-group:hover .svc-corner-ico {
+  transform: translateY(-2px);
+  border-color: rgba(255, 149, 0, 0.45);
+  box-shadow: 0 12px 32px rgba(0, 210, 255, 0.18), inset 0 1px 0 rgba(255, 255, 255, 0.2);
+}
+@media (max-width: 640px) {
+  section.svc-group > h2 { padding-right: 68px; }
+  .svc-corner-ico { width: 48px; height: 48px; padding: 10px; top: 1.4rem; right: 0.9rem; }
+}
+
+
+/* Subtle neon edge glow & tactile micro-animations on cards and tag pills */
+.card,
+.mini,
+.team-card {
+  border: 1px solid rgba(0, 210, 255, 0.16) !important;
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.35), 0 0 18px rgba(0, 210, 255, 0.06);
+  transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.25s ease, box-shadow 0.25s ease !important;
+}
+.card:hover,
+.mini:hover,
+.team-card:hover {
+  transform: translateY(-4px) scale(1.01);
+  border-color: rgba(0, 210, 255, 0.52) !important;
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.45), 0 0 24px rgba(0, 210, 255, 0.22), inset 0 1px 0 rgba(255, 255, 255, 0.14);
+}
+.tag-row .tag {
+  transition: transform 0.2s ease, border-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
+}
+.card:hover .tag-row .tag {
+  border-color: rgba(0, 210, 255, 0.42);
+  color: #dff6ff;
+  box-shadow: 0 0 10px rgba(0, 210, 255, 0.16);
+}
+.tag-row .tag:hover {
+  transform: translateY(-1px);
+  border-color: rgba(255, 149, 0, 0.65);
+  color: #fff;
+}

@@ -89,7 +89,8 @@
   /* ---- Latest: lazy YouTube embed — autoplay (muted) on scroll-in or click - */
   const yt = $('#ytEmbed');
   if (yt) {
-    const id = yt.dataset.yt;
+    const ids = (yt.dataset.yt || '').split(',').map(s => s.trim()).filter(Boolean);
+    const id = ids[0];
     let loaded = false;
     const load = (auto) => {
       if (loaded || !id) return; loaded = true;
@@ -97,8 +98,9 @@
       f.className = 'yt-frame'; f.title = 'Ionity video';
       f.setAttribute('allow', 'autoplay; encrypted-media; picture-in-picture; fullscreen');
       f.setAttribute('allowfullscreen', '');
+      const playlistParam = ids.length > 1 ? '&loop=1&playlist=' + ids.join(',') : '';
       f.src = 'https://www.youtube-nocookie.com/embed/' + id +
-        '?rel=0&modestbranding=1&playsinline=1' + (auto ? '&autoplay=1&mute=1' : '&autoplay=1');
+        '?rel=0&modestbranding=1&playsinline=1' + playlistParam + (auto ? '&autoplay=1&mute=1' : '&autoplay=1');
       yt.appendChild(f); yt.classList.add('loaded');
     };
     yt.addEventListener('click', () => load(false));   // click = with sound
@@ -113,6 +115,42 @@
 
   /* ---- portal "Access System" opens the AEDi assistant ------------------ */
   const access = $('#portalAccess');
+
+  /* ---- Bulletproof sticky marquee banner on scroll ---------------------- */
+  const mq = document.querySelector('.marquee.marquee-sticky');
+  if (mq) {
+    const ph = document.createElement('div');
+    ph.style.display = 'none';
+    mq.parentNode.insertBefore(ph, mq);
+    const navEl = document.getElementById('nav');
+    const onScrollMq = () => {
+      const navH = navEl ? navEl.offsetHeight : 76;
+      const triggerY = ph.style.display === 'none'
+        ? mq.getBoundingClientRect().top + window.scrollY - navH
+        : ph.getBoundingClientRect().top + window.scrollY - navH;
+      if (window.scrollY >= triggerY) {
+        if (ph.style.display === 'none') {
+          ph.style.height = mq.offsetHeight + 'px';
+          ph.style.display = 'block';
+          mq.style.position = 'fixed';
+          mq.style.top = navH + 'px';
+          mq.style.left = '0';
+          mq.style.right = '0';
+          mq.style.zIndex = '800';
+        }
+      } else if (ph.style.display !== 'none') {
+        ph.style.display = 'none';
+        mq.style.position = '';
+        mq.style.top = '';
+        mq.style.left = '';
+        mq.style.right = '';
+        mq.style.zIndex = '';
+      }
+    };
+    window.addEventListener('scroll', onScrollMq, { passive: true });
+    window.addEventListener('resize', onScrollMq, { passive: true });
+    onScrollMq();
+  }
   if (access) access.addEventListener('click', (e) => {
     e.preventDefault();
     e.stopPropagation();   // else this click bubbles to AEDi's outside-click handler and re-closes it

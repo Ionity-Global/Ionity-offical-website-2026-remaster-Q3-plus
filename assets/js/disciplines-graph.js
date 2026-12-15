@@ -19,20 +19,34 @@
     'Software Engineering', 'Cloud & Edge',
     'Computer-Aided Drafting (CAD)', 'AI Automation Solutions', 'Technical Advisory',
   ];
+  const OUTER_LABELS = [
+    'Document Automation', 'AI Onboarding', 'WhatsApp & Channels',
+    'Cloud Migration', 'AI Reporting & Notifications', 'Compliance & Audits',
+    'RAG Infrastructure', 'Custom MCP', 'Local AI Mainframes',
+  ];
   const N = LABELS.length;
+  const M = OUTER_LABELS.length;
 
-  // even points on a sphere (fibonacci) → balanced 3D layout
+  // Inner sphere (radius 1.0) + Outer service orbit (radius 1.48)
   const nodes = [];
   for (let i = 0; i < N; i++) {
-    const y = 1 - (i / (N - 1)) * 2;            // 1 … -1
+    const y = 1 - (i / (N - 1)) * 2;
     const r = Math.sqrt(1 - y * y);
     const phi = i * Math.PI * (3 - Math.sqrt(5));
-    nodes.push({ x: Math.cos(phi) * r, y, z: Math.sin(phi) * r, label: LABELS[i] });
+    nodes.push({ x: Math.cos(phi) * r, y, z: Math.sin(phi) * r, label: LABELS[i], outer: false });
   }
-  // edges: hub→every node, plus a ring linking neighbours (the "mindmap" web)
+  const outerRadius = 1.48;
+  for (let j = 0; j < M; j++) {
+    const y = (1 - (j / (M - 1)) * 2) * 0.85;
+    const r = Math.sqrt(Math.max(0, 1 - y * y)) * outerRadius;
+    const phi = j * Math.PI * (3 - Math.sqrt(5)) + 1.1;
+    nodes.push({ x: Math.cos(phi) * r, y: y * outerRadius, z: Math.sin(phi) * r, label: OUTER_LABELS[j], outer: true });
+  }
+  // edges: inner ring + outer orbit ring + cross-links between inner & outer
   const ring = [];
   for (let i = 0; i < N; i++) ring.push([i, (i + 1) % N]);
-  const extra = [[0, 5], [2, 7], [3, 9], [1, 6], [4, 8], [3, 10], [8, 11], [10, 6]];   // a few cross-links (incl. the new nodes)
+  for (let j = 0; j < M; j++) ring.push([N + j, N + ((j + 1) % M)]);
+  const extra = [[0, 5], [2, 7], [3, 9], [1, 6], [4, 8], [3, 10], [8, 11], [10, 6], [10, N], [7, N + 1], [3, N + 2], [8, N + 3], [0, N + 4], [11, N + 5], [2, N + 6], [7, N + 7], [2, N + 8]];
 
   let W = 0, H = 0, R = 0, cx = 0, cy = 0, dpr = 1;
   function resize() {
@@ -42,7 +56,7 @@
     canvas.style.width = W + 'px'; canvas.style.height = H + 'px';
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
     cx = W / 2; cy = H / 2;
-    R = Math.min(W, H) * 0.34;
+    R = Math.min(W, H) * 0.25;
   }
 
   let yaw = 0.6, pitch = -0.25, dragging = false, lastX = 0, lastY = 0, vYaw = 0.0024;
