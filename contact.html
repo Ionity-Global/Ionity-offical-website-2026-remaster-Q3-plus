@@ -70,11 +70,6 @@
   <nav class="nav-links" id="navLinks" aria-label="Primary">
     <a href="index.html">Home</a>
     <a href="services.html">Services</a>
-    <a href="software.html">Software</a>
-    <a href="freebies.html">Freebies<span class="nav-badge">free</span></a>
-    <a href="edge.html">Edge Lab</a>
-    <a href="about.html">About</a>
-    <a href="team.html">Team</a>
     <a href="contact.html" aria-current="page">Contact</a>
   </nav>
   <div class="nav-cta">
@@ -97,11 +92,19 @@
 </section>
 <section class="wrap" data-act="Reach us">
   <div class="feature split">
-    <form class="reveal" action="mailto:ai@ionity.today" method="post" enctype="text/plain" id="contactForm">
+    <form class="reveal" id="contactForm" novalidate>
+      <input id="cf-hp" name="website" type="text" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px;opacity:0" aria-hidden="true">
       <div class="field"><label for="cf-name">Name</label><input id="cf-name" name="name" required></div>
       <div class="field"><label for="cf-email">Email</label><input id="cf-email" name="email" type="email" required></div>
       <div class="field"><label for="cf-topic">Interested in</label>
         <select id="cf-topic" name="topic">
+          <optgroup label="Top 5 Global AI Services">
+            <option data-svc="document-automation">AI Document Automation</option>
+            <option data-svc="ai-onboarding">AI Onboarding &amp; Knowledge Systems</option>
+            <option data-svc="cloud-migration">Cloud Migration &amp; Modernization</option>
+            <option data-svc="advisory">Technical Advisory &amp; AI Strategy</option>
+            <option data-svc="audit">IT, Security &amp; AI Audits</option>
+          </optgroup>
           <optgroup label="Core services">
             <option data-svc="audit">Audit &amp; forensics</option>
             <option data-svc="native-ai ai-implementation">Native-AI &amp; MCP</option>
@@ -134,7 +137,8 @@
         <button class="btn btn-primary" type="submit">Send <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
         <a class="btn btn-ghost" href="https://wa.me/27646999877" target="_blank" rel="noopener">WhatsApp me</a>
       </div>
-      <p class="note mt-2">This form opens your mail client (no third-party tracker). Prefer direct? <a href="mailto:ai@ionity.today" style="color:var(--cyan)">ai@ionity.today</a> · <a href="https://wa.me/27646999877" target="_blank" rel="noopener" style="color:var(--cyan)">WhatsApp</a></p>
+      <p id="contactStatus" class="note mt-2" role="status" aria-live="polite" style="display:none"></p>
+      <p class="note mt-2">Notifies Johan, <a href="mailto:ai@ionity.today" style="color:var(--cyan)">ai@ionity.today</a> &amp; <a href="mailto:robin.d@ionity.today" style="color:var(--cyan)">robin.d@ionity.today</a> via Cloudflare Worker + Firebase Mailer. Prefer direct? <a href="https://wa.me/27646999877" target="_blank" rel="noopener" style="color:var(--cyan)">WhatsApp</a></p>
     </form>
     <div class="reveal d1">
       <div class="hud">
@@ -305,5 +309,6 @@
 <script defer src="assets/js/backdrop.bundle.js?v=193"></script>
 <!-- DMCA badge helper (makes the protection badge verifiable) -->
 <script src="https://images.dmca.com/Badges/DMCABadgeHelper.min.js" async></script>
+<script src="assets/js/contact-mailer.js" defer></script>
 </body>
 </html>
