@@ -238,3 +238,151 @@
     addEventListener('load', () => { navigator.serviceWorker.register('/sw.js').catch(() => {}); });
   }
 })();
+
+
+/* ============================================================================
+   Glossy 3D Mouse-Follow Engine (Ionity Enterprise SSO tactile depth)
+   Applies smooth damped 3D perspective tilt + dynamic glossy specular glare
+   to all cards/blocks across every page while visible in viewport.
+   ========================================================================== */
+(() => {
+  'use strict';
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+  const SELECTOR = '.card, .anatomy-card, .feature, .hud, .team-card, .free-card, .browser';
+
+  function initGlossy3D() {
+    const els = Array.from(document.querySelectorAll(SELECTOR)).filter(
+      (el) => !el.parentElement || !el.parentElement.closest(SELECTOR)
+    );
+    if (!els.length) return;
+
+    const items = els.map((el) => {
+      el.classList.add('ion-tilt-block');
+      if (!el.querySelector(':scope > .ion-gloss-layer')) {
+        const gloss = document.createElement('span');
+        gloss.className = 'ion-gloss-layer';
+        gloss.setAttribute('aria-hidden', 'true');
+        el.appendChild(gloss);
+      }
+      const isLarge = el.classList.contains('feature') || el.classList.contains('wide');
+      return {
+        el,
+        maxDeg: isLarge ? 3.4 : 5.6,
+        rx: 0, ry: 0,
+        trx: 0, try_: 0,
+        gx: 50, gy: 18,
+        tgx: 50, tgy: 18,
+        visible: true
+      };
+    });
+
+    if (!window.matchMedia('(hover: hover) and (pointer: fine)').matches) return;
+
+    if ('IntersectionObserver' in window) {
+      const io = new IntersectionObserver((entries) => {
+        for (const entry of entries) {
+          const it = items.find((x) => x.el === entry.target);
+          if (it) it.visible = entry.isIntersecting;
+        }
+      }, { rootMargin: '120px' });
+      items.forEach((it) => io.observe(it.el));
+    }
+
+    let mouseX = window.innerWidth * 0.5;
+    let mouseY = window.innerHeight * 0.35;
+    let active = false;
+    let rafId = 0;
+
+    function step() {
+      let moving = false;
+      const vw = window.innerWidth || 1;
+      const vh = window.innerHeight || 1;
+
+      for (const it of items) {
+        if (!it.visible) continue;
+        if (it.el.classList.contains('reveal') && !it.el.classList.contains('in')) continue;
+        const rect = it.el.getBoundingClientRect();
+        if (rect.width === 0 || rect.height === 0) continue;
+
+        const cx = rect.left + rect.width * 0.5;
+        const cy = rect.top + rect.height * 0.5;
+        const dx = mouseX - cx;
+        const dy = mouseY - cy;
+        const dist = Math.hypot(dx, dy);
+        const radius = Math.max(vw, vh) * 0.72;
+
+        if (active && dist < radius) {
+          // Attenuate smoothly with distance; strongest when cursor is over or right next to block (just like SSO video)
+          const inside =
+            mouseX >= rect.left && mouseX <= rect.right &&
+            mouseY >= rect.top && mouseY <= rect.bottom;
+          const falloff = inside ? 1 : Math.pow(Math.max(0, 1 - dist / radius), 1.35) * 0.72;
+
+          const nx = Math.max(-1.25, Math.min(1.25, dx / (rect.width * 0.6 + 140)));
+          const ny = Math.max(-1.25, Math.min(1.25, dy / (rect.height * 0.6 + 140)));
+
+          it.try_ = nx * it.maxDeg * falloff;
+          it.trx = -ny * it.maxDeg * falloff;
+
+          // Specular light position (% across card)
+          it.tgx = Math.max(-15, Math.min(115, ((mouseX - rect.left) / rect.width) * 100));
+          it.tgy = Math.max(-15, Math.min(115, ((mouseY - rect.top) / rect.height) * 100));
+        } else {
+          it.trx = 0;
+          it.try_ = 0;
+          it.tgx = 50;
+          it.tgy = 18;
+        }
+
+        it.rx += (it.trx - it.rx) * 0.09;
+        it.ry += (it.try_ - it.ry) * 0.09;
+        it.gx += (it.tgx - it.gx) * 0.11;
+        it.gy += (it.tgy - it.gy) * 0.11;
+
+        if (
+          Math.abs(it.trx - it.rx) > 0.015 ||
+          Math.abs(it.try_ - it.ry) > 0.015 ||
+          Math.abs(it.tgx - it.gx) > 0.15 ||
+          Math.abs(it.tgy - it.gy) > 0.15
+        ) {
+          moving = true;
+        }
+
+        it.el.style.transform = `perspective(1100px) rotateX(${it.rx.toFixed(2)}deg) rotateY(${it.ry.toFixed(2)}deg)`;
+        it.el.style.setProperty('--gx', `${it.gx.toFixed(1)}%`);
+        it.el.style.setProperty('--gy', `${it.gy.toFixed(1)}%`);
+      }
+
+      if (moving) {
+        rafId = requestAnimationFrame(step);
+      } else {
+        rafId = 0;
+      }
+    }
+
+    function kick() {
+      if (!rafId) rafId = requestAnimationFrame(step);
+    }
+
+    window.addEventListener('mousemove', (e) => {
+      mouseX = e.clientX;
+      mouseY = e.clientY;
+      active = true;
+      kick();
+    }, { passive: true });
+
+    document.addEventListener('mouseleave', () => {
+      active = false;
+      kick();
+    }, { passive: true });
+
+    window.addEventListener('scroll', kick, { passive: true });
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initGlossy3D);
+  } else {
+    initGlossy3D();
+  }
+})();
