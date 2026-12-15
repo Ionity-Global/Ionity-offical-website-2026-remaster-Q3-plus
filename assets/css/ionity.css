@@ -1523,17 +1523,18 @@ footer.foot .brand .wm {
 
 /* Animated shimmer / glance on "tomorrow, today" */
 .tt-glance {
-  background: linear-gradient(110deg, #00d2ff 20%, #ffffff 48%, #4da6ff 62%, #00d2ff 85%);
-  background-size: 240% 100%;
+  background-image:
+    linear-gradient(105deg, #00d2ff 0 40%, #ccf7ff 47%, #ffffff 50%, #ccf7ff 53%, #00d2ff 60% 100%),
+    linear-gradient(#00d2ff, #00d2ff);
+  background-size: 260% 100%, 100% 100%;
+  background-repeat: no-repeat;
+  background-position: 165% 0, 0 0;
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
-  filter: drop-shadow(0 0 10px rgba(0, 210, 255, 0.5));
-  animation: ttGlance 3.4s ease-in-out infinite;
-}
-@keyframes ttGlance {
-  0% { background-position: 120% 0; }
-  100% { background-position: -120% 0; }
+  -webkit-text-fill-color: transparent;
+  filter: drop-shadow(0 0 10px rgba(0, 210, 255, 0.55));
+  animation: headDigit 5.5s linear infinite;
 }
 
 
@@ -1764,14 +1765,20 @@ section.wrap.svc-group .card:hover {
 }
 
 
-/* Bright orange first word with animated glare on Services cards */
+/* Bright NEON orange first word with animated glare on Services cards */
 .svc-lead-word {
-  background: linear-gradient(110deg, #ff8c00 18%, #fff1d6 48%, #ff9500 65%, #ff6a00 88%);
-  background-size: 240% 100%;
+  display: inline-block;
+  background-image:
+    linear-gradient(105deg, #ff8800 0 38%, #ffc400 45%, #ffffff 50%, #ffc400 55%, #ff8800 62% 100%),
+    linear-gradient(90deg, #ff7b00, #ffa200);
+  background-size: 260% 100%, 100% 100%;
+  background-repeat: no-repeat;
+  background-position: 165% 0, 0 0;
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
   -webkit-text-fill-color: transparent;
-  filter: drop-shadow(0 0 10px rgba(255, 149, 0, 0.55));
-  animation: ttGlance 3.8s ease-in-out infinite;
+  text-shadow: none;
+  filter: drop-shadow(0 0 10px rgba(255, 136, 0, 0.85)) drop-shadow(0 0 22px rgba(255, 162, 0, 0.45));
+  animation: headDigit 5.2s linear infinite;
 }
