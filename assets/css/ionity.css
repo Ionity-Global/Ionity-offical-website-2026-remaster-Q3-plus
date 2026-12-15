@@ -1746,3 +1746,19 @@ section.svc-group:hover .svc-corner-ico {
   border-color: rgba(255, 149, 0, 0.65);
   color: #fff;
 }
+
+
+/* Orange-to-cyan gradient edge border on service blocks */
+section.wrap.svc-group .card {
+  border: 1px solid transparent !important;
+  background:
+    linear-gradient(145deg, rgba(11, 15, 26, 0.94), rgba(8, 12, 22, 0.96)) padding-box,
+    linear-gradient(135deg, rgba(255, 149, 0, 0.72), rgba(0, 210, 255, 0.45) 55%, rgba(255, 149, 0, 0.25)) border-box !important;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.38), 0 0 18px rgba(255, 149, 0, 0.08);
+}
+section.wrap.svc-group .card:hover {
+  background:
+    linear-gradient(145deg, rgba(14, 20, 34, 0.96), rgba(9, 14, 26, 0.96)) padding-box,
+    linear-gradient(135deg, rgba(255, 149, 0, 0.95), rgba(0, 210, 255, 0.8) 55%, rgba(255, 149, 0, 0.5)) border-box !important;
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.48), 0 0 24px rgba(255, 149, 0, 0.22), 0 0 20px rgba(0, 210, 255, 0.14);
+}
