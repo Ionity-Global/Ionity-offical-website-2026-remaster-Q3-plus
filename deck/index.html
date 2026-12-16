@@ -1,0 +1,713 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Executive Deck &amp; Portfolio · Johan Wilhelm van Antwerp — Ionity Global</title>
+<meta name="description" content="Official Executive Short Deck, Founder Profile (Johan Wilhelm van Antwerp), and Ionity Global Portfolio V7 Rev 2. Interactive digital card &amp; instant PDF downloads.">
+<meta name="author" content="Johan Wilhelm van Antwerp — Ionity Global (Pty) Ltd">
+<link rel="canonical" href="https://ionity.co.za/deck/">
+<meta name="theme-color" content="#030718">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="Executive Deck &amp; Portfolio · Johan Wilhelm van Antwerp · Ionity Global">
+<meta property="og:description" content="AI &amp; IoT Solutionist &amp; Toolmaker. Download the Ionity Short Deck, Founder Dossier, and Global Portfolio V7 Rev 2.">
+<meta property="og:image" content="https://ionity.co.za/deck/card-assets/card.jpg">
+<meta property="og:url" content="https://ionity.co.za/deck/">
+<meta property="og:type" content="profile">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Executive Deck &amp; Portfolio · Ionity Global">
+<meta name="twitter:description" content="Interactive digital card + official PDF downloads: Ionity Short Deck, Founder Dossier &amp; Global Portfolio V7 Rev 2.">
+<meta name="twitter:image" content="https://ionity.co.za/deck/card-assets/card.jpg">
+<link rel="icon" href="/assets/img/favicon.ico?v=192">
+<link rel="apple-touch-icon" href="/deck/card-assets/icon.png">
+<link rel="preload" as="image" href="/deck/card-assets/card.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+@property --a{syntax:"<angle>";inherits:false;initial-value:0deg}
+:root{
+  --blue:#3a9eff;
+  --cyan:#00c6ff;
+  --orange:#ff6a00;
+  --ink:#030718;
+  --glass:rgba(6,16,56,.76);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;min-height:100%}
+body{
+  min-height:100%;
+  background:radial-gradient(110% 80% at 50% 24%,#0c1f78 0%,#07124a 34%,#040a26 68%,var(--ink) 100%);
+  background-attachment:fixed;
+  color:#fff;
+  font-family:Poppins,system-ui,-apple-system,"Segoe UI",sans-serif;
+  overflow-x:hidden;
+  -webkit-font-smoothing:antialiased;
+  -webkit-tap-highlight-color:transparent;
+}
+#sky{position:fixed;inset:0;width:100%;height:100%;display:block;z-index:0;animation:fade 2.2s both}
+.vig{position:fixed;inset:0;pointer-events:none;z-index:1;background:radial-gradient(75% 65% at 50% 45%,transparent 55%,rgba(2,4,16,.78) 100%)}
+#flash{position:fixed;inset:0;z-index:1;background:radial-gradient(70% 55% at var(--fx,50%) 0%,rgba(140,200,255,.62),transparent 70%);opacity:0;pointer-events:none;mix-blend-mode:screen}
+
+/* Top site navigation */
+.deck-nav{
+  position:sticky;top:0;z-index:30;
+  display:flex;align-items:center;justify-content:space-between;gap:16px;
+  padding:12px clamp(16px,4vw,40px);
+  background:rgba(3,7,24,.68);
+  backdrop-filter:blur(16px) saturate(140%);
+  -webkit-backdrop-filter:blur(16px) saturate(140%);
+  border-bottom:1px solid rgba(0,198,255,.18);
+}
+.deck-brand{display:inline-flex;align-items:center;gap:12px;text-decoration:none;color:#fff}
+.deck-brand img{height:40px;width:auto;filter:drop-shadow(0 0 12px rgba(0,198,255,.5))}
+.deck-brand span{font-family:"Space Grotesk",Poppins,sans-serif;font-weight:700;font-size:13px;letter-spacing:.26em;text-transform:uppercase;color:var(--cyan);text-shadow:0 0 14px rgba(0,198,255,.7)}
+.deck-links{display:flex;flex-wrap:wrap;align-items:center;gap:6px 18px;font-size:12.5px;letter-spacing:.1em;text-transform:uppercase}
+.deck-links a{color:#cfe4ff;text-decoration:none;padding:5px 2px;border-bottom:1px solid transparent;transition:.2s}
+.deck-links a:hover,.deck-links a[aria-current="page"]{color:#fff;border-color:var(--cyan);text-shadow:0 0 12px var(--cyan)}
+.deck-links .pill-nav{
+  padding:6px 14px;border-radius:999px;
+  background:linear-gradient(135deg,rgba(255,106,0,.2),rgba(0,198,255,.22));
+  border:1px solid rgba(255,138,43,.55);color:#fff;font-weight:600;
+}
+
+/* Landing Stage (1:1 ASSETS-IONITY-2026-/card/ aesthetic) */
+.card-hero{
+  position:relative;z-index:2;
+  min-height:calc(100dvh - 66px);
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  gap:clamp(14px,2.5vh,24px);
+  padding:clamp(18px,3vh,34px) 18px clamp(24px,4vh,40px);
+}
+.hero-kicker{
+  display:inline-flex;align-items:center;gap:10px;
+  font:600 11.5px/1 "JetBrains Mono",monospace;
+  letter-spacing:.28em;text-transform:uppercase;color:#ffb067;
+  padding:7px 16px;border-radius:999px;
+  background:rgba(255,106,0,.1);border:1px solid rgba(255,138,43,.4);
+  box-shadow:0 0 24px rgba(255,106,0,.2);
+  animation:rise .8s .2s both;
+}
+.stage{
+  perspective:1100px;
+  width:min(92vw,720px);
+  min-width:260px;
+  animation:float 7s ease-in-out 1.6s infinite;
+}
+.bcard{
+  position:relative;aspect-ratio:2752/1536;border-radius:clamp(12px,2.2vw,18px);padding:2px;
+  transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transform-style:preserve-3d;
+  background:conic-gradient(from var(--a),#0a3cff,#00c6ff 12%,#eaf6ff 18%,#00c6ff 24%,#0a3cff 40%,#06208f 60%,#00c6ff 82%,#0a3cff);
+  box-shadow:0 24px 75px -14px rgba(0,60,255,.85),0 0 var(--glow,42px) rgba(0,150,255,var(--ga,.42));
+  animation:power 1.6s cubic-bezier(.2,.8,.2,1) both,spin 5s linear infinite;
+  transition:box-shadow .25s;cursor:pointer;
+}
+.face{position:relative;width:100%;height:100%;border-radius:inherit;overflow:hidden;background:#06103c}
+.face img{display:block;width:100%;height:100%;object-fit:cover;user-select:none;-webkit-user-drag:none}
+#bolt{position:absolute;inset:0;width:100%;height:100%;mix-blend-mode:screen;pointer-events:none;
+  -webkit-mask-image:linear-gradient(90deg,transparent 29%,#000 36%);mask-image:linear-gradient(90deg,transparent 29%,#000 36%)}
+.holo{position:absolute;inset:0;pointer-events:none;mix-blend-mode:color-dodge;opacity:.24;
+  background:linear-gradient(115deg,transparent 20%,#00e1ff 36%,#7a5cff 46%,#00ffc8 54%,transparent 70%);
+  background-size:260% 260%;background-position:var(--gx,50%) var(--gy,50%)}
+.glare{position:absolute;inset:-40%;pointer-events:none;mix-blend-mode:soft-light;
+  background:radial-gradient(34% 34% at var(--gx,50%) var(--gy,30%),rgba(255,255,255,.65),transparent 70%)}
+.sweep{position:absolute;inset:0;pointer-events:none;background:linear-gradient(105deg,transparent 42%,rgba(170,220,255,.28) 50%,transparent 58%);
+  background-size:300% 100%;animation:sweep 6.5s ease-in-out infinite}
+.hs{position:absolute;left:65.5%;width:30%;height:8%;border-radius:8px;z-index:3;transition:.2s}
+.hs:hover,.hs:focus-visible{background:rgba(0,198,255,.18);box-shadow:0 0 0 1px rgba(0,198,255,.75),0 0 22px rgba(0,198,255,.55);outline:none}
+
+.ai{
+  display:flex;align-items:center;gap:10px;
+  font:500 clamp(12px,1.8vh,14px)/1 "JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  letter-spacing:.06em;color:#9fd8ff;white-space:nowrap;min-height:1.4em;
+  animation:rise .9s .55s both;
+}
+.ai .dot{width:8px;height:8px;border-radius:50%;background:#00ffc8;box-shadow:0 0 12px #00ffc8;animation:blink 1.6s infinite}
+.ai .tag{color:#fff;font-weight:700}
+.ai #ty::after{content:"▍";color:var(--cyan);animation:blink .9s steps(1) infinite}
+.ai button{all:unset;cursor:pointer;display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;
+  box-shadow:0 0 0 1px rgba(0,198,255,.65);transition:.2s}
+.ai button:hover,.ai button:focus-visible,.ai button.on{background:rgba(0,198,255,.24);box-shadow:0 0 0 1px #00c6ff,0 0 16px rgba(0,198,255,.85)}
+.ai button svg{width:14px;height:14px;stroke:#bfe9ff;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+
+.info{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 26px;font-weight:300;font-size:clamp(14px,2vh,17px);
+  letter-spacing:.02em;animation:rise .9s .7s both}
+.info a{color:#dcebff;text-decoration:none;display:inline-flex;align-items:center;gap:8px;padding:5px 2px;border-bottom:1px solid transparent;transition:.2s}
+.info a:hover,.info a:focus-visible{color:#fff;border-color:var(--cyan);outline:none;text-shadow:0 0 14px var(--cyan)}
+.info svg{width:18px;height:18px;stroke:var(--cyan);fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex:none;filter:drop-shadow(0 0 5px var(--cyan))}
+
+.hero-actions{
+  display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:16px 22px;
+  margin-top:4px;animation:rise .9s .9s both;
+}
+.ctaw{position:relative;display:inline-flex}
+.ring{position:absolute;inset:0;border-radius:999px;border:1px solid rgba(0,198,255,.7);animation:ring 2.8s ease-out infinite;pointer-events:none}
+.ring+.ring{animation-delay:1.4s}
+.cta{
+  position:relative;display:inline-flex;align-items:center;gap:12px;padding:15px 34px 15px 38px;border-radius:999px;color:#fff;
+  text-decoration:none;font-weight:700;font-size:clamp(14px,2vh,17px);letter-spacing:.22em;text-transform:uppercase;
+  background:linear-gradient(135deg,#0a3cff 0%,#1f8fff 55%,#00c6ff 100%);
+  box-shadow:0 0 0 1px rgba(170,225,255,.6) inset,0 10px 40px -6px rgba(0,140,255,.9),0 0 70px -8px rgba(0,198,255,.9);
+  animation:breathe 2.8s 2s ease-in-out infinite;overflow:hidden;transition:transform .18s;
+}
+.cta::before{content:"";position:absolute;inset:0;background:linear-gradient(100deg,transparent 30%,rgba(255,255,255,.5) 50%,transparent 70%);
+  transform:translateX(-120%);animation:shine 3.4s 2.2s ease-in-out infinite}
+.cta:hover{transform:translateY(-2px) scale(1.03)}.cta:active{transform:scale(.97)}
+.cta svg{width:20px;height:20px;stroke:#fff;fill:none;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;position:relative;transition:transform .2s}
+.cta:hover svg{transform:translateY(3px)}
+.cta-secondary{
+  display:inline-flex;align-items:center;gap:10px;padding:14px 26px;border-radius:999px;
+  color:#eaf6ff;text-decoration:none;font-weight:600;font-size:13.5px;letter-spacing:.18em;text-transform:uppercase;
+  background:rgba(8,20,68,.72);border:1px solid rgba(0,198,255,.45);
+  box-shadow:0 0 28px rgba(0,198,255,.2);transition:.2s;
+}
+.cta-secondary:hover{background:rgba(0,198,255,.18);border-color:#00c6ff;transform:translateY(-2px)}
+
+/* Vault Section */
+.vault{
+  position:relative;z-index:2;
+  max-width:1220px;margin:0 auto;
+  padding:36px clamp(18px,4vw,36px) 84px;
+}
+.vault-head{text-align:center;max-width:780px;margin:0 auto 38px}
+.vault-head .eyebrow{
+  display:inline-block;font:600 12px/1 "JetBrains Mono",monospace;
+  letter-spacing:.3em;text-transform:uppercase;color:#ff8a2b;
+  text-shadow:0 0 16px rgba(255,106,0,.6);margin-bottom:12px;
+}
+.vault-head h1{
+  font-family:"Space Grotesk",Poppins,sans-serif;
+  font-size:clamp(28px,4.4vw,48px);font-weight:700;letter-spacing:.04em;line-height:1.1;
+  background:linear-gradient(95deg,#fff 20%,#bfe9ff 65%,#00c6ff 100%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.vault-head p{margin-top:12px;color:#c7dcff;font-weight:300;font-size:clamp(15px,1.9vw,17.5px);line-height:1.6}
+
+/* 3D Glossy Download Cards */
+.deck-grid{
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;
+  perspective:1200px;
+}
+.dcard-wrap{display:flex;perspective:1100px}
+.dcard{
+  position:relative;width:100%;border-radius:20px;padding:2px;
+  transform:rotateX(var(--drx,0deg)) rotateY(var(--dry,0deg));
+  transform-style:preserve-3d;
+  background:conic-gradient(from var(--a),#0a3cff,#00c6ff 14%,#ff7b1c 22%,#00c6ff 32%,#0a3cff 54%,#06208f 76%,#00c6ff 92%,#0a3cff);
+  box-shadow:0 22px 64px -16px rgba(0,60,255,.8),0 0 36px rgba(0,170,255,.24);
+  animation:spin 7s linear infinite;
+  transition:transform .16s ease-out,box-shadow .25s ease;
+}
+.dcard:hover{
+  box-shadow:0 28px 80px -12px rgba(0,140,255,.95),0 0 48px rgba(255,106,0,.32);
+}
+.dcard-inner{
+  position:relative;height:100%;border-radius:18px;
+  background:linear-gradient(165deg,rgba(10,24,78,.94) 0%,rgba(5,12,42,.97) 60%,rgba(3,8,28,.99) 100%);
+  padding:26px 24px 24px;
+  display:flex;flex-direction:column;gap:14px;overflow:hidden;
+}
+.dcard-inner::before{
+  content:"";position:absolute;inset:-30%;pointer-events:none;
+  background:radial-gradient(40% 40% at var(--dgx,50%) var(--dgy,20%),rgba(255,255,255,.18),transparent 70%);
+  mix-blend-mode:screen;
+}
+.dcard-top{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.dcard-num{
+  font:600 11.5px/1 "JetBrains Mono",monospace;letter-spacing:.18em;text-transform:uppercase;
+  color:#ff8a2b;padding:6px 11px;border-radius:999px;
+  background:rgba(255,106,0,.12);border:1px solid rgba(255,138,43,.45);
+}
+.dcard-size{
+  font:500 11.5px/1 "JetBrains Mono",monospace;letter-spacing:.1em;color:#9fd8ff;
+}
+.dcard-icon{
+  width:52px;height:52px;border-radius:14px;display:grid;place-items:center;
+  background:linear-gradient(135deg,rgba(10,60,255,.35),rgba(0,198,255,.2));
+  border:1px solid rgba(0,198,255,.45);
+  box-shadow:0 0 24px rgba(0,198,255,.25);
+}
+.dcard-icon svg{width:26px;height:26px;stroke:var(--cyan);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.dcard h2{
+  font-family:"Space Grotesk",Poppins,sans-serif;
+  font-size:23px;font-weight:700;line-height:1.2;color:#fff;
+}
+.dcard h2 .lead-orange{
+  color:#ff7b1c;
+  text-shadow:0 0 18px rgba(255,106,0,.55);
+}
+.dcard-file{
+  font:400 11.5px/1.4 "JetBrains Mono",monospace;color:#7fb2f0;
+  word-break:break-word;
+}
+.dcard-desc{color:#d3e5ff;font-weight:300;font-size:14.5px;line-height:1.6;flex:1}
+.dcard-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:2px}
+.dcard-tags span{
+  font:600 10px/1 "JetBrains Mono",monospace;letter-spacing:.1em;text-transform:uppercase;
+  padding:5px 9px;border-radius:6px;color:#bfe9ff;
+  background:rgba(0,198,255,.1);border:1px solid rgba(0,198,255,.26);
+}
+.dcard-btns{display:flex;flex-direction:column;gap:10px;margin-top:8px;position:relative;z-index:2}
+.btn-dl{
+  display:inline-flex;align-items:center;justify-content:center;gap:10px;
+  padding:14px 18px;border-radius:12px;color:#fff;text-decoration:none;
+  font-weight:700;font-size:13px;letter-spacing:.16em;text-transform:uppercase;
+  background:linear-gradient(135deg,#0a3cff 0%,#1f8fff 55%,#00c6ff 100%);
+  box-shadow:0 0 0 1px rgba(170,225,255,.55) inset,0 10px 30px -8px rgba(0,140,255,.9);
+  transition:transform .16s,box-shadow .2s;
+}
+.btn-dl:hover{transform:translateY(-2px);box-shadow:0 0 0 1px #fff inset,0 14px 36px -6px rgba(0,198,255,1)}
+.btn-dl svg,.btn-prev svg{width:17px;height:17px;stroke:currentColor;fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.btn-row-sub{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.btn-prev{
+  display:inline-flex;align-items:center;justify-content:center;gap:7px;
+  padding:10px 12px;border-radius:10px;color:#cfe7ff;text-decoration:none;cursor:pointer;
+  font:600 11.5px/1 Poppins,sans-serif;letter-spacing:.1em;text-transform:uppercase;
+  background:rgba(255,255,255,.05);border:1px solid rgba(0,198,255,.32);
+  transition:.18s;
+}
+.btn-prev:hover{background:rgba(0,198,255,.16);color:#fff;border-color:var(--cyan)}
+
+/* Inline PDF Reader */
+.viewer-box{
+  margin-top:34px;border-radius:20px;padding:2px;
+  background:linear-gradient(135deg,rgba(0,198,255,.6),rgba(10,60,255,.4),rgba(255,106,0,.5));
+  box-shadow:0 24px 70px -16px rgba(0,40,160,.9);
+}
+.viewer-inner{
+  border-radius:18px;background:rgba(4,10,36,.95);padding:18px 20px 20px;
+}
+.viewer-bar{
+  display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;
+  padding-bottom:14px;margin-bottom:14px;border-bottom:1px solid rgba(0,198,255,.2);
+}
+.viewer-title{
+  display:flex;align-items:center;gap:10px;
+  font-family:"Space Grotesk",Poppins,sans-serif;font-weight:700;font-size:16px;color:#fff;
+}
+.viewer-title i{width:9px;height:9px;border-radius:50%;background:var(--cyan);box-shadow:0 0 10px var(--cyan)}
+.viewer-tabs{display:flex;flex-wrap:wrap;gap:8px}
+.vtab{
+  all:unset;cursor:pointer;padding:7px 14px;border-radius:999px;
+  font:600 11.5px/1 "JetBrains Mono",monospace;letter-spacing:.08em;text-transform:uppercase;
+  color:#b9d8ff;background:rgba(0,198,255,.08);border:1px solid rgba(0,198,255,.28);transition:.18s;
+}
+.vtab:hover,.vtab.active{color:#fff;background:linear-gradient(135deg,#0a3cff,#00c6ff);border-color:#9fd8ff;box-shadow:0 0 18px rgba(0,198,255,.5)}
+.viewer-frame{
+  width:100%;height:min(76vh,720px);border:1px solid rgba(0,198,255,.22);border-radius:12px;background:#070d24;
+}
+
+/* Footer */
+.deck-foot{
+  position:relative;z-index:2;
+  border-top:1px solid rgba(0,198,255,.18);
+  background:rgba(2,5,18,.82);
+  padding:32px 20px 38px;text-align:center;
+  font-size:12.5px;color:#89a8d8;line-height:1.8;
+}
+.deck-foot b{display:block;font-size:14px;letter-spacing:.26em;color:#fff;text-transform:uppercase;margin-bottom:6px}
+.deck-foot b i{font-style:normal;color:var(--cyan);text-shadow:0 0 14px rgba(0,198,255,.85)}
+.deck-foot-links{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 18px;margin-top:10px}
+.deck-foot-links a{color:#bfe2ff;text-decoration:none}
+.deck-foot-links a:hover{color:#fff;text-decoration:underline}
+
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes spin{to{--a:360deg}}
+@keyframes float{50%{transform:translateY(-8px)}}
+@keyframes blink{50%{opacity:.25}}
+@keyframes power{0%{opacity:0;scale:.9;filter:brightness(3.2) saturate(0)}16%{opacity:1;filter:brightness(2.3)}24%{opacity:.35}
+  32%{opacity:1;filter:brightness(1.6)}40%{opacity:.7}100%{opacity:1;scale:1;filter:none}}
+@keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+@keyframes sweep{0%,55%{background-position:120% 0}100%{background-position:-60% 0}}
+@keyframes shine{0%,60%{transform:translateX(-120%)}100%{transform:translateX(120%)}}
+@keyframes ring{from{transform:scale(1);opacity:.8}to{transform:scale(1.2,1.65);opacity:0}}
+@keyframes breathe{50%{box-shadow:0 0 0 1px rgba(210,240,255,.9) inset,0 12px 50px -4px rgba(0,150,255,1),0 0 100px -6px rgba(0,198,255,1)}}
+
+@media (max-width:980px){
+  .deck-grid{grid-template-columns:1fr;max-width:560px;margin:0 auto}
+  .deck-nav{flex-direction:column;align-items:center;gap:10px}
+  .deck-links{justify-content:center}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</head>
+<body>
+<canvas id="sky" aria-hidden="true"></canvas>
+<div class="vig" aria-hidden="true"></div>
+<div id="flash" aria-hidden="true"></div>
+
+<header class="deck-nav">
+  <a class="deck-brand" href="/index.html" aria-label="Ionity Global Home">
+    <img src="/assets/img/wordmark.png" alt="Ionity Global" width="87" height="58">
+    <span>IONITY GLOBAL</span>
+  </a>
+  <nav class="deck-links" aria-label="Primary">
+    <a href="/index.html">Home</a>
+    <a href="/services.html">Services</a>
+    <a href="/software.html">Software</a>
+    <a href="/about.html">About &amp; Team</a>
+    <a href="/compliance-global/">Standards Globally</a>
+    <a href="/gdpr/">GDPR</a>
+    <a href="/deck/" aria-current="page" class="pill-nav">Deck &amp; Portfolio</a>
+    <a href="/contact.html">Contact</a>
+  </nav>
+</header>
+
+<section class="card-hero" aria-label="Interactive Digital Business Card">
+  <div class="hero-kicker">JOHAN WILHELM VAN ANTWERP · EXECUTIVE CARD &amp; DECK VAULT</div>
+
+  <div class="stage">
+    <div class="bcard" id="card">
+      <div class="face">
+        <img src="/deck/card-assets/card.jpg" width="1376" height="768" alt="Ionity business card: Johan Wilhelm van Antwerp, AI &amp; IoT Solutionist &amp; Toolmaker, Centurion, South Africa">
+        <canvas id="bolt" aria-hidden="true"></canvas>
+        <a class="hs" style="top:51%" href="tel:+27646999877" aria-label="Call +27 646 999 877"></a>
+        <a class="hs" style="top:60.5%" href="mailto:ai@ionity.today" aria-label="Email ai@ionity.today"></a>
+        <a class="hs" style="top:71%" href="https://www.ionity.co.za" aria-label="ionity.co.za"></a>
+        <a class="hs" style="top:79%" href="https://www.ionity.today" aria-label="ionity.today"></a>
+        <div class="holo"></div><div class="sweep"></div><div class="glare"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="ai" aria-live="off">
+    <i class="dot"></i><span class="tag">AEDi</span><span id="ty"></span>
+    <button id="say" type="button" aria-label="Play spoken introduction" title="Hear spoken intro">
+      <svg viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9H4zM16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/></svg>
+    </button>
+  </div>
+
+  <div class="info">
+    <a href="tel:+27646999877"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>+27 646 999 877</a>
+    <a href="mailto:ai@ionity.today"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>ai@ionity.today</a>
+    <a href="/deck/card-assets/contact.vcf" download="Johan-Wilhelm-van-Antwerp.vcf"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0M19 4v6M16 7h6"/></svg>Save Contact (.vcf)</a>
+  </div>
+
+  <div class="hero-actions">
+    <div class="ctaw">
+      <i class="ring"></i><i class="ring"></i>
+      <a class="cta" href="#vault"><span>Download Decks</span><svg viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a>
+    </div>
+    <a class="cta-secondary" href="/contact.html">Start a Project →</a>
+  </div>
+</section>
+
+<main class="vault" id="vault">
+  <header class="vault-head">
+    <span class="eyebrow">OFFICIAL DOCUMENTS · POLICY 986 AED</span>
+    <h1>Executive Deck &amp; Portfolio Vault</h1>
+    <p>Download or preview our official executive short deck, founder engineering dossier, and full Ionity Global B2B &amp; enterprise capability portfolio.</p>
+  </header>
+
+  <section class="deck-grid" aria-label="Official PDF Downloads">
+    <!-- 01: Ionity Short Deck -->
+    <div class="dcard-wrap">
+      <article class="dcard" data-tilt-card>
+        <div class="dcard-inner">
+          <div class="dcard-top">
+            <span class="dcard-num">01 · EXECUTIVE DECK</span>
+            <span class="dcard-size">40.0 MB · PDF</span>
+          </div>
+          <div class="dcard-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4M7 8h4M7 11h10"/></svg>
+          </div>
+          <h2><span class="lead-orange">Ionity</span> Short Deck</h2>
+          <p class="dcard-file">Ionity short_Desk.pdf</p>
+          <p class="dcard-desc">High-impact executive presentation covering Ionity Global’s Native-AI architecture, custom local AI mainframes, scalable cloud infrastructure, automation, and rapid enterprise deployment.</p>
+          <div class="dcard-tags">
+            <span>Native-AI</span>
+            <span>5 Pillars</span>
+            <span>Executive Overview</span>
+          </div>
+          <div class="dcard-btns">
+            <a class="btn-dl" href="/deck/files/ionity-short-deck.pdf" download="Ionity short_Desk.pdf" type="application/pdf">
+              Download Short Deck
+              <svg viewBox="0 0 24 24"><path d="M12 4v12M7 11l5 5 5-5M5 20h14"/></svg>
+            </a>
+            <div class="btn-row-sub">
+              <button type="button" class="btn-prev" data-preview="/deck/files/ionity-short-deck.pdf" data-title="01 · Ionity Short Deck (40 MB)">
+                <svg viewBox="0 0 24 24"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/></svg>
+                Preview Here
+              </button>
+              <a class="btn-prev" href="/deck/files/ionity-short-deck.pdf" target="_blank" rel="noopener">
+                Open Tab ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <!-- 02: Founder Profile -->
+    <div class="dcard-wrap">
+      <article class="dcard" data-tilt-card>
+        <div class="dcard-inner">
+          <div class="dcard-top">
+            <span class="dcard-num">02 · FOUNDER DOSSIER</span>
+            <span class="dcard-size">6.7 MB · PDF</span>
+          </div>
+          <div class="dcard-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 20a8 8 0 0 1 16 0"/><path d="M16 3.5l2 2 3.5-3.5"/></svg>
+          </div>
+          <h2><span class="lead-orange">Founder</span> — Johan Wilhelm van Antwerp</h2>
+          <p class="dcard-file">Founder_Johan_Wilhelm_van_Antwerp.docx.pdf</p>
+          <p class="dcard-desc">Complete credential &amp; leadership dossier of Johan Wilhelm van Antwerp — Director, Founder, AI &amp; IoT Solutionist, Design Engineer &amp; Toolmaker bridging software intelligence and physical systems.</p>
+          <div class="dcard-tags">
+            <span>Founder &amp; CEO</span>
+            <span>Solutionist</span>
+            <span>ORCID 0009-0005-7181-0347</span>
+          </div>
+          <div class="dcard-btns">
+            <a class="btn-dl" href="/deck/files/founder-johan-wilhelm-van-antwerp.pdf" download="Founder_Johan_Wilhelm_van_Antwerp.docx.pdf" type="application/pdf">
+              Download Founder PDF
+              <svg viewBox="0 0 24 24"><path d="M12 4v12M7 11l5 5 5-5M5 20h14"/></svg>
+            </a>
+            <div class="btn-row-sub">
+              <button type="button" class="btn-prev" data-preview="/deck/files/founder-johan-wilhelm-van-antwerp.pdf" data-title="02 · Founder — Johan Wilhelm van Antwerp">
+                <svg viewBox="0 0 24 24"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/></svg>
+                Preview Here
+              </button>
+              <a class="btn-prev" href="/deck/files/founder-johan-wilhelm-van-antwerp.pdf" target="_blank" rel="noopener">
+                Open Tab ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <!-- 03: Ionity Global Portfolio V7 REV 2 -->
+    <div class="dcard-wrap">
+      <article class="dcard" data-tilt-card>
+        <div class="dcard-inner">
+          <div class="dcard-top">
+            <span class="dcard-num">03 · FULL PORTFOLIO</span>
+            <span class="dcard-size">3.3 MB · PDF</span>
+          </div>
+          <div class="dcard-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+          </div>
+          <h2><span class="lead-orange">Ionity</span> Global Portfolio V7 REV 2</h2>
+          <p class="dcard-file">Ionity Global Portfolio V7 REV 2 (1).pdf</p>
+          <p class="dcard-desc">Comprehensive capability portfolio (V7 Rev 2): LLM training, RAG &amp; custom MCP servers, AI Reporting &amp; Notifications, IT &amp; Cloud Infrastructure, evidence-first audits, and WhatsApp/Sally onboarding.</p>
+          <div class="dcard-tags">
+            <span>V7 REV 2</span>
+            <span>Cloud &amp; AI</span>
+            <span>Audits &amp; Advisory</span>
+          </div>
+          <div class="dcard-btns">
+            <a class="btn-dl" href="/deck/files/ionity-global-portfolio.pdf" download="Ionity Global Portfolio V7 REV 2.pdf" type="application/pdf">
+              Download Portfolio V7
+              <svg viewBox="0 0 24 24"><path d="M12 4v12M7 11l5 5 5-5M5 20h14"/></svg>
+            </a>
+            <div class="btn-row-sub">
+              <button type="button" class="btn-prev" data-preview="/deck/files/ionity-global-portfolio.pdf" data-title="03 · Ionity Global Portfolio V7 REV 2">
+                <svg viewBox="0 0 24 24"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/></svg>
+                Preview Here
+              </button>
+              <a class="btn-prev" href="/deck/files/ionity-global-portfolio.pdf" target="_blank" rel="noopener">
+                Open Tab ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Live Inline Document Viewer -->
+  <section class="viewer-box" id="viewerBox" aria-label="Inline PDF Preview">
+    <div class="viewer-inner">
+      <div class="viewer-bar">
+        <div class="viewer-title">
+          <i></i>
+          <span id="viewerLabel">Live Document Reader — 03 · Ionity Global Portfolio V7 REV 2</span>
+        </div>
+        <div class="viewer-tabs" role="tablist">
+          <button type="button" class="vtab" data-preview="/deck/files/ionity-short-deck.pdf" data-title="01 · Ionity Short Deck (40 MB)">01 Short Deck</button>
+          <button type="button" class="vtab" data-preview="/deck/files/founder-johan-wilhelm-van-antwerp.pdf" data-title="02 · Founder — Johan Wilhelm van Antwerp">02 Founder</button>
+          <button type="button" class="vtab active" data-preview="/deck/files/ionity-global-portfolio.pdf" data-title="03 · Ionity Global Portfolio V7 REV 2">03 Portfolio V7</button>
+        </div>
+      </div>
+      <iframe class="viewer-frame" id="pdfFrame" src="/deck/files/ionity-global-portfolio.pdf#view=FitH" title="Ionity Global Document Preview" loading="lazy"></iframe>
+    </div>
+  </section>
+</main>
+
+<footer class="deck-foot">
+  <b>Building Tomorrow, <i>Today</i></b>
+  <div>© 2018–2026 Antwerp Designs | Ionity Global (Pty) Ltd · Centurion, South Africa · Policy 986 AED</div>
+  <div class="deck-foot-links">
+    <a href="/index.html">Home</a>
+    <a href="/services.html">Services</a>
+    <a href="/software.html">Software</a>
+    <a href="/sally/">Sally (Si-Ai)</a>
+    <a href="/compliance-global/">Standards Globally</a>
+    <a href="/world-standards/">World Standards</a>
+    <a href="/gdpr/">GDPR</a>
+    <a href="/popia/">POPIA</a>
+    <a href="/wipo/">WIPO</a>
+    <a href="/contact.html">Contact</a>
+  </div>
+</footer>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const sky=document.getElementById('sky'),sx=sky.getContext('2d');
+const bc=document.getElementById('bolt'),bx=bc.getContext('2d');
+const card=document.getElementById('card'),flash=document.getElementById('flash');
+let W,H,D=Math.min(devicePixelRatio||1,2),bolts=[],cbolts=[],dust=[],rings=[],f=0,mx=0,my=0;
+const R=(a,b)=>a+Math.random()*(b-a);
+
+const spr=document.createElement('canvas');spr.width=spr.height=64;
+{const g=spr.getContext('2d'),gr=g.createRadialGradient(32,32,0,32,32,32);
+ gr.addColorStop(0,'rgba(235,248,255,1)');gr.addColorStop(.18,'rgba(110,200,255,.9)');gr.addColorStop(.5,'rgba(30,120,255,.28)');gr.addColorStop(1,'rgba(0,60,255,0)');
+ g.fillStyle=gr;g.fillRect(0,0,64,64);}
+
+const N=150,P=[],E=[],pk=[];
+for(let i=0;i<N;i++){const y=1-2*(i+.5)/N,r=Math.sqrt(1-y*y),t=i*2.399963;P.push([Math.cos(t)*r,y,Math.sin(t)*r,R(0,6.28)])}
+for(let i=0;i<N;i++){const d=P.map((q,j)=>[(q[0]-P[i][0])**2+(q[1]-P[i][1])**2+(q[2]-P[i][2])**2,j]).sort((a,b)=>a[0]-b[0]);
+  for(let k=1;k<=3;k++)if(d[k][1]>i||k==1)E.push([i,d[k][1]])}
+for(let i=0;i<26;i++)pk.push({e:(Math.random()*E.length)|0,t:Math.random(),v:R(.006,.016)});
+
+function size(){
+  W=sky.width=innerWidth*D;H=sky.height=innerHeight*D;
+  const r=bc.getBoundingClientRect();bc.width=Math.max(1,r.width*D);bc.height=Math.max(1,r.height*D);
+  dust=Array.from({length:Math.round(Math.min(70,innerWidth*innerHeight/16000))},()=>({x:R(0,W),y:R(0,H),v:R(.15,.6)*D,s:R(3,9)*D,p:R(0,6.28)}));
+}
+function path(x0,y0,x1,y1,disp,depth){
+  let p=[[x0,y0],[x1,y1]];
+  for(let i=0;i<depth;i++){const n=[];for(let j=0;j<p.length-1;j++){const a=p[j],b=p[j+1];
+    n.push(a,[(a[0]+b[0])/2+R(-disp,disp),(a[1]+b[1])/2+R(-disp,disp)*.5]);}n.push(p[p.length-1]);p=n;disp*=.55;}
+  return p;
+}
+function makeBolt(w,h,x0,list,x1,y1){
+  if(x1==null){x1=x0+R(-.25,.25)*w;y1=R(.45,1.02)*h}
+  const main=path(x0,-10,x1,y1,w*.08,7),segs=[{p:main,w:2.4}];
+  for(let i=0,k=2+(Math.random()*3|0);i<k;i++){const q=main[(R(.15,.8)*main.length)|0];
+    segs.push({p:path(q[0],q[1],q[0]+R(-.22,.22)*w,q[1]+R(.06,.24)*h,w*.04,6),w:1});}
+  list.push({segs,t:0,life:R(16,24)});
+}
+function drawBolts(ctx,list,scale){
+  for(let i=list.length-1;i>=0;i--){const b=list[i];b.t++;
+    const k=b.t/b.life,a=(k<.15?1:k<.3?.3:k<.45?.8:Math.max(0,1-k))*(.75+Math.random()*.25);
+    if(k>=1){list.splice(i,1);continue}
+    for(const s of b.segs){ctx.beginPath();s.p.forEach((q,j)=>j?ctx.lineTo(q[0],q[1]):ctx.moveTo(q[0],q[1]));
+      ctx.lineJoin='round';ctx.shadowColor='rgba(70,160,255,1)';
+      ctx.shadowBlur=28*D*scale;ctx.strokeStyle=`rgba(90,170,255,${a*.55})`;ctx.lineWidth=s.w*3.2*D*scale;ctx.stroke();
+      ctx.shadowBlur=9*D*scale;ctx.strokeStyle=`rgba(232,245,255,${a})`;ctx.lineWidth=s.w*D*scale;ctx.stroke();}
+    ctx.shadowBlur=0;}
+}
+function strike(){
+  const r=card.getBoundingClientRect();
+  if(r.bottom<0||r.top>innerHeight)return;
+  const tx=(r.left+R(.3,.95)*r.width)*D,ty=Math.max(10,(r.top+2)*D);
+  makeBolt(W,H,tx+R(-.3,.3)*W,bolts,tx,ty);
+  rings.push({x:tx,y:ty,t:0});
+  makeBolt(bc.width,bc.height,tx-r.left*D,cbolts);
+  flash.style.setProperty('--fx',tx/W*100+'%');
+  flash.animate([{opacity:.95},{opacity:.15},{opacity:.6},{opacity:0}],{duration:440,easing:'ease-out'});
+  card.style.setProperty('--glow','90px');card.style.setProperty('--ga','.95');
+  card.animate([{translate:'0 0'},{translate:'-3px 2px'},{translate:'3px -2px'},{translate:'-2px -1px'},{translate:'0 0'}],{duration:300});
+  setTimeout(()=>{card.style.setProperty('--glow','42px');card.style.setProperty('--ga','.42');},330);
+  if(navigator.vibrate)try{navigator.vibrate(18)}catch(e){}
+}
+let next=95,cnext=50;
+function frame(){
+  f++;sx.clearRect(0,0,W,H);
+  const cx=W/2+mx*18*D,cy=H*.44+my*12*D,rg=Math.max(W,H)*.52,ay=f*.0019,ax=.32+my*.08;
+  const ca=Math.cos(ay),sa=Math.sin(ay),cb=Math.cos(ax),sb=Math.sin(ax),Q=[];
+  for(const p of P){const x=p[0]*ca+p[2]*sa,z0=-p[0]*sa+p[2]*ca,y=p[1]*cb-z0*sb,z=p[1]*sb+z0*cb,s=1/(1.9-z*.9);
+    Q.push([cx+x*rg*s*1.05,cy+y*rg*s*1.05,z,s]);}
+  sx.lineWidth=.8*D;
+  for(const e of E){const a=Q[e[0]],b=Q[e[1]],al=(.5+.5*(a[2]+b[2])/2);
+    sx.strokeStyle=`rgba(60,140,255,${.05+al*al*.34})`;sx.beginPath();sx.moveTo(a[0],a[1]);sx.lineTo(b[0],b[1]);sx.stroke();}
+  sx.globalCompositeOperation='lighter';
+  for(let i=0;i<N;i++){const q=Q[i],al=.5+.5*q[2],tw=.6+.4*Math.sin(f*.04+P[i][3]),s=(6+16*al)*q[3]*D*1.5;
+    sx.globalAlpha=(.12+al*.8)*tw;sx.drawImage(spr,q[0]-s/2,q[1]-s/2,s,s);}
+  for(const k of pk){k.t+=k.v;if(k.t>1){k.t=0;k.e=(Math.random()*E.length)|0}
+    const a=Q[E[k.e][0]],b=Q[E[k.e][1]],x=a[0]+(b[0]-a[0])*k.t,y=a[1]+(b[1]-a[1])*k.t,al=.5+.5*(a[2]+b[2])/2,s=14*D*(.5+al);
+    sx.globalAlpha=.25+al*.75;sx.drawImage(spr,x-s/2,y-s/2,s,s);}
+  for(const d of dust){d.y-=d.v;d.x+=Math.sin(f*.01+d.p)*.25*D;if(d.y<-10){d.y=H+10;d.x=R(0,W)}
+    sx.globalAlpha=.22+.2*Math.sin(f*.03+d.p);sx.drawImage(spr,d.x,d.y,d.s,d.s);}
+  for(let i=rings.length-1;i>=0;i--){const r=rings[i];r.t++;const k=r.t/26;if(k>=1){rings.splice(i,1);continue}
+    sx.globalAlpha=(1-k)*.9;sx.strokeStyle='#bfe4ff';sx.lineWidth=2*D*(1-k);sx.beginPath();sx.ellipse(r.x,r.y,k*150*D,k*46*D,0,0,6.28);sx.stroke();
+    const s=(1-k)*120*D;sx.drawImage(spr,r.x-s/2,r.y-s/2,s,s);}
+  sx.globalAlpha=1;
+  drawBolts(sx,bolts,1);
+  sx.globalCompositeOperation='source-over';
+  bx.clearRect(0,0,bc.width,bc.height);drawBolts(bx,cbolts,.55);
+  if(!reduce){
+    if(--next<=0){strike();next=R(190,340)}
+    if(--cnext<=0){makeBolt(bc.width,bc.height,R(.4,.97)*bc.width,cbolts);cnext=R(70,140)}
+  }
+  requestAnimationFrame(frame);
+}
+function tilt(px,py){mx=px;my=py;
+  card.style.setProperty('--ry',px*10+'deg');card.style.setProperty('--rx',-py*8+'deg');
+  card.style.setProperty('--gx',50+px*40+'%');card.style.setProperty('--gy',50+py*40+'%');
+}
+addEventListener('pointermove',e=>tilt(e.clientX/innerWidth*2-1,e.clientY/innerHeight*2-1),{passive:true});
+addEventListener('deviceorientation',e=>{if(e.gamma==null)return;
+  tilt(Math.max(-1,Math.min(1,e.gamma/28)),Math.max(-1,Math.min(1,(e.beta-45)/28)))},{passive:true});
+card.addEventListener('click',e=>{if(!e.target.closest('.hs'))strike()});
+
+// 3D tilt on the 3 download cards
+document.querySelectorAll('[data-tilt-card]').forEach(el=>{
+  el.addEventListener('pointermove',e=>{
+    const r=el.getBoundingClientRect();
+    const px=(e.clientX-r.left)/r.width*2-1, py=(e.clientY-r.top)/r.height*2-1;
+    el.style.setProperty('--dry',(px*7).toFixed(2)+'deg');
+    el.style.setProperty('--drx',(-py*6).toFixed(2)+'deg');
+    el.style.setProperty('--dgx',(50+px*38).toFixed(1)+'%');
+    el.style.setProperty('--dgy',(50+py*38).toFixed(1)+'%');
+  },{passive:true});
+  el.addEventListener('pointerleave',()=>{
+    el.style.setProperty('--dry','0deg');el.style.setProperty('--drx','0deg');
+  });
+});
+
+// Inline PDF switcher
+const frameEl=document.getElementById('pdfFrame'), labelEl=document.getElementById('viewerLabel');
+const tabs=document.querySelectorAll('.vtab');
+document.querySelectorAll('[data-preview]').forEach(btn=>{
+  btn.addEventListener('click',()=>{
+    const url=btn.getAttribute('data-preview'), title=btn.getAttribute('data-title');
+    frameEl.src=url+'#view=FitH';
+    labelEl.textContent='Live Document Reader — '+title;
+    tabs.forEach(t=>t.classList.toggle('active', t.getAttribute('data-preview')===url));
+    document.getElementById('viewerBox').scrollIntoView({behavior:'smooth',block:'nearest'});
+  });
+});
+
+// AEDi status line + spoken intro
+const lines=[
+  "link established",
+  "Johan Wilhelm van Antwerp · Ionity Global",
+  "Native-AI · Cloud Infrastructure · Automation",
+  "Short Deck · Founder Dossier · Portfolio V7",
+  "Building Tomorrow, Today",
+  "tap the card for lightning"
+],ty=document.getElementById('ty');
+let li=0,ci=0,dir=1,hold=0;
+function type(){const s=lines[li];
+  if(hold>0){hold--}else{ci+=dir;ty.textContent=' › '+s.slice(0,ci);
+    if(dir>0&&ci>=s.length){dir=-1;hold=38}else if(dir<0&&ci<=0){dir=1;li=(li+1)%lines.length;hold=6}}
+  setTimeout(type,dir>0?46:18)}
+if(reduce)ty.textContent=' › '+lines[0];else setTimeout(type,1200);
+
+const say=document.getElementById('say');
+if(!('speechSynthesis' in window))say.hidden=true;
+say.addEventListener('click',()=>{const ss=speechSynthesis;if(ss.speaking){ss.cancel();say.classList.remove('on');return}
+  const u=new SpeechSynthesisUtterance("Welcome to the executive deck and portfolio vault of Johan Wilhelm van Antwerp and Ionity Global. Scroll down to download the Ionity Short Deck, Founder Profile, and Global Portfolio V7. Building tomorrow, today.");
+  u.rate=1;u.pitch=1;u.lang='en-ZA';
+  u.onend=u.onerror=()=>say.classList.remove('on');say.classList.add('on');ss.speak(u);strike()});
+
+addEventListener('resize',size);
+size();
+if(!reduce)frame();
+})();
+</script>
+</body>
+</html>

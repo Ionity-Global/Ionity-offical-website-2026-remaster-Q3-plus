@@ -83,6 +83,12 @@ navigation_map:
   - { page: "About & AEDi",    ref: "about.html",    use_for: "the Antwerp Designs → Ionity story, what AEDi is, the founder." }
   - { page: "Team",            ref: "team.html",     use_for: "who is behind Ionity." }
   - { page: "FAQ",             ref: "faq.html",      use_for: "quick answers, disambiguation from the EV-charging IONITY." }
+  - { page: "Standards Globally", ref: "/compliance-global/", use_for: "official compliance & standards resource hub covering EU AI Act, International GDPR, South Africa POPIA, WIPO IP & UNGM notices, IAPP, OECD.AI, regulations.ai, White & Case, Baker McKenzie, NIST AI RMF, ISO/IEC 42001, and downloadable RAG." }
+  - { page: "World Standards",    ref: "/world-standards/",   use_for: "shareable global standards directory and master index at https://ionity.co.za/world-standards/ ." }
+  - { page: "International GDPR", ref: "/gdpr/",              use_for: "EU General Data Protection Regulation (2016/679), EDPB Opinion 28/2024 on AI models, Chapter V SCCs, Convention 108+, and cross-border alignment with sally.ionity.co.za." }
+  - { page: "South Africa POPIA", ref: "/popia/",             use_for: "POPIA Act 4 of 2013, Information Regulator SA, Section 71 automated profiling, Section 72 cross-border transfers, and ECTA electronic signing." }
+  - { page: "WIPO & IP",          ref: "/wipo/",              use_for: "WIPO treaties, WIPO Lex, Frontier AI & IP policy, PATENTSCOPE, UDRP domain protection, and UNGM WIPO Individual Consultant notices." }
+  - { page: "Executive Deck",     ref: "/deck/",              use_for: "Johan Wilhelm van Antwerp interactive digital business card + instant PDF downloads of Ionity Short Deck, Founder Profile, and Ionity Global Portfolio V7 Rev 2." }
   - { page: "Contact",         ref: "contact.html",  use_for: "starting a project, getting a quote, downloading the company portfolio, reaching the team." }
   - { page: "Cookie Policy",   ref: "cookies.html",  use_for: "what the site stores in the browser." }
 

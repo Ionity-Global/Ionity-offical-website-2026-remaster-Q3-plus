@@ -64,14 +64,14 @@
   const FALLBACK_CONTEXT = [
     'company: Ionity Global (Pty) Ltd — Centurion, South Africa. Founder: Johan Wilhelm van Antwerp.',
     'what_we_are: Native-AI engineering in five pillars — Intelligence (Native-AI integration, AI implementation, agent development), Edge & hardware (hardware AI training & deployment, AIoT & edge, hardware & firmware), Software & cloud (software development, custom B2B systems/RMS, cloud & hosting), Assurance (audit & forensics, technical advisory), Now trending 2026 (sovereign & offline AI, AI security, preemptive cyber defence, physical AI, predictive maintenance, energy & ESG, AI search visibility/GEO, digital provenance, AI literacy). Vendor-neutral on AI models. Grown from Antwerp Designs (2018).',
-    'pages: Home (index.html), Services (services.html), Software — ProGramerly, free, at ionity.digital (software.html), Freebies — IO-MAN game on ionity.fun (freebies.html), Edge Lab (edge.html), About & AEDi (about.html), Team (team.html), FAQ (faq.html), Contact (contact.html), Cookie Policy (cookies.html). Company portfolio PDF: assets/docs/ionity-global-portfolio-v7.pdf · Founder portfolio: assets/docs/portfolio-johan-wilhelm-van-antwerp.pdf.',
+    'pages: Home (index.html), Services (services.html), Software — ProGramerly, free, at ionity.digital (software.html), Freebies — IO-MAN game on ionity.fun (freebies.html), Edge Lab (edge.html), About & AEDi (about.html), Team (team.html), FAQ (faq.html), Contact (contact.html), Cookie Policy (cookies.html), Standards Globally Hub (/compliance-global/), World Standards Index (/world-standards/), International GDPR (/gdpr/), South Africa POPIA (/popia/), WIPO & IP (/wipo/), Executive Deck & PDFs (/deck/). Company portfolio PDF: assets/docs/ionity-global-portfolio-v7.pdf · Founder portfolio: assets/docs/portfolio-johan-wilhelm-van-antwerp.pdf.',
     'contact: ai@ionity.today | +27 646 999 877 | WhatsApp +27 646 999 877 | Policy 986 AED.',
   ].join('\n');
 
   let SYSTEM = PREAMBLE + '\n' + FALLBACK_CONTEXT;
   let systemReady = (async () => {
     try {
-      const res = await fetch('aedi.yaml', { cache: 'no-cache' });
+      const res = await fetch('/aedi.yaml', { cache: 'no-cache' });
       if (res.ok) { const y = (await res.text()).trim(); if (y) SYSTEM = PREAMBLE + '\n' + y; }
     } catch (e) { /* keep fallback */ }
   })();
@@ -91,7 +91,7 @@
   function inlineFmt(t) {
     return escHtml(t)
       .replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (m, label, href) => {
-        const safe = /^(https?:\/\/|mailto:|tel:|\/|[\w./#?-]+\.html|[\w./#?-]+#)/i.test(href);
+        const safe = /^(https?:\/\/|mailto:|tel:|\/|[\w./#?-]+(\.html|\/)|[\w./#?-]+#)/i.test(href);
         if (!safe) return label;
         const ext = /^https?:\/\//i.test(href) && !/ionity\.today/i.test(href);
         return `<a href="${href}"${ext ? ' target="_blank" rel="noopener"' : ''}>${label}</a>`;
