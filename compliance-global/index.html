@@ -21,7 +21,7 @@
 <link rel="stylesheet" href="/assets/css/ionity.css?v=203">
 
 <style>
-.hub-hero{padding:clamp(5.8rem,9vw,7.4rem) 0 1.6rem;text-align:center;position:relative;z-index:2}
+.hub-hero{padding:calc(var(--nav-h, 84px) + var(--crt-bezel, 26px) + 1.8rem) 0 1.6rem;text-align:center;position:relative;z-index:2}
 .hub-kicker{
   display:inline-flex;align-items:center;gap:.55rem;
   font-family:var(--f-mono);font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;
@@ -275,6 +275,10 @@
 <canvas id="bg3d" aria-hidden="true"></canvas>
 <div class="bg-field" aria-hidden="true"></div>
 <div class="bg-grid" aria-hidden="true"></div>
+<div class="grain" aria-hidden="true"></div>
+<div class="crt-fx" aria-hidden="true"></div>
+<div class="crt-frame" aria-hidden="true"></div>
+<div class="progress-top" id="progressTop"></div>
 <a class="skip" href="#main">Skip to content</a>
 <header class="nav" id="nav">
   <a class="brand" href="/index.html" aria-label="Ionity Global home">
@@ -1061,8 +1065,12 @@
 </div>
 
 <script src="/assets/js/ui-sound.js?v=192" defer></script>
+<script src="/assets/js/cookies.js?v=192" defer></script>
 <script src="/assets/js/core.js?v=203" defer></script>
+<script src="/assets/js/refine.js?v=192" defer></script>
 <script src="/assets/js/aedi-chat.js?v=194" defer></script>
+<script>window.IonityGlitch=window.IonityGlitch||{};window.IonityGlitch.config={zIndex:3000};</script>
+<script src="/assets/js/glitch.js?v=192" defer></script>
 <script defer src="/assets/js/backdrop.bundle.js?v=193"></script>
 <script>
 (()=>{
