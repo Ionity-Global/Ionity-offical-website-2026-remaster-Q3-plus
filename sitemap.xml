@@ -21,6 +21,19 @@
     <priority>0.95</priority>
   </url>
   <url>
+    <loc>https://ionity.co.za/sally/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.94</priority>
+    <image:image><image:loc>https://ionity.co.za/assets/img/sally/sally-hero-1200x630.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://ionity.co.za/sally.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+  </url>
+  <url>
     <loc>https://ionity.co.za/software.html</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>

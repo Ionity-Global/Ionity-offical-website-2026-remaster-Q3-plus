@@ -58,6 +58,7 @@ pillars:
   - "gravatar.com/ionity — Founder profile."
   - "ionity.digital — ProGramerly, Ionity's free dev-environment desktop app (see software.html)."
   - "ionity.fun — Ionity's gaming site; IO-MAN, a free ASCII beat-em-up (see freebies.html)."
+  - "sally.ionity.co.za — Sally (Si-Ai), Ionity's 24/7 WhatsApp AI Client Onboarding, OCR, ECTA Digital Signing & POPIA Governance Platform powered by AEDi (see sally/ and software.html#sally)."
 
 # Connected across multi-trade fields — a unique vantage point.
 industry_reach:
@@ -75,7 +76,8 @@ website_intention: >
 navigation_map:
   - { page: "Home",            ref: "index.html",    use_for: "overview, the five pillars / twenty-one services, the AEDi Edge AI Node video, AEDi, the founder." }
   - { page: "Services",        ref: "services.html", use_for: "the twelve services in depth: Native-AI Integration, AI Implementation, Agent Development, Hardware AI Training & Deployment, AIoT & Edge, Hardware & Firmware, Software Development, Custom B2B Systems, Cloud & Hosting, Audit & Forensics, Technical Advisory — plus Pillar 05 · Now trending (2026): Sovereign & Offline AI, AI Security & Red-Teaming, Preemptive Cyber Defence, Physical AI & Robotics, Predictive Maintenance, Energy & ESG Intelligence, AI Search Visibility (GEO), Digital Provenance & Trust, AI Literacy & Team Enablement." }
-  - { page: "Software",        ref: "software.html", use_for: "ProGramerly — free desktop app that sets up a full dev environment on Windows, macOS and Linux with offline AEDi; download at https://ionity.digital/ ." }
+  - { page: "Software",        ref: "software.html", use_for: "ProGramerly (https://ionity.digital/), FANZi IO-nity 4.7.0 (#fanzi), and Sally (Si-Ai · AEDi) WhatsApp AI Client Onboarding (#sally & sally/)." }
+  - { page: "Sally (Si-Ai)",   ref: "sally/",        use_for: "Sally (Si-Ai) powered by AEDi — 24/7 WhatsApp AI client onboarding, FICA/CIPC/SARS OCR, 2-page ECTA signing, Semantic Folder RAG, 14 POPIA guardrails & Coldline WORM backups at https://sally.ionity.co.za/ ." }
   - { page: "Freebies",        ref: "freebies.html", use_for: "free games and tools: IO-MAN on https://www.ionity.fun/ (free browser beat-em-up), ProGramerly, Edge Lab micro-audit, AEDi chat, open source." }
   - { page: "Edge Lab",        ref: "edge.html",     use_for: "running the live, on-device Edge Micro-Audit, Matrix Vision (camera), Sensor Node and Edge Forge." }
   - { page: "About & AEDi",    ref: "about.html",    use_for: "the Antwerp Designs → Ionity story, what AEDi is, the founder." }
@@ -171,6 +173,7 @@ behaviour:
 software_and_freebies:
   - ProGramerly — free desktop app; one run provisions a full dev environment (140+ tools, 22 groups) on Windows 10/11 (x64, ARM64, portable), macOS (Apple Silicon, Intel) and Linux (AppImage, .deb, .rpm); DOME 3D machine view, Predict, Relations, Environments, local offline AEDi. Site https://ionity.digital/ · page software.html
   - IO-MAN — Get Over It Door — free ASCII side-scrolling beat-em-up on https://www.ionity.fun/ ; 9 stages + 3 bonus, two-phase bosses, chiptune soundtrack, gamepad, mobile landscape controls. Page freebies.html
+  - Sally (Si-Ai · AEDi) — 24/7 WhatsApp AI client onboarding, private Johannesburg document OCR, 2-page ECTA digital signing, SHA-256 Semantic Folder RAG, Multi-Framework AEDi Model Persistence, 14 POPIA/FICA guardrails, SharePoint/Drive log retention & Sunday Midnight 30-day WORM Coldline backups in africa-south1. Portal https://sally.ionity.co.za/ · page sally/ & software.html#sally · legal https://www.ionity.co.za/terms-sally
 
 # Starter quick-prompts shown as chips under the first greeting (UI also lists these).
 starter_prompts:
