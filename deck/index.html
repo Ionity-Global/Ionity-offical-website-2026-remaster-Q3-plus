@@ -23,61 +23,31 @@
 <link rel="preload" as="image" href="/deck/card-assets/card.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&family=Chakra+Petch:wght@500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/ionity.css?v=203">
 <style>
 @property --a{syntax:"<angle>";inherits:false;initial-value:0deg}
 :root{
-  --blue:#3a9eff;
-  --cyan:#00c6ff;
-  --orange:#ff6a00;
-  --ink:#030718;
-  --glass:rgba(6,16,56,.76);
+  --card-blue:#3a9eff;
+  --card-cyan:#00c6ff;
+  --card-ink:#030718;
 }
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;min-height:100%}
-body{
-  min-height:100%;
-  background:radial-gradient(110% 80% at 50% 24%,#0c1f78 0%,#07124a 34%,#040a26 68%,var(--ink) 100%);
-  background-attachment:fixed;
-  color:#fff;
-  font-family:Poppins,system-ui,-apple-system,"Segoe UI",sans-serif;
+body.deck-body{
+  background:radial-gradient(110% 80% at 50% 24%,#0c1f78 0%,#07124a 34%,#040a26 68%,var(--card-ink) 100%) !important;
+  background-attachment:fixed !important;
   overflow-x:hidden;
-  -webkit-font-smoothing:antialiased;
-  -webkit-tap-highlight-color:transparent;
 }
-#sky{position:fixed;inset:0;width:100%;height:100%;display:block;z-index:0;animation:fade 2.2s both}
+#sky{position:fixed;inset:0;width:100%;height:100%;display:block;z-index:0;animation:deckFade 2.2s both}
 .vig{position:fixed;inset:0;pointer-events:none;z-index:1;background:radial-gradient(75% 65% at 50% 45%,transparent 55%,rgba(2,4,16,.78) 100%)}
 #flash{position:fixed;inset:0;z-index:1;background:radial-gradient(70% 55% at var(--fx,50%) 0%,rgba(140,200,255,.62),transparent 70%);opacity:0;pointer-events:none;mix-blend-mode:screen}
 
-/* Top site navigation */
-.deck-nav{
-  position:sticky;top:0;z-index:30;
-  display:flex;align-items:center;justify-content:space-between;gap:16px;
-  padding:12px clamp(16px,4vw,40px);
-  background:rgba(3,7,24,.68);
-  backdrop-filter:blur(16px) saturate(140%);
-  -webkit-backdrop-filter:blur(16px) saturate(140%);
-  border-bottom:1px solid rgba(0,198,255,.18);
-}
-.deck-brand{display:inline-flex;align-items:center;gap:12px;text-decoration:none;color:#fff}
-.deck-brand img{height:40px;width:auto;filter:drop-shadow(0 0 12px rgba(0,198,255,.5))}
-.deck-brand span{font-family:"Space Grotesk",Poppins,sans-serif;font-weight:700;font-size:13px;letter-spacing:.26em;text-transform:uppercase;color:var(--cyan);text-shadow:0 0 14px rgba(0,198,255,.7)}
-.deck-links{display:flex;flex-wrap:wrap;align-items:center;gap:6px 18px;font-size:12.5px;letter-spacing:.1em;text-transform:uppercase}
-.deck-links a{color:#cfe4ff;text-decoration:none;padding:5px 2px;border-bottom:1px solid transparent;transition:.2s}
-.deck-links a:hover,.deck-links a[aria-current="page"]{color:#fff;border-color:var(--cyan);text-shadow:0 0 12px var(--cyan)}
-.deck-links .pill-nav{
-  padding:6px 14px;border-radius:999px;
-  background:linear-gradient(135deg,rgba(255,106,0,.2),rgba(0,198,255,.22));
-  border:1px solid rgba(255,138,43,.55);color:#fff;font-weight:600;
-}
-
-/* Landing Stage (1:1 ASSETS-IONITY-2026-/card/ aesthetic) */
+/* Landing Stage (1:1 ASSETS-IONITY-2026-/card/ aesthetic below the standard fixed .nav) */
 .card-hero{
   position:relative;z-index:2;
-  min-height:calc(100dvh - 66px);
+  min-height:100dvh;
   display:flex;flex-direction:column;align-items:center;justify-content:center;
-  gap:clamp(14px,2.5vh,24px);
-  padding:clamp(18px,3vh,34px) 18px clamp(24px,4vh,40px);
+  gap:clamp(14px,2.4vh,22px);
+  padding:calc(var(--nav-h, 78px) + 22px) 18px clamp(24px,4vh,40px);
 }
 .hero-kicker{
   display:inline-flex;align-items:center;gap:10px;
@@ -86,24 +56,24 @@ body{
   padding:7px 16px;border-radius:999px;
   background:rgba(255,106,0,.1);border:1px solid rgba(255,138,43,.4);
   box-shadow:0 0 24px rgba(255,106,0,.2);
-  animation:rise .8s .2s both;
+  animation:deckRise .8s .2s both;
 }
 .stage{
   perspective:1100px;
   width:min(92vw,720px);
   min-width:260px;
-  animation:float 7s ease-in-out 1.6s infinite;
+  animation:deckFloat 7s ease-in-out 1.6s infinite;
 }
 .bcard{
   position:relative;aspect-ratio:2752/1536;border-radius:clamp(12px,2.2vw,18px);padding:2px;
   transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transform-style:preserve-3d;
   background:conic-gradient(from var(--a),#0a3cff,#00c6ff 12%,#eaf6ff 18%,#00c6ff 24%,#0a3cff 40%,#06208f 60%,#00c6ff 82%,#0a3cff);
   box-shadow:0 24px 75px -14px rgba(0,60,255,.85),0 0 var(--glow,42px) rgba(0,150,255,var(--ga,.42));
-  animation:power 1.6s cubic-bezier(.2,.8,.2,1) both,spin 5s linear infinite;
+  animation:deckPower 1.6s cubic-bezier(.2,.8,.2,1) both,deckSpin 5s linear infinite;
   transition:box-shadow .25s;cursor:pointer;
 }
-.face{position:relative;width:100%;height:100%;border-radius:inherit;overflow:hidden;background:#06103c}
-.face img{display:block;width:100%;height:100%;object-fit:cover;user-select:none;-webkit-user-drag:none}
+.bcard-face{position:relative;width:100%;height:100%;border-radius:inherit;overflow:hidden;background:#06103c}
+.bcard-face img{display:block;width:100%;height:100%;object-fit:cover;user-select:none;-webkit-user-drag:none}
 #bolt{position:absolute;inset:0;width:100%;height:100%;mix-blend-mode:screen;pointer-events:none;
   -webkit-mask-image:linear-gradient(90deg,transparent 29%,#000 36%);mask-image:linear-gradient(90deg,transparent 29%,#000 36%)}
 .holo{position:absolute;inset:0;pointer-events:none;mix-blend-mode:color-dodge;opacity:.24;
@@ -112,52 +82,55 @@ body{
 .glare{position:absolute;inset:-40%;pointer-events:none;mix-blend-mode:soft-light;
   background:radial-gradient(34% 34% at var(--gx,50%) var(--gy,30%),rgba(255,255,255,.65),transparent 70%)}
 .sweep{position:absolute;inset:0;pointer-events:none;background:linear-gradient(105deg,transparent 42%,rgba(170,220,255,.28) 50%,transparent 58%);
-  background-size:300% 100%;animation:sweep 6.5s ease-in-out infinite}
+  background-size:300% 100%;animation:deckSweep 6.5s ease-in-out infinite}
 .hs{position:absolute;left:65.5%;width:30%;height:8%;border-radius:8px;z-index:3;transition:.2s}
 .hs:hover,.hs:focus-visible{background:rgba(0,198,255,.18);box-shadow:0 0 0 1px rgba(0,198,255,.75),0 0 22px rgba(0,198,255,.55);outline:none}
 
-.ai{
+.ai-line{
   display:flex;align-items:center;gap:10px;
   font:500 clamp(12px,1.8vh,14px)/1 "JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
   letter-spacing:.06em;color:#9fd8ff;white-space:nowrap;min-height:1.4em;
-  animation:rise .9s .55s both;
+  animation:deckRise .9s .55s both;
 }
-.ai .dot{width:8px;height:8px;border-radius:50%;background:#00ffc8;box-shadow:0 0 12px #00ffc8;animation:blink 1.6s infinite}
-.ai .tag{color:#fff;font-weight:700}
-.ai #ty::after{content:"▍";color:var(--cyan);animation:blink .9s steps(1) infinite}
-.ai button{all:unset;cursor:pointer;display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;
+.ai-line .dot{width:8px;height:8px;border-radius:50%;background:#00ffc8;box-shadow:0 0 12px #00ffc8;animation:deckBlink 1.6s infinite}
+.ai-line .tag{color:#fff;font-weight:700}
+.ai-line #ty::after{content:"▍";color:var(--card-cyan);animation:deckBlink .9s steps(1) infinite}
+.ai-line button{all:unset;cursor:pointer;display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;
   box-shadow:0 0 0 1px rgba(0,198,255,.65);transition:.2s}
-.ai button:hover,.ai button:focus-visible,.ai button.on{background:rgba(0,198,255,.24);box-shadow:0 0 0 1px #00c6ff,0 0 16px rgba(0,198,255,.85)}
-.ai button svg{width:14px;height:14px;stroke:#bfe9ff;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.ai-line button:hover,.ai-line button:focus-visible,.ai-line button.on{background:rgba(0,198,255,.24);box-shadow:0 0 0 1px #00c6ff,0 0 16px rgba(0,198,255,.85)}
+.ai-line button svg{width:14px;height:14px;stroke:#bfe9ff;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 
-.info{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 26px;font-weight:300;font-size:clamp(14px,2vh,17px);
-  letter-spacing:.02em;animation:rise .9s .7s both}
-.info a{color:#dcebff;text-decoration:none;display:inline-flex;align-items:center;gap:8px;padding:5px 2px;border-bottom:1px solid transparent;transition:.2s}
-.info a:hover,.info a:focus-visible{color:#fff;border-color:var(--cyan);outline:none;text-shadow:0 0 14px var(--cyan)}
-.info svg{width:18px;height:18px;stroke:var(--cyan);fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex:none;filter:drop-shadow(0 0 5px var(--cyan))}
+.card-info{
+  display:flex;flex-wrap:wrap;justify-content:center;gap:6px 26px;
+  font-family:Poppins,Inter,sans-serif;font-weight:300;font-size:clamp(14px,2vh,17px);
+  letter-spacing:.02em;animation:deckRise .9s .7s both;
+}
+.card-info a{color:#dcebff;text-decoration:none;display:inline-flex;align-items:center;gap:8px;padding:5px 2px;border-bottom:1px solid transparent;transition:.2s}
+.card-info a:hover,.card-info a:focus-visible{color:#fff;border-color:var(--card-cyan);outline:none;text-shadow:0 0 14px var(--card-cyan)}
+.card-info svg{width:18px;height:18px;stroke:var(--card-cyan);fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex:none;filter:drop-shadow(0 0 5px var(--card-cyan))}
 
 .hero-actions{
   display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:16px 22px;
-  margin-top:4px;animation:rise .9s .9s both;
+  margin-top:4px;animation:deckRise .9s .9s both;
 }
 .ctaw{position:relative;display:inline-flex}
-.ring{position:absolute;inset:0;border-radius:999px;border:1px solid rgba(0,198,255,.7);animation:ring 2.8s ease-out infinite;pointer-events:none}
+.ring{position:absolute;inset:0;border-radius:999px;border:1px solid rgba(0,198,255,.7);animation:deckRing 2.8s ease-out infinite;pointer-events:none}
 .ring+.ring{animation-delay:1.4s}
-.cta{
+.card-cta{
   position:relative;display:inline-flex;align-items:center;gap:12px;padding:15px 34px 15px 38px;border-radius:999px;color:#fff;
-  text-decoration:none;font-weight:700;font-size:clamp(14px,2vh,17px);letter-spacing:.22em;text-transform:uppercase;
+  text-decoration:none;font-family:Poppins,sans-serif;font-weight:700;font-size:clamp(14px,2vh,17px);letter-spacing:.22em;text-transform:uppercase;
   background:linear-gradient(135deg,#0a3cff 0%,#1f8fff 55%,#00c6ff 100%);
   box-shadow:0 0 0 1px rgba(170,225,255,.6) inset,0 10px 40px -6px rgba(0,140,255,.9),0 0 70px -8px rgba(0,198,255,.9);
-  animation:breathe 2.8s 2s ease-in-out infinite;overflow:hidden;transition:transform .18s;
+  animation:deckBreathe 2.8s 2s ease-in-out infinite;overflow:hidden;transition:transform .18s;
 }
-.cta::before{content:"";position:absolute;inset:0;background:linear-gradient(100deg,transparent 30%,rgba(255,255,255,.5) 50%,transparent 70%);
-  transform:translateX(-120%);animation:shine 3.4s 2.2s ease-in-out infinite}
-.cta:hover{transform:translateY(-2px) scale(1.03)}.cta:active{transform:scale(.97)}
-.cta svg{width:20px;height:20px;stroke:#fff;fill:none;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;position:relative;transition:transform .2s}
-.cta:hover svg{transform:translateY(3px)}
+.card-cta::before{content:"";position:absolute;inset:0;background:linear-gradient(100deg,transparent 30%,rgba(255,255,255,.5) 50%,transparent 70%);
+  transform:translateX(-120%);animation:deckShine 3.4s 2.2s ease-in-out infinite}
+.card-cta:hover{transform:translateY(-2px) scale(1.03)}.card-cta:active{transform:scale(.97)}
+.card-cta svg{width:20px;height:20px;stroke:#fff;fill:none;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;position:relative;transition:transform .2s}
+.card-cta:hover svg{transform:translateY(3px)}
 .cta-secondary{
   display:inline-flex;align-items:center;gap:10px;padding:14px 26px;border-radius:999px;
-  color:#eaf6ff;text-decoration:none;font-weight:600;font-size:13.5px;letter-spacing:.18em;text-transform:uppercase;
+  color:#eaf6ff;text-decoration:none;font-family:Poppins,sans-serif;font-weight:600;font-size:13.5px;letter-spacing:.18em;text-transform:uppercase;
   background:rgba(8,20,68,.72);border:1px solid rgba(0,198,255,.45);
   box-shadow:0 0 28px rgba(0,198,255,.2);transition:.2s;
 }
@@ -167,7 +140,7 @@ body{
 .vault{
   position:relative;z-index:2;
   max-width:1220px;margin:0 auto;
-  padding:36px clamp(18px,4vw,36px) 84px;
+  padding:32px clamp(18px,4vw,36px) 84px;
 }
 .vault-head{text-align:center;max-width:780px;margin:0 auto 38px}
 .vault-head .eyebrow{
@@ -176,12 +149,9 @@ body{
   text-shadow:0 0 16px rgba(255,106,0,.6);margin-bottom:12px;
 }
 .vault-head h1{
-  font-family:"Space Grotesk",Poppins,sans-serif;
-  font-size:clamp(28px,4.4vw,48px);font-weight:700;letter-spacing:.04em;line-height:1.1;
-  background:linear-gradient(95deg,#fff 20%,#bfe9ff 65%,#00c6ff 100%);
-  -webkit-background-clip:text;background-clip:text;color:transparent;
+  font-size:clamp(28px,4.4vw,48px);font-weight:700;letter-spacing:.02em;line-height:1.1;
 }
-.vault-head p{margin-top:12px;color:#c7dcff;font-weight:300;font-size:clamp(15px,1.9vw,17.5px);line-height:1.6}
+.vault-head p{margin-top:12px;color:#c7dcff;font-weight:400;font-size:clamp(15px,1.8vw,17px);line-height:1.6}
 
 /* 3D Glossy Download Cards */
 .deck-grid{
@@ -195,7 +165,7 @@ body{
   transform-style:preserve-3d;
   background:conic-gradient(from var(--a),#0a3cff,#00c6ff 14%,#ff7b1c 22%,#00c6ff 32%,#0a3cff 54%,#06208f 76%,#00c6ff 92%,#0a3cff);
   box-shadow:0 22px 64px -16px rgba(0,60,255,.8),0 0 36px rgba(0,170,255,.24);
-  animation:spin 7s linear infinite;
+  animation:deckSpin 7s linear infinite;
   transition:transform .16s ease-out,box-shadow .25s ease;
 }
 .dcard:hover{
@@ -227,20 +197,21 @@ body{
   border:1px solid rgba(0,198,255,.45);
   box-shadow:0 0 24px rgba(0,198,255,.25);
 }
-.dcard-icon svg{width:26px;height:26px;stroke:var(--cyan);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.dcard-icon svg{width:26px;height:26px;stroke:var(--card-cyan);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .dcard h2{
-  font-family:"Space Grotesk",Poppins,sans-serif;
-  font-size:23px;font-weight:700;line-height:1.2;color:#fff;
+  font-family:"Space Grotesk",sans-serif;
+  font-size:23px;font-weight:700;line-height:1.2;color:#fff !important;
+  -webkit-text-fill-color:#fff !important;background:none !important;animation:none !important;
 }
 .dcard h2 .lead-orange{
-  color:#ff7b1c;
+  color:#ff7b1c !important;-webkit-text-fill-color:#ff7b1c !important;
   text-shadow:0 0 18px rgba(255,106,0,.55);
 }
 .dcard-file{
   font:400 11.5px/1.4 "JetBrains Mono",monospace;color:#7fb2f0;
-  word-break:break-word;
+  word-break:break-word;margin:0;
 }
-.dcard-desc{color:#d3e5ff;font-weight:300;font-size:14.5px;line-height:1.6;flex:1}
+.dcard-desc{color:#d3e5ff;font-weight:400;font-size:14.5px;line-height:1.6;flex:1;margin:0}
 .dcard-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:2px}
 .dcard-tags span{
   font:600 10px/1 "JetBrains Mono",monospace;letter-spacing:.1em;text-transform:uppercase;
@@ -262,11 +233,11 @@ body{
 .btn-prev{
   display:inline-flex;align-items:center;justify-content:center;gap:7px;
   padding:10px 12px;border-radius:10px;color:#cfe7ff;text-decoration:none;cursor:pointer;
-  font:600 11.5px/1 Poppins,sans-serif;letter-spacing:.1em;text-transform:uppercase;
+  font:600 11.5px/1 "JetBrains Mono",monospace;letter-spacing:.08em;text-transform:uppercase;
   background:rgba(255,255,255,.05);border:1px solid rgba(0,198,255,.32);
   transition:.18s;
 }
-.btn-prev:hover{background:rgba(0,198,255,.16);color:#fff;border-color:var(--cyan)}
+.btn-prev:hover{background:rgba(0,198,255,.16);color:#fff;border-color:var(--card-cyan)}
 
 /* Inline PDF Reader */
 .viewer-box{
@@ -283,9 +254,9 @@ body{
 }
 .viewer-title{
   display:flex;align-items:center;gap:10px;
-  font-family:"Space Grotesk",Poppins,sans-serif;font-weight:700;font-size:16px;color:#fff;
+  font-family:"Space Grotesk",sans-serif;font-weight:700;font-size:16px;color:#fff;
 }
-.viewer-title i{width:9px;height:9px;border-radius:50%;background:var(--cyan);box-shadow:0 0 10px var(--cyan)}
+.viewer-title i{width:9px;height:9px;border-radius:50%;background:var(--card-cyan);box-shadow:0 0 10px var(--card-cyan)}
 .viewer-tabs{display:flex;flex-wrap:wrap;gap:8px}
 .vtab{
   all:unset;cursor:pointer;padding:7px 14px;border-radius:999px;
@@ -297,260 +268,310 @@ body{
   width:100%;height:min(76vh,720px);border:1px solid rgba(0,198,255,.22);border-radius:12px;background:#070d24;
 }
 
-/* Footer */
-.deck-foot{
-  position:relative;z-index:2;
-  border-top:1px solid rgba(0,198,255,.18);
-  background:rgba(2,5,18,.82);
-  padding:32px 20px 38px;text-align:center;
-  font-size:12.5px;color:#89a8d8;line-height:1.8;
-}
-.deck-foot b{display:block;font-size:14px;letter-spacing:.26em;color:#fff;text-transform:uppercase;margin-bottom:6px}
-.deck-foot b i{font-style:normal;color:var(--cyan);text-shadow:0 0 14px rgba(0,198,255,.85)}
-.deck-foot-links{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 18px;margin-top:10px}
-.deck-foot-links a{color:#bfe2ff;text-decoration:none}
-.deck-foot-links a:hover{color:#fff;text-decoration:underline}
-
-@keyframes fade{from{opacity:0}to{opacity:1}}
-@keyframes spin{to{--a:360deg}}
-@keyframes float{50%{transform:translateY(-8px)}}
-@keyframes blink{50%{opacity:.25}}
-@keyframes power{0%{opacity:0;scale:.9;filter:brightness(3.2) saturate(0)}16%{opacity:1;filter:brightness(2.3)}24%{opacity:.35}
+@keyframes deckFade{from{opacity:0}to{opacity:1}}
+@keyframes deckSpin{to{--a:360deg}}
+@keyframes deckFloat{50%{transform:translateY(-8px)}}
+@keyframes deckBlink{50%{opacity:.25}}
+@keyframes deckPower{0%{opacity:0;scale:.9;filter:brightness(3.2) saturate(0)}16%{opacity:1;filter:brightness(2.3)}24%{opacity:.35}
   32%{opacity:1;filter:brightness(1.6)}40%{opacity:.7}100%{opacity:1;scale:1;filter:none}}
-@keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
-@keyframes sweep{0%,55%{background-position:120% 0}100%{background-position:-60% 0}}
-@keyframes shine{0%,60%{transform:translateX(-120%)}100%{transform:translateX(120%)}}
-@keyframes ring{from{transform:scale(1);opacity:.8}to{transform:scale(1.2,1.65);opacity:0}}
-@keyframes breathe{50%{box-shadow:0 0 0 1px rgba(210,240,255,.9) inset,0 12px 50px -4px rgba(0,150,255,1),0 0 100px -6px rgba(0,198,255,1)}}
+@keyframes deckRise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+@keyframes deckSweep{0%,55%{background-position:120% 0}100%{background-position:-60% 0}}
+@keyframes deckShine{0%,60%{transform:translateX(-120%)}100%{transform:translateX(120%)}}
+@keyframes deckRing{from{transform:scale(1);opacity:.8}to{transform:scale(1.2,1.65);opacity:0}}
+@keyframes deckBreathe{50%{box-shadow:0 0 0 1px rgba(210,240,255,.9) inset,0 12px 50px -4px rgba(0,150,255,1),0 0 100px -6px rgba(0,198,255,1)}}
 
 @media (max-width:980px){
   .deck-grid{grid-template-columns:1fr;max-width:560px;margin:0 auto}
-  .deck-nav{flex-direction:column;align-items:center;gap:10px}
-  .deck-links{justify-content:center}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}
 </style>
 </head>
-<body>
+<body class="deck-body">
 <canvas id="sky" aria-hidden="true"></canvas>
 <div class="vig" aria-hidden="true"></div>
 <div id="flash" aria-hidden="true"></div>
 
-<header class="deck-nav">
-  <a class="deck-brand" href="/index.html" aria-label="Ionity Global Home">
-    <img src="/assets/img/wordmark.png" alt="Ionity Global" width="87" height="58">
-    <span>IONITY GLOBAL</span>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav" id="nav">
+  <a class="brand" href="/index.html" aria-label="Ionity Global home">
+    <img class="wm" src="/assets/img/wordmark.png" alt="Ionity Global" width="87" height="58" decoding="async">
   </a>
-  <nav class="deck-links" aria-label="Primary">
+  <nav class="nav-links" id="navLinks" aria-label="Primary">
     <a href="/index.html">Home</a>
     <a href="/services.html">Services</a>
     <a href="/software.html">Software</a>
     <a href="/about.html">About &amp; Team</a>
     <a href="/compliance-global/">Standards Globally</a>
-    <a href="/gdpr/">GDPR</a>
-    <a href="/deck/" aria-current="page" class="pill-nav">Deck &amp; Portfolio</a>
+    <a href="/deck/" aria-current="page">Deck</a>
     <a href="/contact.html">Contact</a>
   </nav>
-</header>
-
-<section class="card-hero" aria-label="Interactive Digital Business Card">
-  <div class="hero-kicker">JOHAN WILHELM VAN ANTWERP · EXECUTIVE CARD &amp; DECK VAULT</div>
-
-  <div class="stage">
-    <div class="bcard" id="card">
-      <div class="face">
-        <img src="/deck/card-assets/card.jpg" width="1376" height="768" alt="Ionity business card: Johan Wilhelm van Antwerp, AI &amp; IoT Solutionist &amp; Toolmaker, Centurion, South Africa">
-        <canvas id="bolt" aria-hidden="true"></canvas>
-        <a class="hs" style="top:51%" href="tel:+27646999877" aria-label="Call +27 646 999 877"></a>
-        <a class="hs" style="top:60.5%" href="mailto:ai@ionity.today" aria-label="Email ai@ionity.today"></a>
-        <a class="hs" style="top:71%" href="https://www.ionity.co.za" aria-label="ionity.co.za"></a>
-        <a class="hs" style="top:79%" href="https://www.ionity.today" aria-label="ionity.today"></a>
-        <div class="holo"></div><div class="sweep"></div><div class="glare"></div>
-      </div>
-    </div>
-  </div>
-
-  <div class="ai" aria-live="off">
-    <i class="dot"></i><span class="tag">AEDi</span><span id="ty"></span>
-    <button id="say" type="button" aria-label="Play spoken introduction" title="Hear spoken intro">
-      <svg viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9H4zM16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/></svg>
+  <div class="nav-cta">
+    <button class="icon-btn" data-sound-toggle title="Interface sound: off" aria-label="Toggle interface sound" aria-pressed="false">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H2v6h4l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/></svg>
+    </button>
+    <a class="btn btn-primary" href="/contact.html">Start a project</a>
+    <button class="icon-btn burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="navLinks">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
     </button>
   </div>
+</header>
 
-  <div class="info">
-    <a href="tel:+27646999877"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>+27 646 999 877</a>
-    <a href="mailto:ai@ionity.today"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>ai@ionity.today</a>
-    <a href="/deck/card-assets/contact.vcf" download="Johan-Wilhelm-van-Antwerp.vcf"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0M19 4v6M16 7h6"/></svg>Save Contact (.vcf)</a>
-  </div>
+<main id="main">
+  <section class="card-hero" aria-label="Interactive Digital Business Card">
+    <div class="hero-kicker">JOHAN WILHELM VAN ANTWERP · EXECUTIVE CARD &amp; DECK VAULT</div>
 
-  <div class="hero-actions">
-    <div class="ctaw">
-      <i class="ring"></i><i class="ring"></i>
-      <a class="cta" href="#vault"><span>Download Decks</span><svg viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a>
-    </div>
-    <a class="cta-secondary" href="/contact.html">Start a Project →</a>
-  </div>
-</section>
-
-<main class="vault" id="vault">
-  <header class="vault-head">
-    <span class="eyebrow">OFFICIAL DOCUMENTS · POLICY 986 AED</span>
-    <h1>Executive Deck &amp; Portfolio Vault</h1>
-    <p>Download or preview our official executive short deck, founder engineering dossier, and full Ionity Global B2B &amp; enterprise capability portfolio.</p>
-  </header>
-
-  <section class="deck-grid" aria-label="Official PDF Downloads">
-    <!-- 01: Ionity Short Deck -->
-    <div class="dcard-wrap">
-      <article class="dcard" data-tilt-card>
-        <div class="dcard-inner">
-          <div class="dcard-top">
-            <span class="dcard-num">01 · EXECUTIVE DECK</span>
-            <span class="dcard-size">40.0 MB · PDF</span>
-          </div>
-          <div class="dcard-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4M7 8h4M7 11h10"/></svg>
-          </div>
-          <h2><span class="lead-orange">Ionity</span> Short Deck</h2>
-          <p class="dcard-file">Ionity short_Desk.pdf</p>
-          <p class="dcard-desc">High-impact executive presentation covering Ionity Global’s Native-AI architecture, custom local AI mainframes, scalable cloud infrastructure, automation, and rapid enterprise deployment.</p>
-          <div class="dcard-tags">
-            <span>Native-AI</span>
-            <span>5 Pillars</span>
-            <span>Executive Overview</span>
-          </div>
-          <div class="dcard-btns">
-            <a class="btn-dl" href="/deck/files/ionity-short-deck.pdf" download="Ionity short_Desk.pdf" type="application/pdf">
-              Download Short Deck
-              <svg viewBox="0 0 24 24"><path d="M12 4v12M7 11l5 5 5-5M5 20h14"/></svg>
-            </a>
-            <div class="btn-row-sub">
-              <button type="button" class="btn-prev" data-preview="/deck/files/ionity-short-deck.pdf" data-title="01 · Ionity Short Deck (40 MB)">
-                <svg viewBox="0 0 24 24"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/></svg>
-                Preview Here
-              </button>
-              <a class="btn-prev" href="/deck/files/ionity-short-deck.pdf" target="_blank" rel="noopener">
-                Open Tab ↗
-              </a>
-            </div>
-          </div>
+    <div class="stage">
+      <div class="bcard" id="card">
+        <div class="bcard-face">
+          <img src="/deck/card-assets/card.jpg" width="1376" height="768" alt="Ionity business card: Johan Wilhelm van Antwerp, AI &amp; IoT Solutionist &amp; Toolmaker, Centurion, South Africa">
+          <canvas id="bolt" aria-hidden="true"></canvas>
+          <a class="hs" style="top:51%" href="tel:+27646999877" aria-label="Call +27 646 999 877"></a>
+          <a class="hs" style="top:60.5%" href="mailto:ai@ionity.today" aria-label="Email ai@ionity.today"></a>
+          <a class="hs" style="top:71%" href="https://www.ionity.co.za" aria-label="ionity.co.za"></a>
+          <a class="hs" style="top:79%" href="https://www.ionity.today" aria-label="ionity.today"></a>
+          <div class="holo"></div><div class="sweep"></div><div class="glare"></div>
         </div>
-      </article>
+      </div>
     </div>
 
-    <!-- 02: Founder Profile -->
-    <div class="dcard-wrap">
-      <article class="dcard" data-tilt-card>
-        <div class="dcard-inner">
-          <div class="dcard-top">
-            <span class="dcard-num">02 · FOUNDER DOSSIER</span>
-            <span class="dcard-size">6.7 MB · PDF</span>
-          </div>
-          <div class="dcard-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 20a8 8 0 0 1 16 0"/><path d="M16 3.5l2 2 3.5-3.5"/></svg>
-          </div>
-          <h2><span class="lead-orange">Founder</span> — Johan Wilhelm van Antwerp</h2>
-          <p class="dcard-file">Founder_Johan_Wilhelm_van_Antwerp.docx.pdf</p>
-          <p class="dcard-desc">Complete credential &amp; leadership dossier of Johan Wilhelm van Antwerp — Director, Founder, AI &amp; IoT Solutionist, Design Engineer &amp; Toolmaker bridging software intelligence and physical systems.</p>
-          <div class="dcard-tags">
-            <span>Founder &amp; CEO</span>
-            <span>Solutionist</span>
-            <span>ORCID 0009-0005-7181-0347</span>
-          </div>
-          <div class="dcard-btns">
-            <a class="btn-dl" href="/deck/files/founder-johan-wilhelm-van-antwerp.pdf" download="Founder_Johan_Wilhelm_van_Antwerp.docx.pdf" type="application/pdf">
-              Download Founder PDF
-              <svg viewBox="0 0 24 24"><path d="M12 4v12M7 11l5 5 5-5M5 20h14"/></svg>
-            </a>
-            <div class="btn-row-sub">
-              <button type="button" class="btn-prev" data-preview="/deck/files/founder-johan-wilhelm-van-antwerp.pdf" data-title="02 · Founder — Johan Wilhelm van Antwerp">
-                <svg viewBox="0 0 24 24"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/></svg>
-                Preview Here
-              </button>
-              <a class="btn-prev" href="/deck/files/founder-johan-wilhelm-van-antwerp.pdf" target="_blank" rel="noopener">
-                Open Tab ↗
-              </a>
-            </div>
-          </div>
-        </div>
-      </article>
+    <div class="ai-line" aria-live="off">
+      <i class="dot"></i><span class="tag">AEDi</span><span id="ty"></span>
+      <button id="say" type="button" aria-label="Play spoken introduction" title="Hear spoken intro">
+        <svg viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9H4zM16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/></svg>
+      </button>
     </div>
 
-    <!-- 03: Ionity Global Portfolio V7 REV 2 -->
-    <div class="dcard-wrap">
-      <article class="dcard" data-tilt-card>
-        <div class="dcard-inner">
-          <div class="dcard-top">
-            <span class="dcard-num">03 · FULL PORTFOLIO</span>
-            <span class="dcard-size">3.3 MB · PDF</span>
-          </div>
-          <div class="dcard-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
-          </div>
-          <h2><span class="lead-orange">Ionity</span> Global Portfolio V7 REV 2</h2>
-          <p class="dcard-file">Ionity Global Portfolio V7 REV 2 (1).pdf</p>
-          <p class="dcard-desc">Comprehensive capability portfolio (V7 Rev 2): LLM training, RAG &amp; custom MCP servers, AI Reporting &amp; Notifications, IT &amp; Cloud Infrastructure, evidence-first audits, and multi-channel enterprise onboarding.</p>
-          <div class="dcard-tags">
-            <span>V7 REV 2</span>
-            <span>Cloud &amp; AI</span>
-            <span>Audits &amp; Advisory</span>
-          </div>
-          <div class="dcard-btns">
-            <a class="btn-dl" href="/deck/files/ionity-global-portfolio.pdf" download="Ionity Global Portfolio V7 REV 2.pdf" type="application/pdf">
-              Download Portfolio V7
-              <svg viewBox="0 0 24 24"><path d="M12 4v12M7 11l5 5 5-5M5 20h14"/></svg>
-            </a>
-            <div class="btn-row-sub">
-              <button type="button" class="btn-prev" data-preview="/deck/files/ionity-global-portfolio.pdf" data-title="03 · Ionity Global Portfolio V7 REV 2">
-                <svg viewBox="0 0 24 24"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/></svg>
-                Preview Here
-              </button>
-              <a class="btn-prev" href="/deck/files/ionity-global-portfolio.pdf" target="_blank" rel="noopener">
-                Open Tab ↗
-              </a>
-            </div>
-          </div>
-        </div>
-      </article>
+    <div class="card-info">
+      <a href="tel:+27646999877"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>+27 646 999 877</a>
+      <a href="mailto:ai@ionity.today"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>ai@ionity.today</a>
+      <a href="/deck/card-assets/contact.vcf" download="Johan-Wilhelm-van-Antwerp.vcf"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0M19 4v6M16 7h6"/></svg>Save Contact (.vcf)</a>
+    </div>
+
+    <div class="hero-actions">
+      <div class="ctaw">
+        <i class="ring"></i><i class="ring"></i>
+        <a class="card-cta" href="#vault"><span>Download Decks</span><svg viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a>
+      </div>
+      <a class="cta-secondary" href="/contact.html">Start a Project →</a>
     </div>
   </section>
 
-  <!-- Live Inline Document Viewer -->
-  <section class="viewer-box" id="viewerBox" aria-label="Inline PDF Preview">
-    <div class="viewer-inner">
-      <div class="viewer-bar">
-        <div class="viewer-title">
-          <i></i>
-          <span id="viewerLabel">Live Document Reader — 03 · Ionity Global Portfolio V7 REV 2</span>
-        </div>
-        <div class="viewer-tabs" role="tablist">
-          <button type="button" class="vtab" data-preview="/deck/files/ionity-short-deck.pdf" data-title="01 · Ionity Short Deck (40 MB)">01 Short Deck</button>
-          <button type="button" class="vtab" data-preview="/deck/files/founder-johan-wilhelm-van-antwerp.pdf" data-title="02 · Founder — Johan Wilhelm van Antwerp">02 Founder</button>
-          <button type="button" class="vtab active" data-preview="/deck/files/ionity-global-portfolio.pdf" data-title="03 · Ionity Global Portfolio V7 REV 2">03 Portfolio V7</button>
-        </div>
+  <section class="vault" id="vault">
+    <header class="vault-head">
+      <span class="eyebrow">OFFICIAL DOCUMENTS · POLICY 986 AED</span>
+      <h1>Executive Deck &amp; Portfolio Vault</h1>
+      <p>Download or preview our official executive short deck, founder engineering dossier, and full Ionity Global B2B &amp; enterprise capability portfolio.</p>
+    </header>
+
+    <div class="deck-grid" aria-label="Official PDF Downloads">
+      <!-- 01: Ionity Short Deck -->
+      <div class="dcard-wrap">
+        <article class="dcard" data-tilt-card>
+          <div class="dcard-inner">
+            <div class="dcard-top">
+              <span class="dcard-num">01 · EXECUTIVE DECK</span>
+              <span class="dcard-size">40.0 MB · PDF</span>
+            </div>
+            <div class="dcard-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4M7 8h4M7 11h10"/></svg>
+            </div>
+            <h2><span class="lead-orange">Ionity</span> Short Deck</h2>
+            <p class="dcard-file">Ionity short_Desk.pdf</p>
+            <p class="dcard-desc">High-impact executive presentation covering Ionity Global’s Native-AI architecture, custom local AI mainframes, scalable cloud infrastructure, automation, and rapid enterprise deployment.</p>
+            <div class="dcard-tags">
+              <span>Native-AI</span>
+              <span>5 Pillars</span>
+              <span>Executive Overview</span>
+            </div>
+            <div class="dcard-btns">
+              <a class="btn-dl" href="/deck/files/ionity-short-deck.pdf" download="Ionity short_Desk.pdf" type="application/pdf">
+                Download Short Deck
+                <svg viewBox="0 0 24 24"><path d="M12 4v12M7 11l5 5 5-5M5 20h14"/></svg>
+              </a>
+              <div class="btn-row-sub">
+                <button type="button" class="btn-prev" data-preview="/deck/files/ionity-short-deck.pdf" data-title="01 · Ionity Short Deck (40 MB)">
+                  <svg viewBox="0 0 24 24"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/></svg>
+                  Preview Here
+                </button>
+                <a class="btn-prev" href="/deck/files/ionity-short-deck.pdf" target="_blank" rel="noopener">
+                  Open Tab ↗
+                </a>
+              </div>
+            </div>
+          </div>
+        </article>
       </div>
-      <iframe class="viewer-frame" id="pdfFrame" src="/deck/files/ionity-global-portfolio.pdf#view=FitH" title="Ionity Global Document Preview" loading="lazy"></iframe>
+
+      <!-- 02: Founder Profile -->
+      <div class="dcard-wrap">
+        <article class="dcard" data-tilt-card>
+          <div class="dcard-inner">
+            <div class="dcard-top">
+              <span class="dcard-num">02 · FOUNDER DOSSIER</span>
+              <span class="dcard-size">6.7 MB · PDF</span>
+            </div>
+            <div class="dcard-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 20a8 8 0 0 1 16 0"/><path d="M16 3.5l2 2 3.5-3.5"/></svg>
+            </div>
+            <h2><span class="lead-orange">Founder</span> — Johan Wilhelm van Antwerp</h2>
+            <p class="dcard-file">Founder_Johan_Wilhelm_van_Antwerp.docx.pdf</p>
+            <p class="dcard-desc">Complete credential &amp; leadership dossier of Johan Wilhelm van Antwerp — Director, Founder, AI &amp; IoT Solutionist, Design Engineer &amp; Toolmaker bridging software intelligence and physical systems.</p>
+            <div class="dcard-tags">
+              <span>Founder &amp; CEO</span>
+              <span>Solutionist</span>
+              <span>ORCID 0009-0005-7181-0347</span>
+            </div>
+            <div class="dcard-btns">
+              <a class="btn-dl" href="/deck/files/founder-johan-wilhelm-van-antwerp.pdf" download="Founder_Johan_Wilhelm_van_Antwerp.docx.pdf" type="application/pdf">
+                Download Founder PDF
+                <svg viewBox="0 0 24 24"><path d="M12 4v12M7 11l5 5 5-5M5 20h14"/></svg>
+              </a>
+              <div class="btn-row-sub">
+                <button type="button" class="btn-prev" data-preview="/deck/files/founder-johan-wilhelm-van-antwerp.pdf" data-title="02 · Founder — Johan Wilhelm van Antwerp">
+                  <svg viewBox="0 0 24 24"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/></svg>
+                  Preview Here
+                </button>
+                <a class="btn-prev" href="/deck/files/founder-johan-wilhelm-van-antwerp.pdf" target="_blank" rel="noopener">
+                  Open Tab ↗
+                </a>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- 03: Ionity Global Portfolio V7 REV 2 -->
+      <div class="dcard-wrap">
+        <article class="dcard" data-tilt-card>
+          <div class="dcard-inner">
+            <div class="dcard-top">
+              <span class="dcard-num">03 · FULL PORTFOLIO</span>
+              <span class="dcard-size">3.3 MB · PDF</span>
+            </div>
+            <div class="dcard-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+            </div>
+            <h2><span class="lead-orange">Ionity</span> Global Portfolio V7 REV 2</h2>
+            <p class="dcard-file">Ionity Global Portfolio V7 REV 2 (1).pdf</p>
+            <p class="dcard-desc">Comprehensive capability portfolio (V7 Rev 2): LLM training, RAG &amp; custom MCP servers, AI Reporting &amp; Notifications, IT &amp; Cloud Infrastructure, evidence-first audits, and multi-channel enterprise onboarding.</p>
+            <div class="dcard-tags">
+              <span>V7 REV 2</span>
+              <span>Cloud &amp; AI</span>
+              <span>Audits &amp; Advisory</span>
+            </div>
+            <div class="dcard-btns">
+              <a class="btn-dl" href="/deck/files/ionity-global-portfolio.pdf" download="Ionity Global Portfolio V7 REV 2.pdf" type="application/pdf">
+                Download Portfolio V7
+                <svg viewBox="0 0 24 24"><path d="M12 4v12M7 11l5 5 5-5M5 20h14"/></svg>
+              </a>
+              <div class="btn-row-sub">
+                <button type="button" class="btn-prev" data-preview="/deck/files/ionity-global-portfolio.pdf" data-title="03 · Ionity Global Portfolio V7 REV 2">
+                  <svg viewBox="0 0 24 24"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/></svg>
+                  Preview Here
+                </button>
+                <a class="btn-prev" href="/deck/files/ionity-global-portfolio.pdf" target="_blank" rel="noopener">
+                  Open Tab ↗
+                </a>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+
+    <!-- Live Inline Document Viewer -->
+    <div class="viewer-box" id="viewerBox" aria-label="Inline PDF Preview">
+      <div class="viewer-inner">
+        <div class="viewer-bar">
+          <div class="viewer-title">
+            <i></i>
+            <span id="viewerLabel">Live Document Reader — 03 · Ionity Global Portfolio V7 REV 2</span>
+          </div>
+          <div class="viewer-tabs" role="tablist">
+            <button type="button" class="vtab" data-preview="/deck/files/ionity-short-deck.pdf" data-title="01 · Ionity Short Deck (40 MB)">01 Short Deck</button>
+            <button type="button" class="vtab" data-preview="/deck/files/founder-johan-wilhelm-van-antwerp.pdf" data-title="02 · Founder — Johan Wilhelm van Antwerp">02 Founder</button>
+            <button type="button" class="vtab active" data-preview="/deck/files/ionity-global-portfolio.pdf" data-title="03 · Ionity Global Portfolio V7 REV 2">03 Portfolio V7</button>
+          </div>
+        </div>
+        <iframe class="viewer-frame" id="pdfFrame" src="/deck/files/ionity-global-portfolio.pdf#view=FitH" title="Ionity Global Document Preview" loading="lazy"></iframe>
+      </div>
     </div>
   </section>
 </main>
 
-<footer class="deck-foot">
-  <b>Building Tomorrow, <i>Today</i></b>
-  <div>© 2018–2026 Antwerp Designs | Ionity Global (Pty) Ltd · Centurion, South Africa · Policy 986 AED</div>
-  <div class="deck-foot-links">
-    <a href="/index.html">Home</a>
-    <a href="/services.html">Services</a>
-    <a href="/software.html">Software</a>
-    
-    <a href="/compliance-global/">Standards Globally</a>
-    <a href="/world-standards/">World Standards</a>
-    <a href="/gdpr/">GDPR</a>
-    <a href="/popia/">POPIA</a>
-    <a href="/wipo/">WIPO</a>
-    <a href="/contact.html">Contact</a>
+<footer class="foot" style="position:relative;z-index:2">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="/index.html"><img class="wm" src="/assets/img/wordmark.png" alt="Ionity Global" width="87" height="58" loading="lazy"></a>
+        <p class="mt-2" style="max-width:34ch">Building tomorrow, today — Native-AI, scalable cloud infrastructure, custom local AI mainframes, and rapid enterprise automation.</p>
+        <p class="mt-2" style="font-size:.82rem"><a href="mailto:ai@ionity.today">ai@ionity.today</a> · <a href="tel:+27646999877">+27 646 999 877</a><br>Centurion, Gauteng, South Africa</p>
+      </div>
+      <div>
+        <h5>Standards Globally</h5>
+        <a href="/compliance-global/">Standards Globally Hub</a>
+        <a href="/world-standards/">World Standards Index</a>
+        <a href="/gdpr/">International GDPR</a>
+        <a href="/popia/">South Africa POPIA &amp; ECTA</a>
+        <a href="/wipo/">WIPO &amp; IP</a>
+      </div>
+      <div>
+        <h5>Explore Ionity</h5>
+        <a href="/services.html">Services &amp; 5 Pillars</a>
+        <a href="/software.html">Software · ProGramerly &amp; FANZi</a>
+        <a href="/deck/">Executive Deck &amp; Portfolios</a>
+        <a href="/about.html">About &amp; Team</a>
+        <a href="/contact.html">Contact</a>
+      </div>
+      <div>
+        <h5>Trust &amp; Legal</h5>
+        <a href="/privacy.html">Privacy Notice</a>
+        <a href="/cookies.html">Cookie Policy</a>
+        <a href="/terms.html">Terms of Use</a>
+        <a href="https://ionity.co.za/security.txt">Security</a>
+        <a href="https://ionity.co.za/llms.txt">llms.txt</a>
+      </div>
+    </div>
+    <p class="foot-verse">“Loof die Here, want Hy is goed; aan Sy liefde is daar geen einde nie. Sy trou duur van geslag tot geslag.”</p>
+    <div class="foot-base">
+      <p>© <span data-year>2026</span> Ionity Global (Pty) Ltd. All rights reserved. · Policy 986 AED</p>
+      <p>Built Native-AI · <a href="https://ionity.co.za/humans.txt">humans.txt</a> · ionity.co.za · <span class="ver-chip">v19.2</span></p>
+    </div>
+    <p class="foot-center">Ionity Global</p>
   </div>
 </footer>
 
+<div class="aedi-wrap" id="aediWrap">
+  <button class="aedi-fab" id="aediToggle" aria-label="Chat with AEDi — Ionity AI" aria-expanded="false" title="Chat with AEDi">
+    <img class="aedi-fab-logo" src="/assets/img/ai-mark-white.png?v=192" alt="" width="24" height="24" aria-hidden="true">
+    <span class="aedi-badge">AEDi</span>
+    <span class="aedi-pulse" aria-hidden="true"></span>
+  </button>
+  <div class="aedi-panel" id="aediPanel" role="dialog" aria-label="AEDi — Ionity AI" aria-hidden="true" hidden>
+    <div class="aedi-head">
+      <img class="aedi-head-logo" src="/assets/img/ai-mark-white.png?v=192" alt="" width="22" height="22" aria-hidden="true">
+      <div>
+        <span class="aedi-name">AEDi</span>
+        <span class="aedi-sub">Automated Ecosystems Intelligence</span>
+      </div>
+      <div class="aedi-status"><span class="dot"></span><span id="aediStatusText">Online</span></div>
+      <button class="aedi-close" id="aediClose" aria-label="Close AEDi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+    </div>
+    <div class="aedi-messages" id="aediMessages"></div>
+    <div class="aedi-thumb" id="aediThumb" hidden></div>
+    <div class="aedi-input-row">
+      <button class="aedi-icon aedi-attach" id="aediAttach" aria-label="Attach an image"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><path d="M21.44 11.05 12.25 20.24a5 5 0 0 1-7.07-7.07l9.19-9.19a3 3 0 0 1 4.24 4.24l-9.2 9.19a1 1 0 0 1-1.41-1.41l8.49-8.49"/></svg></button>
+      <input class="aedi-file" id="aediFile" type="file" accept="image/*" hidden>
+      <input class="aedi-input" id="aediInput" type="text" placeholder="Ask AEDi — or “draw me…”, attach an image…" autocomplete="off" maxlength="500" aria-label="Message AEDi">
+      <button class="aedi-send" id="aediSend" aria-label="Send message"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="15" height="15"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg></button>
+    </div>
+    <p class="aedi-disc">AEDi by Ionity · text, code, images, vision &amp; web</p>
+  </div>
+</div>
+
+<script src="/assets/js/ui-sound.js?v=192" defer></script>
+<script src="/assets/js/core.js?v=203" defer></script>
+<script src="/assets/js/aedi-chat.js?v=194" defer></script>
 <script>
 (()=>{
 const reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
