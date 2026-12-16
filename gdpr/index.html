@@ -21,163 +21,251 @@
 <link rel="stylesheet" href="/assets/css/ionity.css?v=203">
 
 <style>
-.hub-hero{padding:clamp(6.2rem,10vw,8.2rem) 0 2.2rem;text-align:center;position:relative;z-index:2}
+.hub-hero{padding:clamp(5.8rem,9vw,7.4rem) 0 1.6rem;text-align:center;position:relative;z-index:2}
 .hub-kicker{
   display:inline-flex;align-items:center;gap:.55rem;
-  font-family:var(--f-mono);font-size:.73rem;letter-spacing:.22em;text-transform:uppercase;
-  color:#ff8a2b;padding:.45rem 1rem;border-radius:999px;
+  font-family:var(--f-mono);font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;
+  color:#ff8a2b;padding:.42rem .95rem;border-radius:999px;
   background:rgba(255,106,0,.1);border:1px solid rgba(255,138,43,.45);
   box-shadow:0 0 24px rgba(255,106,0,.18);
 }
 .hub-hero h1{
-  margin:.9rem auto .65rem;max-width:18ch;
-  font-size:clamp(2.2rem,5vw,3.9rem);line-height:1.05;letter-spacing:-.02em;
+  margin:.8rem auto .55rem;max-width:18ch;
+  font-size:clamp(2.1rem,4.8vw,3.6rem);line-height:1.05;letter-spacing:-.02em;
 }
 .hub-hero h1 .accent-orange{
   color:#ff7b1c;
   text-shadow:0 0 24px rgba(255,106,0,.55);
 }
-.hub-lead{max-width:70ch;margin:0 auto 1.4rem;color:#c9dcf7;font-size:clamp(1rem,1.5vw,1.15rem);line-height:1.65}
+.hub-lead{max-width:68ch;margin:0 auto 1.2rem;color:#c9dcf7;font-size:clamp(.96rem,1.4vw,1.1rem);line-height:1.6}
+
 .hub-subnav{
-  display:flex;flex-wrap:wrap;justify-content:center;gap:.55rem;
-  margin:1.2rem auto 0;max-width:960px;padding:0 1rem;
+  display:flex;flex-wrap:wrap;justify-content:center;gap:.5rem;
+  margin:1rem auto 0;max-width:980px;padding:0 1rem;
 }
 .hub-subnav a{
   display:inline-flex;align-items:center;gap:.45rem;
-  padding:.55rem 1rem;border-radius:999px;text-decoration:none;
-  font-family:var(--f-mono);font-size:.73rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;
+  padding:.5rem .95rem;border-radius:999px;text-decoration:none;
+  font-family:var(--f-mono);font-size:.71rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;
   color:#cfe5ff;background:rgba(8,16,38,.78);
   border:1px solid rgba(0,210,255,.28);transition:.2s;
 }
 .hub-subnav a:hover,.hub-subnav a.active{
-  color:#fff;background:linear-gradient(135deg,rgba(255,106,0,.24),rgba(0,198,255,.26));
+  color:#fff;background:linear-gradient(135deg,rgba(255,106,0,.26),rgba(0,198,255,.26));
   border-color:#ff8a2b;box-shadow:0 0 22px rgba(255,106,0,.28);transform:translateY(-1px);
 }
-.hub-stats{
-  display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.9rem;
-  margin:1.8rem auto 1.2rem;max-width:1080px;
-}
-.hub-stat{
-  border-radius:16px;padding:1.05rem 1.15rem;text-align:left;
-  background:linear-gradient(160deg,rgba(12,22,52,.86),rgba(6,11,28,.92));
-  border:1px solid rgba(0,210,255,.24);
-  box-shadow:0 14px 36px -14px rgba(0,0,0,.7),inset 0 1px 0 rgba(255,255,255,.08);
-}
-.hub-stat strong{
-  display:block;font-family:var(--f-display);font-size:1.65rem;color:#fff;
-  line-height:1.1;margin-bottom:.25rem;
-}
-.hub-stat strong span{color:#ff7b1c;text-shadow:0 0 14px rgba(255,106,0,.5)}
-.hub-stat small{font-family:var(--f-mono);font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;color:#9cc2ef}
 
+/* Highlight Pillars Carousel */
+.pillar-carousel-wrap{
+  position:relative;margin:1.5rem auto 1.4rem;max-width:1120px;
+}
+.pillar-track{
+  display:grid;grid-template-columns:repeat(3,minmax(280px,1fr));gap:.95rem;
+  overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;
+  padding:.2rem .1rem .4rem;
+}
+.pillar-track::-webkit-scrollbar{display:none}
+.arch-card{
+  scroll-snap-align:start;
+  border-radius:18px;padding:1.15rem 1.25rem;text-align:left;
+  background:linear-gradient(160deg,rgba(12,24,60,.86),rgba(6,12,30,.94));
+  border:1px solid rgba(0,210,255,.26);
+  position:relative;overflow:hidden;
+}
+.arch-card::before{
+  content:"";position:absolute;top:0;left:0;right:0;height:2px;
+  background:linear-gradient(90deg,#ff6a00,#00d2ff,transparent);
+}
+.arch-card h3{margin:0 0 .38rem;font-size:1.02rem;color:#fff}
+.arch-card h3 span{color:#ff7b1c;text-shadow:0 0 14px rgba(255,106,0,.45)}
+.arch-card p{margin:0;font-size:.86rem;line-height:1.55;color:#c9dcf5}
+
+/* Search & Filter Toolbar */
 .hub-toolbar{
-  display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.85rem;
-  padding:1rem 1.2rem;margin:0 0 1.8rem;border-radius:16px;
-  background:rgba(7,14,34,.84);border:1px solid rgba(0,210,255,.25);
+  display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.75rem;
+  padding:.85rem 1.1rem;margin:0 0 1.25rem;border-radius:16px;
+  background:rgba(7,14,34,.86);border:1px solid rgba(0,210,255,.26);
   backdrop-filter:blur(14px);
 }
 .hub-search{
-  flex:1 1 280px;display:flex;align-items:center;gap:.6rem;
-  background:rgba(3,8,22,.85);border:1px solid rgba(0,210,255,.32);
-  border-radius:10px;padding:.58rem .9rem;
+  flex:1 1 250px;display:flex;align-items:center;gap:.6rem;
+  background:rgba(3,8,22,.88);border:1px solid rgba(0,210,255,.32);
+  border-radius:10px;padding:.52rem .85rem;
 }
-.hub-search input{
-  all:unset;width:100%;color:#fff;font-size:.92rem;
-}
+.hub-search input{all:unset;width:100%;color:#fff;font-size:.9rem}
 .hub-search input::placeholder{color:#7da3d1}
-.hub-filters{display:flex;flex-wrap:wrap;gap:.45rem}
-.fbtn{
-  all:unset;cursor:pointer;padding:.45rem .82rem;border-radius:8px;
-  font-family:var(--f-mono);font-size:.7rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;
+.hub-filters{display:flex;flex-wrap:wrap;align-items:center;gap:.42rem}
+.fbtn,.toggle-all-btn{
+  all:unset;cursor:pointer;padding:.44rem .78rem;border-radius:8px;
+  font-family:var(--f-mono);font-size:.69rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;
   color:#b9d7fa;background:rgba(0,198,255,.08);border:1px solid rgba(0,198,255,.24);transition:.18s;
 }
 .fbtn:hover,.fbtn.active{
   color:#fff;background:linear-gradient(135deg,#ff6a00,#ff8e2b);
   border-color:#ffc285;box-shadow:0 0 16px rgba(255,106,0,.45);
 }
-
-.sec-block{margin:0 0 2.6rem}
-.sec-head{
-  display:flex;align-items:center;justify-content:space-between;gap:1rem;
-  margin:0 0 1.1rem;padding-bottom:.65rem;
-  border-bottom:1px solid rgba(0,210,255,.22);
+.toggle-all-btn{
+  color:#fff;background:rgba(255,106,0,.14);border-color:rgba(255,138,43,.45);
 }
-.sec-head h2{margin:0;font-size:clamp(1.3rem,2.3vw,1.75rem);color:#fff}
-.sec-head h2 span{color:#ff7b1c}
-.sec-count{font-family:var(--f-mono);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:#8eb8eb}
+.toggle-all-btn:hover{background:rgba(255,106,0,.28);border-color:#ff9b47}
 
-.std-grid{
-  display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:1.05rem;
-}
-.std-card{
-  position:relative;border-radius:18px;padding:1.25rem 1.3rem 1.15rem;
-  background:linear-gradient(165deg,rgba(11,20,48,.88) 0%,rgba(6,11,26,.94) 100%);
+/* Neat Collapsible Segment Dropdowns */
+.seg-list{display:flex;flex-direction:column;gap:.85rem}
+.seg-drop{
+  border-radius:18px;
+  background:linear-gradient(165deg,rgba(9,17,42,.88),rgba(5,10,24,.94));
   border:1px solid rgba(0,210,255,.24);
-  box-shadow:0 16px 40px -16px rgba(0,0,0,.78),inset 0 1px 0 rgba(255,255,255,.08);
-  display:flex;flex-direction:column;gap:.65rem;
+  box-shadow:0 16px 40px -18px rgba(0,0,0,.8),inset 0 1px 0 rgba(255,255,255,.06);
+  overflow:hidden;
+  transition:border-color .22s ease,box-shadow .22s ease;
+}
+.seg-drop[open]{
+  border-color:rgba(255,138,43,.52);
+  box-shadow:0 20px 52px -16px rgba(0,80,220,.38),0 0 26px rgba(255,106,0,.12);
+}
+.seg-sum{
+  list-style:none;cursor:pointer;user-select:none;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  padding:1.05rem 1.3rem;
+  background:linear-gradient(90deg,rgba(255,106,0,.07) 0%,rgba(0,198,255,.05) 45%,transparent 100%);
+  transition:background .2s ease;
+}
+.seg-sum::-webkit-details-marker{display:none}
+.seg-sum:hover{
+  background:linear-gradient(90deg,rgba(255,106,0,.14) 0%,rgba(0,198,255,.1) 55%,transparent 100%);
+}
+.seg-sum-left{display:flex;align-items:center;gap:.85rem;min-width:0}
+.seg-num{
+  flex:none;font-family:var(--f-mono);font-size:.7rem;font-weight:700;letter-spacing:.14em;
+  color:#ff8a2b;padding:.32rem .62rem;border-radius:8px;
+  background:rgba(255,106,0,.14);border:1px solid rgba(255,138,43,.45);
+}
+.seg-title{
+  margin:0;font-family:var(--f-display);font-size:clamp(1.05rem,1.9vw,1.32rem);font-weight:700;color:#fff;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+}
+.seg-title span{color:#ff7b1c;text-shadow:0 0 14px rgba(255,106,0,.4)}
+.seg-sum-right{display:flex;align-items:center;gap:.75rem;flex:none}
+.seg-badge{
+  font-family:var(--f-mono);font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;
+  color:#a8cdf5;padding:.28rem .65rem;border-radius:999px;
+  background:rgba(0,198,255,.1);border:1px solid rgba(0,198,255,.26);
+}
+.seg-chev{
+  width:30px;height:30px;border-radius:50%;display:grid;place-items:center;
+  background:rgba(255,255,255,.05);border:1px solid rgba(0,210,255,.3);
+  color:#00d2ff;transition:transform .25s ease,background .2s ease,border-color .2s ease;
+}
+.seg-chev svg{width:15px;height:15px;stroke:currentColor;fill:none;stroke-width:2.3;stroke-linecap:round;stroke-linejoin:round}
+.seg-drop[open] .seg-chev{
+  transform:rotate(180deg);
+  background:rgba(255,106,0,.2);border-color:#ff8a2b;color:#ffb067;
+}
+
+/* Carousel Inside Dropdown */
+.seg-body{
+  padding:.35rem 1.25rem 1.25rem;
+  border-top:1px solid rgba(0,210,255,.14);
+}
+.car-controls{
+  display:flex;align-items:center;justify-content:space-between;gap:.75rem;
+  margin:.55rem 0 .75rem;
+}
+.car-hint{
+  font-family:var(--f-mono);font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;color:#82aad9;
+}
+.car-btns{display:flex;align-items:center;gap:.45rem}
+.cbtn{
+  all:unset;cursor:pointer;width:34px;height:34px;border-radius:10px;
+  display:grid;place-items:center;color:#dff0ff;
+  background:rgba(0,198,255,.11);border:1px solid rgba(0,210,255,.34);
+  transition:.18s;
+}
+.cbtn:hover{
+  background:linear-gradient(135deg,#ff6a00,#ff8e2b);border-color:#ffc285;color:#fff;
+  box-shadow:0 0 16px rgba(255,106,0,.45);transform:translateY(-1px);
+}
+.cbtn svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:2.3;stroke-linecap:round;stroke-linejoin:round}
+
+.car-track{
+  display:flex;gap:1rem;
+  overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;
+  padding:.25rem .15rem .65rem;
+  scrollbar-width:thin;scrollbar-color:rgba(0,210,255,.35) rgba(255,255,255,.04);
+  cursor:grab;
+}
+.car-track:active{cursor:grabbing}
+.car-track::-webkit-scrollbar{height:6px}
+.car-track::-webkit-scrollbar-track{background:rgba(255,255,255,.04);border-radius:99px}
+.car-track::-webkit-scrollbar-thumb{background:linear-gradient(90deg,#ff6a00,#00c6ff);border-radius:99px}
+
+.std-card{
+  flex:0 0 clamp(290px,31vw,365px);
+  scroll-snap-align:start;
+  position:relative;border-radius:16px;padding:1.15rem 1.2rem 1.05rem;
+  background:linear-gradient(165deg,rgba(13,24,58,.92) 0%,rgba(6,12,28,.96) 100%);
+  border:1px solid rgba(0,210,255,.24);
+  box-shadow:0 14px 34px -14px rgba(0,0,0,.78),inset 0 1px 0 rgba(255,255,255,.08);
+  display:flex;flex-direction:column;gap:.6rem;
   transition:transform .18s ease,border-color .22s ease,box-shadow .22s ease;
   overflow:hidden;
 }
 .std-card::before{
   content:"";position:absolute;top:0;left:0;right:0;height:2px;
   background:linear-gradient(90deg,#ff6a00,rgba(0,210,255,.85),transparent);
-  opacity:.85;
+  opacity:.9;
 }
 .std-card:hover{
   transform:translateY(-3px);
-  border-color:rgba(255,138,43,.65);
-  box-shadow:0 22px 50px -14px rgba(0,110,255,.45),0 0 28px rgba(255,106,0,.18);
+  border-color:rgba(255,138,43,.68);
+  box-shadow:0 20px 44px -12px rgba(0,110,255,.45),0 0 24px rgba(255,106,0,.18);
 }
 .std-badges{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.4rem}
 .std-jur{
-  font-family:var(--f-mono);font-size:.68rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;
-  color:#ffb067;padding:.26rem .6rem;border-radius:6px;
-  background:rgba(255,106,0,.12);border:1px solid rgba(255,138,43,.38);
+  font-family:var(--f-mono);font-size:.66rem;font-weight:600;letter-spacing:.11em;text-transform:uppercase;
+  color:#ffb067;padding:.24rem .56rem;border-radius:6px;
+  background:rgba(255,106,0,.13);border:1px solid rgba(255,138,43,.4);
 }
 .std-topic{
-  font-family:var(--f-mono);font-size:.66rem;letter-spacing:.1em;text-transform:uppercase;
-  color:#9fd8ff;padding:.24rem .55rem;border-radius:6px;
+  font-family:var(--f-mono);font-size:.64rem;letter-spacing:.1em;text-transform:uppercase;
+  color:#9fd8ff;padding:.22rem .52rem;border-radius:6px;
   background:rgba(0,198,255,.1);border:1px solid rgba(0,198,255,.25);
 }
-.std-card h3{margin:.1rem 0 0;font-size:1.06rem;line-height:1.35}
+.std-card h3{margin:.05rem 0 0;font-size:1.01rem;line-height:1.35}
 .std-card h3 a{color:#fff;text-decoration:none;transition:.15s}
 .std-card h3 a:hover{color:#00d2ff;text-decoration:underline}
-.std-card p{margin:0;font-size:.9rem;line-height:1.58;color:#c9dcf5;flex:1}
+.std-card p{margin:0;font-size:.87rem;line-height:1.55;color:#c9dcf5;flex:1}
 .std-foot{
-  display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.5rem;
-  padding-top:.65rem;margin-top:.2rem;border-top:1px solid rgba(255,255,255,.07);
-  font-size:.75rem;color:#8cb0de;
+  display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.45rem;
+  padding-top:.58rem;margin-top:.15rem;border-top:1px solid rgba(255,255,255,.07);
+  font-size:.73rem;color:#8cb0de;
 }
 .std-open{
-  font-family:var(--f-mono);font-size:.7rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;
+  font-family:var(--f-mono);font-size:.68rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;
   color:#00d2ff;text-decoration:none;white-space:nowrap;
 }
 .std-open:hover{color:#fff;text-decoration:underline}
 
-.arch-grid{
-  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin:0 0 2rem;
+.car-dots{
+  display:flex;justify-content:center;gap:.38rem;margin-top:.55rem;flex-wrap:wrap;
 }
-.arch-card{
-  border-radius:18px;padding:1.3rem;
-  background:linear-gradient(160deg,rgba(12,24,60,.86),rgba(6,12,30,.94));
-  border:1px solid rgba(0,210,255,.26);
+.cdot{
+  width:18px;height:4px;border-radius:99px;border:0;padding:0;cursor:pointer;
+  background:rgba(0,210,255,.22);transition:all .2s ease;
 }
-.arch-card h3{margin:0 0 .45rem;font-size:1.08rem;color:#fff}
-.arch-card h3 span{color:#ff7b1c}
-.arch-card p{margin:0;font-size:.89rem;line-height:1.6;color:#c9dcf5}
+.cdot.active{width:32px;background:linear-gradient(90deg,#ff6a00,#00d2ff)}
 
 .std-disclaimer{
-  padding:1rem 1.25rem;border-radius:14px;margin:0 0 1.8rem;
-  background:rgba(255,106,0,.07);border:1px solid rgba(255,138,43,.32);
-  font-size:.85rem;line-height:1.6;color:#d6e4f9;
+  padding:.85rem 1.15rem;border-radius:14px;margin:0 0 1.25rem;
+  background:rgba(255,106,0,.06);border:1px solid rgba(255,138,43,.3);
+  font-size:.82rem;line-height:1.55;color:#d6e4f9;
 }
-@media (max-width:900px){
-  .hub-stats{grid-template-columns:repeat(2,1fr)}
-  .arch-grid{grid-template-columns:1fr}
-}
-@media (max-width:560px){
-  .hub-stats{grid-template-columns:1fr}
-  .std-grid{grid-template-columns:1fr}
+
+@media (max-width:920px){
+  .pillar-track{grid-template-columns:repeat(3,minmax(260px,82vw))}
+  .seg-title{white-space:normal;font-size:1rem}
+  .seg-sum{padding:.9rem 1rem}
+  .seg-body{padding:.3rem .9rem 1rem}
 }
 </style>
 
@@ -214,41 +302,53 @@
       <span class="hub-kicker">INTERNATIONAL PRIVACY · REGULATION (EU) 2016/679</span>
       <h1><span class="accent-orange">International</span> GDPR Hub</h1>
       <p class="hub-lead">European Union General Data Protection Regulation (GDPR), EDPB AI model guidance, Chapter V international transfers, Convention 108+, and UK/Global privacy alignment.</p>
-      <nav class="hub-subnav" aria-label="Compliance & Standards Sections"><a href="/compliance-global/">Standards Globally Hub</a><a href="/world-standards/">World Standards Index</a><a href="/gdpr/" class="active" aria-current="page">International GDPR</a><a href="/popia/">South Africa POPIA</a><a href="/wipo/">WIPO &amp; IP</a><a href="/deck/">Executive Deck</a></nav>
-      <div class="hub-stats">
-        <div class="hub-stat"><strong><span>EU</span> AI Act</strong><small>Reg. (EU) 2024/1689 &amp; Trackers</small></div>
-        <div class="hub-stat"><strong><span>GDPR</span></strong><small>Reg. (EU) 2016/679 &amp; EDPB</small></div>
-        <div class="hub-stat"><strong><span>POPIA</span></strong><small>South Africa Act 4 of 2013</small></div>
-        <div class="hub-stat"><strong><span>WIPO</span> &amp; ISO</strong><small>Treaties, IP &amp; Global Standards</small></div>
-      </div>
+      <nav class="hub-subnav" aria-label="Standards Navigation"><a href="/compliance-global/">Standards Globally</a><a href="/world-standards/">World Standards</a><a href="/gdpr/" class="active" aria-current="page">International GDPR</a><a href="/popia/">South Africa POPIA</a><a href="/wipo/">WIPO &amp; IP</a><a href="/deck/">Executive Deck</a></nav>
+      <div class="pillar-carousel-wrap">
+  <div class="pillar-track">
+    <div class="arch-card svc-card">
+      <h3><span>Art. 6, 9 &amp; 22 ·</span> Lawful AI &amp; Automated Decisions</h3>
+      <p>Lawful basis selection for LLM training and enterprise retrieval (EDPB Opinion 28/2024), strict safeguards on special-category data, and human-in-the-loop rights under Article 22.</p>
+    </div>
+    <div class="arch-card svc-card">
+      <h3><span>Art. 28 &amp; 35 ·</span> Processor Governance &amp; DPIA</h3>
+      <p>Mandatory Data Processing Agreements (DPAs), sub-processor registries, Data Protection Impact Assessments (DPIAs), and tenant-isolated architectures across Cloud &amp; Local AI Mainframes.</p>
+    </div>
+    <div class="arch-card svc-card">
+      <h3><span>Chapter V ·</span> Cross-Border &amp; POPIA Alignment</h3>
+      <p>EU Standard Contractual Clauses (Decision 2021/914), Transfer Impact Assessments, and alignment with South Africa’s POPIA Section 72 transborder controls.</p>
+    </div>
+  </div>
+</div>
     </div>
   </section>
 
   <div class="wrap" style="padding-bottom:4rem;position:relative;z-index:2">
     <div class="std-disclaimer">
-      <strong>Formal Governance &amp; Attribution Notice (Policy 986 AED):</strong> Curated by <strong>Ionity Global (Pty) Ltd</strong> as an executive AI governance, international data-privacy, and intellectual-property reference hub. Summaries link directly to official gazettes, treaties, regulators, and public trackers without reproducing proprietary commentary. Open each linked primary source for authoritative statutory text.
+      <strong>Governance &amp; Attribution Notice (Policy 986 AED):</strong> Curated by <strong>Ionity Global (Pty) Ltd</strong> as an executive AI governance, international data-privacy, and intellectual-property reference hub. Select any segment dropdown below and swipe through the cards to open the official gazette, treaty, or regulatory source directly.
     </div>
-    <div class="arch-grid">
-  <div class="arch-card svc-card">
-    <h3><span>Art. 6, 9 &amp; 22 ·</span> Lawful AI &amp; Automated Decisions</h3>
-    <p>Lawful basis selection for LLM training and enterprise retrieval (EDPB Opinion 28/2024), strict safeguards on special-category data, and human-in-the-loop rights under Article 22.</p>
-  </div>
-  <div class="arch-card svc-card">
-    <h3><span>Art. 28 &amp; 35 ·</span> Processor Governance &amp; DPIA</h3>
-    <p>Mandatory Data Processing Agreements (DPAs), sub-processor registries, Data Protection Impact Assessments (DPIAs), and tenant-isolated architectures across Cloud &amp; Local AI Mainframes.</p>
-  </div>
-  <div class="arch-card svc-card">
-    <h3><span>Chapter V ·</span> Cross-Border &amp; POPIA Alignment</h3>
-    <p>EU Standard Contractual Clauses (Decision 2021/914), Transfer Impact Assessments, and alignment with South Africa’s POPIA Section 72 transborder controls.</p>
-  </div>
+    <div class="hub-toolbar" style="justify-content:flex-end">
+  <button type="button" class="toggle-all-btn" id="toggleAllSegs">Expand All ▾</button>
 </div>
-    
-    <section class="sec-block">
-  <div class="sec-head">
-    <h2><span>AI</span> — public trackers</h2>
-    <span class="sec-count">1 Authorities</span>
-  </div>
-  <div class="std-grid"><article class="std-card svc-card" id="dlapiper-data-protection" data-topic="privacy">
+    <div class="seg-list"><details class="seg-drop" open>
+  <summary class="seg-sum">
+    <div class="seg-sum-left">
+      <span class="seg-num">01</span>
+      <h2 class="seg-title"><span>AI</span> — public trackers</h2>
+    </div>
+    <div class="seg-sum-right">
+      <span class="seg-badge">1 Source</span>
+      <span class="seg-chev" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></span>
+    </div>
+  </summary>
+  <div class="seg-body" data-carousel>
+    <div class="car-controls">
+      <span class="car-hint">Swipe or use arrows to browse segment</span>
+      <div class="car-btns">
+        <button type="button" class="cbtn" data-prev aria-label="Previous slide"><svg viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></svg></button>
+        <button type="button" class="cbtn" data-next aria-label="Next slide"><svg viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></svg></button>
+      </div>
+    </div>
+    <div class="car-track"><article class="std-card svc-card" id="dlapiper-data-protection" data-topic="privacy">
   <div class="std-badges">
     <span class="std-jur">International</span>
     <span class="std-topic">privacy</span>
@@ -256,17 +356,33 @@
   <h3><a href="https://www.dlapiperdataprotection.com/" target="_blank" rel="noopener">DLA Piper — Data Protection Laws of the World</a></h3>
   <p>Law-firm comparator of national data-protection laws. Useful beside the AI trackers when a question is about privacy duties rather than an AI statute. It is not an official gazette. Confirm any country chapter against the statute and the local regulator.</p>
   <div class="std-foot">
-    <span>Source: DLA Piper</span>
-    <a class="std-open" href="https://www.dlapiperdataprotection.com/" target="_blank" rel="noopener">Official Source ↗</a>
+    <span>DLA Piper</span>
+    <a class="std-open" href="https://www.dlapiperdataprotection.com/" target="_blank" rel="noopener">Open Source ↗</a>
   </div>
 </article></div>
-</section>
-<section class="sec-block">
-  <div class="sec-head">
-    <h2><span>European</span> Union — GDPR and the EDPB</h2>
-    <span class="sec-count">6 Authorities</span>
+    <div class="car-dots"></div>
   </div>
-  <div class="std-grid"><article class="std-card svc-card" id="gdpr-eurlex" data-topic="privacy">
+</details>
+<details class="seg-drop" open>
+  <summary class="seg-sum">
+    <div class="seg-sum-left">
+      <span class="seg-num">02</span>
+      <h2 class="seg-title"><span>European</span> Union — GDPR and the EDPB</h2>
+    </div>
+    <div class="seg-sum-right">
+      <span class="seg-badge">6 Sources</span>
+      <span class="seg-chev" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></span>
+    </div>
+  </summary>
+  <div class="seg-body" data-carousel>
+    <div class="car-controls">
+      <span class="car-hint">Swipe or use arrows to browse segment</span>
+      <div class="car-btns">
+        <button type="button" class="cbtn" data-prev aria-label="Previous slide"><svg viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></svg></button>
+        <button type="button" class="cbtn" data-next aria-label="Next slide"><svg viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></svg></button>
+      </div>
+    </div>
+    <div class="car-track"><article class="std-card svc-card" id="gdpr-eurlex" data-topic="privacy">
   <div class="std-badges">
     <span class="std-jur">European Union</span>
     <span class="std-topic">privacy</span>
@@ -274,8 +390,8 @@
   <h3><a href="https://eur-lex.europa.eu/eli/reg/2016/679/oj" target="_blank" rel="noopener">Regulation (EU) 2016/679 — General Data Protection Regulation</a></h3>
   <p>Official Journal text of the GDPR, Regulation (EU) 2016/679. It governs processing of personal data in the Union and certain processing by controllers or processors outside the Union that falls within its territorial scope.</p>
   <div class="std-foot">
-    <span>Source: EUR-Lex, Official Journal of the European Union</span>
-    <a class="std-open" href="https://eur-lex.europa.eu/eli/reg/2016/679/oj" target="_blank" rel="noopener">Official Source ↗</a>
+    <span>EUR-Lex, Official Journal of the European Union</span>
+    <a class="std-open" href="https://eur-lex.europa.eu/eli/reg/2016/679/oj" target="_blank" rel="noopener">Open Source ↗</a>
   </div>
 </article><article class="std-card svc-card" id="edpb" data-topic="privacy">
   <div class="std-badges">
@@ -285,8 +401,8 @@
   <h3><a href="https://www.edpb.europa.eu/edpb_en" target="_blank" rel="noopener">European Data Protection Board</a></h3>
   <p>Home of the European Data Protection Board, the body of EU and EEA data-protection authorities. The Board issues guidelines and consistency decisions that coordinate how the GDPR is applied. National authorities still handle most individual complaints.</p>
   <div class="std-foot">
-    <span>Source: European Data Protection Board</span>
-    <a class="std-open" href="https://www.edpb.europa.eu/edpb_en" target="_blank" rel="noopener">Official Source ↗</a>
+    <span>European Data Protection Board</span>
+    <a class="std-open" href="https://www.edpb.europa.eu/edpb_en" target="_blank" rel="noopener">Open Source ↗</a>
   </div>
 </article><article class="std-card svc-card" id="edpb-guidelines" data-topic="privacy">
   <div class="std-badges">
@@ -296,8 +412,8 @@
   <h3><a href="https://www.edpb.europa.eu/our-work-tools/general-guidance/guidelines-recommendations-best-practices_en" target="_blank" rel="noopener">EDPB guidelines, recommendations, and best practices</a></h3>
   <p>The Board&#x27;s collection of guidelines, recommendations, and best-practice documents on the GDPR. These explain how the Board reads the regulation. They do not amend the regulation.</p>
   <div class="std-foot">
-    <span>Source: European Data Protection Board</span>
-    <a class="std-open" href="https://www.edpb.europa.eu/our-work-tools/general-guidance/guidelines-recommendations-best-practices_en" target="_blank" rel="noopener">Official Source ↗</a>
+    <span>European Data Protection Board</span>
+    <a class="std-open" href="https://www.edpb.europa.eu/our-work-tools/general-guidance/guidelines-recommendations-best-practices_en" target="_blank" rel="noopener">Open Source ↗</a>
   </div>
 </article><article class="std-card svc-card" id="coe-convention-108" data-topic="privacy">
   <div class="std-badges">
@@ -307,8 +423,8 @@
   <h3><a href="https://www.coe.int/en/web/data-protection/convention108-and-protocol" target="_blank" rel="noopener">Council of Europe Convention 108 and its amending protocol</a></h3>
   <p>Council of Europe page for Convention 108, the international treaty on data protection, and the protocol that modernises it. It sits beside the GDPR as a treaty open beyond the European Union. South Africa&#x27;s POPIA is a separate national statute.</p>
   <div class="std-foot">
-    <span>Source: Council of Europe</span>
-    <a class="std-open" href="https://www.coe.int/en/web/data-protection/convention108-and-protocol" target="_blank" rel="noopener">Official Source ↗</a>
+    <span>Council of Europe</span>
+    <a class="std-open" href="https://www.coe.int/en/web/data-protection/convention108-and-protocol" target="_blank" rel="noopener">Open Source ↗</a>
   </div>
 </article><article class="std-card svc-card" id="edpb-ai-models-opinion-28-2024" data-topic="privacy">
   <div class="std-badges">
@@ -318,8 +434,8 @@
   <h3><a href="https://www.edpb.europa.eu/our-work-tools/our-documents/opinion-board-art-64/opinion-282024-certain-data-protection-aspects_en" target="_blank" rel="noopener">EDPB Opinion 28/2024 — Personal Data Processing in AI Models</a></h3>
   <p>Landmark EDPB Article 64 opinion clarifying when trained AI/LLM models qualify as anonymous, how legitimate interest (GDPR Art. 6(1)(f)) applies to training and RAG deployment, and consequences of unlawful training data.</p>
   <div class="std-foot">
-    <span>Source: European Data Protection Board (EDPB)</span>
-    <a class="std-open" href="https://www.edpb.europa.eu/our-work-tools/our-documents/opinion-board-art-64/opinion-282024-certain-data-protection-aspects_en" target="_blank" rel="noopener">Official Source ↗</a>
+    <span>European Data Protection Board (EDPB)</span>
+    <a class="std-open" href="https://www.edpb.europa.eu/our-work-tools/our-documents/opinion-board-art-64/opinion-282024-certain-data-protection-aspects_en" target="_blank" rel="noopener">Open Source ↗</a>
   </div>
 </article><article class="std-card svc-card" id="eu-gdpr-chap5-transfers" data-topic="privacy">
   <div class="std-badges">
@@ -329,17 +445,33 @@
   <h3><a href="https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection_en" target="_blank" rel="noopener">European Commission — International Dimension of Data Protection &amp; SCCs</a></h3>
   <p>Official Commission hub for GDPR Chapter V cross-border data transfers: Adequacy Decisions, Standard Contractual Clauses (SCCs, Decision 2021/914), and Binding Corporate Rules relevant to South African and global AI processors.</p>
   <div class="std-foot">
-    <span>Source: European Commission</span>
-    <a class="std-open" href="https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection_en" target="_blank" rel="noopener">Official Source ↗</a>
+    <span>European Commission</span>
+    <a class="std-open" href="https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection_en" target="_blank" rel="noopener">Open Source ↗</a>
   </div>
 </article></div>
-</section>
-<section class="sec-block">
-  <div class="sec-head">
-    <h2><span>National</span> and international instruments</h2>
-    <span class="sec-count">2 Authorities</span>
+    <div class="car-dots"></div>
   </div>
-  <div class="std-grid"><article class="std-card svc-card" id="uk-ico-ai" data-topic="ai">
+</details>
+<details class="seg-drop" open>
+  <summary class="seg-sum">
+    <div class="seg-sum-left">
+      <span class="seg-num">03</span>
+      <h2 class="seg-title"><span>National</span> and international instruments</h2>
+    </div>
+    <div class="seg-sum-right">
+      <span class="seg-badge">2 Sources</span>
+      <span class="seg-chev" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></span>
+    </div>
+  </summary>
+  <div class="seg-body" data-carousel>
+    <div class="car-controls">
+      <span class="car-hint">Swipe or use arrows to browse segment</span>
+      <div class="car-btns">
+        <button type="button" class="cbtn" data-prev aria-label="Previous slide"><svg viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></svg></button>
+        <button type="button" class="cbtn" data-next aria-label="Next slide"><svg viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></svg></button>
+      </div>
+    </div>
+    <div class="car-track"><article class="std-card svc-card" id="uk-ico-ai" data-topic="ai">
   <div class="std-badges">
     <span class="std-jur">United Kingdom</span>
     <span class="std-topic">ai</span>
@@ -347,8 +479,8 @@
   <h3><a href="https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/guidance-on-ai-and-data-protection/" target="_blank" rel="noopener">UK ICO — guidance on AI and data protection</a></h3>
   <p>UK Information Commissioner&#x27;s Office guidance on how data-protection law applies when organisations develop or use AI. The ICO is the UK regulator for data protection. This page is about UK GDPR and the Data Protection Act, not the EU AI Act.</p>
   <div class="std-foot">
-    <span>Source: Information Commissioner&#x27;s Office (United Kingdom)</span>
-    <a class="std-open" href="https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/guidance-on-ai-and-data-protection/" target="_blank" rel="noopener">Official Source ↗</a>
+    <span>Information Commissioner&#x27;s Office (United Kingdom)</span>
+    <a class="std-open" href="https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/guidance-on-ai-and-data-protection/" target="_blank" rel="noopener">Open Source ↗</a>
   </div>
 </article><article class="std-card svc-card" id="brazil-anpd" data-topic="privacy">
   <div class="std-badges">
@@ -358,11 +490,13 @@
   <h3><a href="https://www.gov.br/anpd/pt-br" target="_blank" rel="noopener">Brazil ANPD — national data-protection authority</a></h3>
   <p>Official site of Brazil&#x27;s National Data Protection Authority, which oversees the Lei Geral de Proteção de Dados. Included as a national privacy regulator alongside POPIA and the GDPR, not as an AI statute.</p>
   <div class="std-foot">
-    <span>Source: Autoridade Nacional de Proteção de Dados (Governo do Brasil)</span>
-    <a class="std-open" href="https://www.gov.br/anpd/pt-br" target="_blank" rel="noopener">Official Source ↗</a>
+    <span>Autoridade Nacional de Proteção de Dados (Governo do Brasil)</span>
+    <a class="std-open" href="https://www.gov.br/anpd/pt-br" target="_blank" rel="noopener">Open Source ↗</a>
   </div>
 </article></div>
-</section>
+    <div class="car-dots"></div>
+  </div>
+</details></div>
   </div>
 </main>
 <footer class="foot">
@@ -385,7 +519,6 @@
         <h5>Explore Ionity</h5>
         <a href="/services.html">Services &amp; 5 Pillars</a>
         <a href="/software.html">Software · ProGramerly &amp; FANZi</a>
-        <a href="/sally/">Sally (Si-Ai · AEDi)</a>
         <a href="/deck/">Executive Deck &amp; Portfolios</a>
         <a href="/about.html">About &amp; Team</a>
         <a href="/contact.html">Contact</a>
@@ -404,15 +537,6 @@
       <p>© <span data-year>2026</span> Ionity Global (Pty) Ltd. All rights reserved. · Policy 986 AED</p>
       <p>Built Native-AI · <a href="/world-standards/">ionity.co.za/world-standards</a> · <a href="/compliance-global/">ionity.co.za/compliance-global</a></p>
     </div>
-    <p class="foot-sally-legal" style="margin-top:.65rem;font-size:.72rem;opacity:.82;display:flex;flex-wrap:wrap;justify-content:center;gap:.4rem .85rem;text-align:center;">
-      <span>Sally Onboarding Legal:</span>
-      <a href="https://www.ionity.co.za/terms-sally">Terms &amp; Conditions</a>
-      <a href="https://www.ionity.co.za/terms-sally#compliance">Compliance</a>
-      <a href="https://www.ionity.co.za/terms-sally#data-retention">Data Retention</a>
-      <a href="https://www.ionity.co.za/terms-sally#popia-rights">POPIA Rights</a>
-      <a href="https://www.ionity.co.za/privacy-sally">Privacy Policy</a>
-      <a href="https://www.ionity.co.za/data-deletion-sally">Data Deletion</a>
-    </p>
     <p class="foot-center">Ionity Global</p>
   </div>
 </footer>
@@ -450,11 +574,84 @@
 <script defer src="/assets/js/backdrop.bundle.js?v=193"></script>
 <script>
 (()=>{
+  // 1. Carousel arrows, drag-scroll, and indicator dots per dropdown segment
+  document.querySelectorAll('[data-carousel]').forEach(wrap => {
+    const track = wrap.querySelector('.car-track');
+    const prev = wrap.querySelector('[data-prev]');
+    const next = wrap.querySelector('[data-next]');
+    const dotsWrap = wrap.querySelector('.car-dots');
+    if(!track) return;
+
+    const getStep = () => {
+      const first = track.querySelector('.std-card:not([style*="display: none"])');
+      return first ? (first.getBoundingClientRect().width + 16) : 340;
+    };
+    if(prev) prev.addEventListener('click', () => track.scrollBy({left: -getStep(), behavior: 'smooth'}));
+    if(next) next.addEventListener('click', () => track.scrollBy({left: getStep(), behavior: 'smooth'}));
+
+    // Drag to scroll on desktop
+    let isDown = false, startX = 0, scrollStart = 0, dragged = false;
+    track.addEventListener('pointerdown', e => {
+      if(e.target.closest('a,button')) return;
+      isDown = true; dragged = false;
+      startX = e.clientX; scrollStart = track.scrollLeft;
+      track.setPointerCapture(e.pointerId);
+    });
+    track.addEventListener('pointermove', e => {
+      if(!isDown) return;
+      const dx = e.clientX - startX;
+      if(Math.abs(dx) > 5) dragged = true;
+      track.scrollLeft = scrollStart - dx;
+    });
+    const endDrag = () => { isDown = false; };
+    track.addEventListener('pointerup', endDrag);
+    track.addEventListener('pointercancel', endDrag);
+
+    // Build dots
+    const cards = Array.from(track.querySelectorAll('.std-card'));
+    if(dotsWrap && cards.length > 1){
+      cards.forEach((c, idx) => {
+        const d = document.createElement('button');
+        d.type = 'button';
+        d.className = 'cdot' + (idx === 0 ? ' active' : '');
+        d.setAttribute('aria-label', 'Slide ' + (idx + 1));
+        d.addEventListener('click', () => {
+          track.scrollTo({left: c.offsetLeft - track.offsetLeft, behavior: 'smooth'});
+        });
+        dotsWrap.appendChild(d);
+      });
+      const dots = Array.from(dotsWrap.children);
+      track.addEventListener('scroll', () => {
+        const idx = Math.min(cards.length - 1, Math.max(0, Math.round(track.scrollLeft / getStep())));
+        dots.forEach((d, i) => d.classList.toggle('active', i === idx));
+      }, {passive: true});
+    }
+  });
+
+  // 2. Expand All / Collapse All toggle
+  const toggleAllBtn = document.getElementById('toggleAllSegs');
+  const allDrops = Array.from(document.querySelectorAll('.seg-drop'));
+  if(toggleAllBtn && allDrops.length){
+    const syncLabel = () => {
+      const everyOpen = allDrops.filter(d => d.style.display !== 'none').every(d => d.open);
+      toggleAllBtn.textContent = everyOpen ? 'Collapse All ▴' : 'Expand All ▾';
+    };
+    toggleAllBtn.addEventListener('click', () => {
+      const visible = allDrops.filter(d => d.style.display !== 'none');
+      const everyOpen = visible.every(d => d.open);
+      visible.forEach(d => { d.open = !everyOpen; });
+      syncLabel();
+    });
+    allDrops.forEach(d => d.addEventListener('toggle', syncLabel));
+    syncLabel();
+  }
+
+  // 3. Search & Topic Filter (auto-opens matching dropdowns)
   const qInput = document.getElementById('hubSearch');
   const fBtns = document.querySelectorAll('[data-filter]');
   const cards = document.querySelectorAll('.std-card');
-  const secs = document.querySelectorAll('.sec-block');
   let activeTopic = 'all';
+
   function applyFilter(){
     const q = (qInput ? qInput.value : '').trim().toLowerCase();
     cards.forEach(c => {
@@ -464,9 +661,16 @@
       const okQ = !q || hay.includes(q);
       c.style.display = (okTopic && okQ) ? '' : 'none';
     });
-    secs.forEach(s => {
-      const vis = Array.from(s.querySelectorAll('.std-card')).some(c => c.style.display !== 'none');
-      s.style.display = vis ? '' : 'none';
+    allDrops.forEach((d, idx) => {
+      const visCards = Array.from(d.querySelectorAll('.std-card')).filter(c => c.style.display !== 'none');
+      d.style.display = visCards.length ? '' : 'none';
+      const badge = d.querySelector('.seg-badge');
+      if(badge) badge.textContent = visCards.length + (visCards.length === 1 ? ' Source' : ' Sources');
+      if(q || activeTopic !== 'all'){
+        if(visCards.length) d.open = true;
+      } else {
+        d.open = (idx === 0);
+      }
     });
   }
   if(qInput) qInput.addEventListener('input', applyFilter);
