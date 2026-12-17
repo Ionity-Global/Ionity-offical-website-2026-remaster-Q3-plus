@@ -49,7 +49,7 @@
 <link rel="dns-prefetch" href="https://storage.googleapis.com">
 <link rel="preconnect" href="https://storage.googleapis.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&family=Chakra+Petch:wght@500;600;700&display=swap">
-<link rel="stylesheet" href="assets/css/ionity.css?v=203">
+<link rel="stylesheet" href="assets/css/ionity.css?v=204">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://ionity.co.za/"}, {"@type": "ListItem", "position": 2, "name": "Software", "item": "https://ionity.co.za/software.html"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "ProGramerly", "alternateName": "ProGramerly — Basic Coding Software for All", "description": "One free desktop app that provisions a complete development environment on Windows, macOS and Linux, keeps it in sync, and watches the machine from the tray — with AEDi local AI running offline.", "applicationCategory": "DeveloperApplication", "operatingSystem": "Windows 10, Windows 11, macOS, Linux", "url": "https://ionity.digital/", "downloadUrl": "https://github.com/Ionity-Global-Pty-Ltd/ProGramerly/releases/latest", "image": "https://ionity.co.za/assets/img/software/programerly-hero.webp", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "ZAR"}, "isAccessibleForFree": true, "publisher": {"@id": "https://ionity.co.za/#org"}, "author": {"@id": "https://ionity.co.za/#founder"}, "featureList": ["DOME 3D machine view", "Predict", "Relations graph", "Environments (venv, uv, conda, Node, Compose)", "AEDi local offline AI", "System controls", "OCR and vision", "140+ tools in 22 groups", "Fan curves"]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "FANZi IO-nity", "alternateName": "Fanzi.FanControl", "softwareVersion": "4.7.0", "datePublished": "2026-12-08", "description": "AI thermal intelligence, smart fan control, RGB Studio, Overlay Studio and system health monitoring for Windows, powered by the AEDi engine running offline. Free to use.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Windows 10, Windows 11, macOS 12+, Linux", "url": "https://ionity.co.za/software.html#fanzi", "downloadUrl": "https://github.com/Ionity-Global-Pty-Ltd/FANZi-IO-nity/releases/download/v4.7.0/FANZi-IO-nity-v4.7.0-Installer-win-x64.zip", "releaseNotes": "https://github.com/Ionity-Global-Pty-Ltd/FANZi-IO-nity/releases/tag/v4.7.0", "image": "https://ionity.co.za/assets/img/software/fanzi-hero.webp", "screenshot": ["https://ionity.co.za/assets/img/software/fanzi-hero.webp", "https://ionity.co.za/assets/img/software/fanzi-rgb.webp"], "offers": {"@type": "Offer", "price": "0", "priceCurrency": "ZAR"}, "isAccessibleForFree": true, "publisher": {"@id": "https://ionity.co.za/#org"}, "author": {"@id": "https://ionity.co.za/#founder"}, "featureList": ["AI Thermal Intelligence", "AIO pump detection and protection", "RGB coexistence with vendor lighting apps", "RGB zone segments", "AEDi Cooling Fingerprint (predictive cooling maintenance)", "AEDi Self-Doctor auto-debugging", "Typing FX keystroke lighting", "Thermal Bench cooling benchmark", "Smart fan curves per sensor", "RGB Studio with AEDi Lighting AI", "Overlay Studio", "Deep hardware scan (OpenRGB vs Windows)", "Thermal Guardian", "System health monitoring"]}</script>
@@ -78,11 +78,21 @@
   </a>
   <nav class="nav-links" id="navLinks" aria-label="Primary">
     <a href="index.html">Home</a>
-    <a href="services.html">Services</a>
-    <a href="software.html" aria-current="page">Software</a>
-    <a href="about.html">About &amp; Team</a>
-    <a href="compliance-global/">Standards Globally</a>
-    <a href="deck/">Deck</a>
+    <div class="nav-dd">
+      <button type="button" class="nav-dd-btn" data-active="true" aria-expanded="false" aria-haspopup="true">
+        <span>Explore</span>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+      </button>
+      <div class="nav-dd-menu">
+        <div class="nav-dd-panel">
+          <a href="services.html"><span>Services</span><i>→</i></a>
+          <a href="software.html" aria-current="page"><span>Software</span><i>→</i></a>
+          <a href="about.html"><span>About &amp; Team</span><i>→</i></a>
+          <a href="compliance-global/"><span>Standards Globally</span><i>→</i></a>
+          <a href="deck/"><span>Deck</span><i>→</i></a>
+        </div>
+      </div>
+    </div>
     <a href="contact.html">Contact</a>
   </nav>
   <div class="nav-cta">
@@ -406,7 +416,7 @@
 
 <script src="assets/js/ui-sound.js?v=192" defer></script>
 <script src="assets/js/cookies.js?v=192" defer></script>
-<script src="assets/js/core.js?v=203" defer></script>
+<script src="assets/js/core.js?v=204" defer></script>
 <script src="assets/js/refine.js?v=192" defer></script>
 <script src="assets/js/aedi-chat.js?v=193" defer></script>
 <script>window.IonityGlitch=window.IonityGlitch||{};window.IonityGlitch.config={zIndex:3000};</script>

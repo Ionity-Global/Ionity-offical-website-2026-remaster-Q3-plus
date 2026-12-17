@@ -49,7 +49,7 @@
 <link rel="dns-prefetch" href="https://storage.googleapis.com">
 <link rel="preconnect" href="https://storage.googleapis.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&family=Chakra+Petch:wght@500;600;700&display=swap">
-<link rel="stylesheet" href="assets/css/ionity.css?v=203">
+<link rel="stylesheet" href="assets/css/ionity.css?v=204">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://ionity.co.za/"},{"@type":"ListItem","position":2,"name":"Privacy Notice","item":"https://ionity.co.za/privacy.html"}]}</script>
 <!-- IONITY-HEAD-SEO:START -->
     <link rel="search" type="application/opensearchdescription+xml" title="Search Ionity Global (Pty) Ltd | ionity.co.za" href="/opensearch.xml">
@@ -75,11 +75,21 @@
   </a>
   <nav class="nav-links" id="navLinks" aria-label="Primary">
     <a href="index.html">Home</a>
-    <a href="services.html">Services</a>
-    <a href="software.html">Software</a>
-    <a href="about.html">About &amp; Team</a>
-    <a href="compliance-global/">Standards Globally</a>
-    <a href="deck/">Deck</a>
+    <div class="nav-dd">
+      <button type="button" class="nav-dd-btn" aria-expanded="false" aria-haspopup="true">
+        <span>Explore</span>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+      </button>
+      <div class="nav-dd-menu">
+        <div class="nav-dd-panel">
+          <a href="services.html"><span>Services</span><i>→</i></a>
+          <a href="software.html"><span>Software</span><i>→</i></a>
+          <a href="about.html"><span>About &amp; Team</span><i>→</i></a>
+          <a href="compliance-global/"><span>Standards Globally</span><i>→</i></a>
+          <a href="deck/"><span>Deck</span><i>→</i></a>
+        </div>
+      </div>
+    </div>
     <a href="contact.html">Contact</a>
   </nav>
   <div class="nav-cta">
@@ -267,7 +277,7 @@
 
 <script src="assets/js/ui-sound.js?v=192" defer></script>
 <script src="assets/js/cookies.js?v=192" defer></script>
-<script src="assets/js/core.js?v=203" defer></script>
+<script src="assets/js/core.js?v=204" defer></script>
 <script src="assets/js/refine.js?v=192" defer></script>
 <script src="assets/js/edge-diagnostics.js?v=192" defer></script>
 <script src="assets/js/matrix-cam.js?v=192" defer></script>

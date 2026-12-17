@@ -18,7 +18,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&family=Chakra+Petch:wght@500;600;700&display=swap">
-<link rel="stylesheet" href="/assets/css/ionity.css?v=203">
+<link rel="stylesheet" href="/assets/css/ionity.css?v=204">
 
 <style>
 .hub-hero{padding:calc(var(--nav-h, 84px) + var(--crt-bezel, 26px) + 1.8rem) 0 1.6rem;text-align:center;position:relative;z-index:2}
@@ -286,11 +286,21 @@
   </a>
   <nav class="nav-links" id="navLinks" aria-label="Primary">
     <a href="/index.html">Home</a>
-    <a href="/services.html">Services</a>
-    <a href="/software.html">Software</a>
-    <a href="/about.html">About &amp; Team</a>
-    <a href="/compliance-global/">Standards Globally</a>
-    <a href="/deck/">Deck</a>
+    <div class="nav-dd">
+      <button type="button" class="nav-dd-btn" data-active="true" aria-expanded="false" aria-haspopup="true">
+        <span>Explore</span>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+      </button>
+      <div class="nav-dd-menu">
+        <div class="nav-dd-panel">
+          <a href="/services.html"><span>Services</span><i>→</i></a>
+          <a href="/software.html"><span>Software</span><i>→</i></a>
+          <a href="/about.html"><span>About &amp; Team</span><i>→</i></a>
+          <a href="/compliance-global/" aria-current="page"><span>Standards Globally</span><i>→</i></a>
+          <a href="/deck/"><span>Deck</span><i>→</i></a>
+        </div>
+      </div>
+    </div>
     <a href="/contact.html">Contact</a>
   </nav>
   <div class="nav-cta">
@@ -578,7 +588,7 @@
 
 <script src="/assets/js/ui-sound.js?v=192" defer></script>
 <script src="/assets/js/cookies.js?v=192" defer></script>
-<script src="/assets/js/core.js?v=203" defer></script>
+<script src="/assets/js/core.js?v=204" defer></script>
 <script src="/assets/js/refine.js?v=192" defer></script>
 <script src="/assets/js/aedi-chat.js?v=194" defer></script>
 <script>window.IonityGlitch=window.IonityGlitch||{};window.IonityGlitch.config={zIndex:3000};</script>

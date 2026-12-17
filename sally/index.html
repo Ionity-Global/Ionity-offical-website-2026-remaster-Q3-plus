@@ -47,7 +47,7 @@
 <link rel="dns-prefetch" href="https://storage.googleapis.com">
 <link rel="preconnect" href="https://storage.googleapis.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&family=Chakra+Petch:wght@500;600;700&display=swap">
-<link rel="stylesheet" href="../assets/css/ionity.css?v=203">
+<link rel="stylesheet" href="../assets/css/ionity.css?v=204">
 <style>
   .sally-grid { display:grid; gap:1.15rem; grid-template-columns:repeat(3, minmax(0,1fr)); margin-top:1.5rem; }
   @media (max-width: 960px) { .sally-grid { grid-template-columns:repeat(2, minmax(0,1fr)); } }
@@ -82,13 +82,23 @@
     <img class="wm" src="../assets/img/wordmark.png" alt="Ionity Global" width="87" height="58" decoding="async">
   </a>
   <nav class="nav-links" id="navLinks" aria-label="Primary">
-    <a href="../index.html">Home</a>
-    <a href="../services.html">Services</a>
-    <a href="../software.html" aria-current="page">Software</a>
-    <a href="../about.html">About &amp; Team</a>
-    <a href="/compliance-global/">Standards Globally</a>
-    <a href="/deck/">Deck</a>
-    <a href="../contact.html">Contact</a>
+    <a href="/index.html">Home</a>
+    <div class="nav-dd">
+      <button type="button" class="nav-dd-btn" data-active="true" aria-expanded="false" aria-haspopup="true">
+        <span>Explore</span>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+      </button>
+      <div class="nav-dd-menu">
+        <div class="nav-dd-panel">
+          <a href="/services.html"><span>Services</span><i>→</i></a>
+          <a href="/software.html" aria-current="page"><span>Software</span><i>→</i></a>
+          <a href="/about.html"><span>About &amp; Team</span><i>→</i></a>
+          <a href="/compliance-global/"><span>Standards Globally</span><i>→</i></a>
+          <a href="/deck/"><span>Deck</span><i>→</i></a>
+        </div>
+      </div>
+    </div>
+    <a href="/contact.html">Contact</a>
   </nav>
   <div class="nav-cta">
     <button class="icon-btn" data-sound-toggle title="Interface sound: off" aria-label="Toggle interface sound" aria-pressed="false">
@@ -380,7 +390,7 @@
 
 <script src="../assets/js/ui-sound.js?v=192" defer></script>
 <script src="../assets/js/cookies.js?v=192" defer></script>
-<script src="../assets/js/core.js?v=203" defer></script>
+<script src="../assets/js/core.js?v=204" defer></script>
 <script src="../assets/js/refine.js?v=192" defer></script>
 <script src="../assets/js/aedi-chat.js?v=193" defer></script>
 <script>window.IonityGlitch=window.IonityGlitch||{};window.IonityGlitch.config={zIndex:3000};</script>

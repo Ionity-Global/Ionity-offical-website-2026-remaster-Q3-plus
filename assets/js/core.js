@@ -74,6 +74,29 @@
     });
   }
 
+  /* ---- top-nav "Explore" dropdown: click/tap toggle + Esc/outside close ---- */
+  $$('.nav-dd').forEach(dd => {
+    const btn = $('.nav-dd-btn', dd);
+    if (!btn) return;
+    btn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const isOpen = dd.classList.toggle('open');
+      btn.setAttribute('aria-expanded', isOpen);
+    });
+    document.addEventListener('click', (e) => {
+      if (!dd.contains(e.target)) {
+        dd.classList.remove('open');
+        btn.setAttribute('aria-expanded', 'false');
+      }
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        dd.classList.remove('open');
+        btn.setAttribute('aria-expanded', 'false');
+      }
+    });
+  });
+
   /* ---- hero ecosystem video: pause when off-screen ---------------------- */
   const heroVid = $('.sheet-video__media');
   if (heroVid && 'IntersectionObserver' in window) {

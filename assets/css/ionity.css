@@ -1913,3 +1913,194 @@ section.wrap.svc-group .card:hover .svc-card-bg {
     inset 0 1px 0 rgba(255, 255, 255, 0.24) !important;
   transform: translateY(-2px);
 }
+
+/* ==========================================================================
+   TOP-NAV UNIFIED "EXPLORE" DROPDOWN (HOME · EXPLORE ▾ · CONTACT)
+   ========================================================================== */
+.nav-dd {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+}
+.nav-dd-btn {
+  font-family: var(--f-mono);
+  font-size: .76rem;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+  color: var(--muted);
+  position: relative;
+  padding: .4rem 0;
+  display: inline-flex;
+  align-items: center;
+  gap: .4rem;
+  cursor: pointer;
+  background: none;
+  border: 0;
+  transition: color .25s;
+}
+.nav-dd-btn svg {
+  width: 13px;
+  height: 13px;
+  stroke: currentColor;
+  fill: none;
+  stroke-width: 2.2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  transition: transform .25s var(--ease), color .25s;
+}
+.nav-dd-btn::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -2px;
+  height: 1px;
+  width: 0;
+  background: var(--grad);
+  transition: width .3s var(--ease);
+}
+.nav-dd:hover .nav-dd-btn,
+.nav-dd.open .nav-dd-btn,
+.nav-dd-btn[data-active="true"] {
+  color: var(--text);
+}
+.nav-dd:hover .nav-dd-btn::after,
+.nav-dd.open .nav-dd-btn::after,
+.nav-dd-btn[data-active="true"]::after {
+  width: 100%;
+}
+.nav-dd:hover .nav-dd-btn svg,
+.nav-dd.open .nav-dd-btn svg {
+  transform: rotate(180deg);
+  color: var(--cyan);
+}
+
+/* Desktop floating glass dropdown panel */
+@media (min-width: 1121px) {
+  .nav-dd-menu {
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translate(-50%, 8px) scale(.97);
+    min-width: 252px;
+    padding-top: 14px; /* seamless hover bridge */
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transition: opacity .22s var(--ease), transform .26s var(--ease-out), visibility .22s;
+    z-index: 1200;
+  }
+  .nav-dd:hover .nav-dd-menu,
+  .nav-dd:focus-within .nav-dd-menu,
+  .nav-dd.open .nav-dd-menu {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+    transform: translate(-50%, 0) scale(1);
+  }
+  .nav-dd-panel {
+    display: flex;
+    flex-direction: column;
+    gap: .22rem;
+    padding: .6rem;
+    border-radius: 16px;
+    background: linear-gradient(165deg, rgba(10, 18, 38, 0.96), rgba(6, 10, 22, 0.98));
+    border: 1px solid rgba(0, 210, 255, 0.28);
+    box-shadow:
+      0 24px 60px rgba(0, 0, 0, 0.72),
+      0 0 28px rgba(0, 160, 255, 0.16),
+      inset 0 1px 0 rgba(255, 255, 255, 0.14);
+    backdrop-filter: blur(22px) saturate(150%);
+    -webkit-backdrop-filter: blur(22px) saturate(150%);
+    position: relative;
+    overflow: hidden;
+  }
+  .nav-dd-panel::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background: linear-gradient(90deg, var(--orange), var(--cyan), transparent);
+  }
+  .nav-links .nav-dd-panel a {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: .75rem;
+    padding: .62rem .85rem;
+    border-radius: 10px;
+    font-family: var(--f-mono);
+    font-size: .72rem;
+    letter-spacing: .14em;
+    text-transform: uppercase;
+    color: #d7e8ff;
+    white-space: nowrap;
+    transition: background .18s, color .18s, transform .18s;
+  }
+  .nav-links .nav-dd-panel a::after {
+    display: none;
+  }
+  .nav-links .nav-dd-panel a i {
+    font-style: normal;
+    color: var(--cyan);
+    opacity: 0;
+    transform: translateX(-4px);
+    transition: opacity .18s, transform .18s;
+  }
+  .nav-links .nav-dd-panel a:hover,
+  .nav-links .nav-dd-panel a[aria-current="page"] {
+    background: linear-gradient(90deg, rgba(255, 149, 0, 0.16), rgba(0, 210, 255, 0.14));
+    color: #fff;
+    transform: translateX(2px);
+  }
+  .nav-links .nav-dd-panel a:hover i,
+  .nav-links .nav-dd-panel a[aria-current="page"] i {
+    opacity: 1;
+    transform: translateX(0);
+    color: var(--orange);
+  }
+}
+
+/* Mobile burger drawer: show dropdown items cleanly inline */
+@media (max-width: 1120px) {
+  .nav-dd {
+    width: 100%;
+    flex-direction: column;
+  }
+  .nav-dd-btn {
+    width: 100%;
+    justify-content: center;
+    padding: .85rem 0;
+    font-size: .9rem;
+    letter-spacing: .16em;
+    color: var(--ice);
+    border-bottom: 1px solid rgba(255, 255, 255, .07);
+  }
+  .nav-dd-btn::after {
+    left: 50%;
+    transform: translateX(-50%);
+  }
+  .nav-dd-menu {
+    width: 100%;
+    display: none;
+  }
+  .nav-dd.open .nav-dd-menu {
+    display: block;
+  }
+  .nav-dd-panel {
+    display: flex;
+    flex-direction: column;
+    background: rgba(0, 198, 255, 0.05);
+    border-radius: 12px;
+    margin: .3rem 0;
+    padding: .2rem .5rem;
+  }
+  .nav-links .nav-dd-panel a {
+    font-size: .82rem;
+    padding: .68rem 0;
+  }
+  .nav-links .nav-dd-panel a i {
+    display: none;
+  }
+}
