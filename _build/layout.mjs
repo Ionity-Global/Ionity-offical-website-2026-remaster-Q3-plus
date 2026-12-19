@@ -14,8 +14,8 @@ export const SITE = {
   email: 'ai@ionity.today',
   phone: '+27 64 699 9877',
   phoneHref: '+27646999877',
-  whatsapp: '+27 50 033 7626',
-  waHref: '27500337626',                 // WhatsApp (wa.me) — digits only, no +
+  whatsapp: '+27 64 699 9877',
+  waHref: '27646999877',                 // WhatsApp (wa.me) — digits only, no +
   location: 'Centurion, South Africa',
   policy: 'Policy 986 AED',
   founder: 'Johan Wilhelm van Antwerp',
