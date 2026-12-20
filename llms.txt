@@ -68,3 +68,13 @@
 - [A2A v1.0.1 Agent Card](https://ionity.co.za/.well-known/agent-card.json): Official Linux Foundation Agent2Agent capability manifest.
 - [Agent Resource Discovery (ARD)](https://ionity.co.za/.well-known/ard.json): Unified `did:web:ionity.co.za` & machine-discovery envelope.
 - [Customer Google Reviews](https://g.page/r/CaXosZijrycxEBE/review): Official Google Business Profile customer review portal for Ionity Global (Pty) Ltd.
+
+## Dedicated Service Architecture Spokes
+
+- [Custom MCP Servers, RAG & AI Agents | Ionity Global](https://ionity.co.za/services/native-ai-mcp-integration/): Ionity Global engineers zero-trust Model Context Protocol (MCP) servers, SHA-256 RAG pipelines, and autonomous enterprise AI agents in South Africa & globally.
+- [Private On-Premise & POPIA-Compliant Local LLMs | Ionity Global](https://ionity.co.za/services/sovereign-offline-ai/): Deploy air-gapped on-premise local LLMs and africa-south1 Sovereign AI infrastructure with Ionity Global for full POPIA Section 72 & GDPR compliance.
+- [AIoT, ESP32 Firmware & Edge AI Hardware Design | Ionity Global](https://ionity.co.za/services/aiot-edge-hardware-firmware/): End-to-end KiCad PCB layout, ESP32-S3 C/Rust firmware, Hailo/Jetson TinyML inference, and LiFePO4 grid-resilient industrial IoT hardware by Ionity Global.
+- [WhatsApp Business AI Agents & Client Onboarding | Ionity Global](https://ionity.co.za/services/whatsapp-ai-onboarding-automation/): Custom WhatsApp Cloud API AI agents, FICA/CIPC/SARS OCR verification, ECTA digital mandate signing, and omnichannel CRM automation by Ionity Global.
+- [Custom B2B Software, APIs & Cloud Infrastructure | Ionity Global](https://ionity.co.za/services/custom-b2b-software-cloud/): Full-stack custom B2B web platforms, multi-tenant SaaS, ERP API integrations, AI Reporting and Notifications, and GCP/Azure/Cloudflare architecture by Ionity Global.
+- [AI Red-Teaming, Prompt Injection & Cyber Defence | Ionity Global](https://ionity.co.za/services/ai-security-red-teaming/): Preemptive AI security red-teaming, indirect prompt-injection testing, MCP tool-abuse audits, and zero-trust guardrails engineered by Ionity Global.
+- [Technical Website, Security, SEO & AEO Audits | Ionity Global](https://ionity.co.za/services/technical-seo-aeo-forensic-audits/): Evidence-first technical SEO, Answer Engine Optimization (AEO/GEO), 2027 Agent2Agent discovery, Core Web Vitals, and forensic IT audits by Ionity Global.
