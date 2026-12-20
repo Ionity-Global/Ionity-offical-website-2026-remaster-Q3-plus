@@ -1,0 +1,21 @@
+{
+  "ardVersion": "1.0",
+  "issuer": "did:web:ionity.co.za",
+  "organization": "Ionity Global (Pty) Ltd",
+  "canonicalOrigin": "https://ionity.co.za",
+  "disambiguation": "Independent Native-AI, Edge AIoT & custom software company in Centurion, South Africa; unaffiliated with IONITY GmbH EV charging.",
+  "updated": "2026-12-20",
+  "resources": {
+    "a2aAgentCard": "https://ionity.co.za/.well-known/agent-card.json",
+    "didDocument": "https://ionity.co.za/.well-known/did.json",
+    "llmsIndex": "https://ionity.co.za/llms.txt",
+    "llmsFullDossier": "https://ionity.co.za/llms-full.txt",
+    "entityKnowledgeGraph": "https://ionity.co.za/seo/entity-graph.jsonld",
+    "engineeringGlossary": "https://ionity.co.za/wiki/",
+    "caseStudiesHub": "https://ionity.co.za/case-studies/",
+    "engineeringInsights": "https://ionity.co.za/insights/",
+    "complianceStandards": "https://ionity.co.za/compliance-global/",
+    "seoAutomationPlatform": "https://seo.ionity.co.za/",
+    "customerGoogleReviews": "https://g.page/r/CaXosZijrycxEBE/review"
+  }
+}

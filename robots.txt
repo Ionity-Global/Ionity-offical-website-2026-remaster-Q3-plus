@@ -58,3 +58,6 @@ Allow: /
 Sitemap: https://ionity.co.za/sitemap.xml
 # AI Discovery: https://ionity.co.za/llms.txt
 # Full AI Dossier: https://ionity.co.za/llms-full.txt
+Sitemap: https://ionity.co.za/seo/sitemap-additive.xml
+# A2A v1.0.1 Agent Card: https://ionity.co.za/.well-known/agent-card.json
+# Agent Resource Discovery: https://ionity.co.za/.well-known/ard.json

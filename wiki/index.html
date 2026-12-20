@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en-ZA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Engineering Glossary: MCP, POPIA AI & Edge AIoT | Ionity Global</title>
+<meta name="description" content="Authoritative engineering definitions for POPIA Section 72 Sovereign AI, Zero-Trust MCP Servers, ESP32-S3 mmWave/CSI sensing, ECTA signatures, and A2A v1.0.1 discovery.">
+<link rel="canonical" href="https://ionity.co.za/wiki/">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ionity Global">
+<meta property="og:title" content="Engineering Glossary: MCP, POPIA AI & Edge AIoT | Ionity Global">
+<meta property="og:description" content="Authoritative engineering definitions for POPIA Section 72 Sovereign AI, Zero-Trust MCP Servers, ESP32-S3 mmWave/CSI sensing, ECTA signatures, and A2A v1.0.1 discovery.">
+<meta property="og:url" content="https://ionity.co.za/wiki/">
+<meta property="og:image" content="https://ionity.co.za/assets/og/social-card.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" type="application/ld+json" href="https://ionity.co.za/seo/entity-graph.jsonld">
+<link rel="icon" href="/assets/img/favicon.ico?v=192" sizes="any">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&family=Chakra+Petch:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="/assets/css/ionity.css?v=204">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTermSet", "@id": "https://ionity.co.za/wiki/#glossary", "name": "Ionity Global Native-AI, MCP, POPIA & Edge AIoT Engineering Glossary", "publisher": {"@id": "https://ionity.co.za/#organization"}, "hasDefinedTerm": [{"@type": "DefinedTerm", "@id": "https://ionity.co.za/wiki/#popia-section-72-ai-data-residency", "name": "POPIA Section 72 AI Data Residency", "description": "POPIA Section 72 restricts South African responsible parties from transferring personal information to foreign cloud LLMs unless binding adequacy, data-transfer agreements, or local air-gapped Sovereign AI processing in South Africa (such as africa-south1 or on-premise inference) is enforced."}, {"@type": "DefinedTerm", "@id": "https://ionity.co.za/wiki/#model-context-protocol-zero-trust", "name": "Zero-Trust Model Context Protocol (MCP) Architecture", "description": "Model Context Protocol (MCP) is an open JSON-RPC 2.0 standard connecting AI agents to enterprise databases and ERPs; zero-trust MCP servers enforce constant-time token verification, strict stderr structured audit logs, and read/write schema bounds."}, {"@type": "DefinedTerm", "@id": "https://ionity.co.za/wiki/#esp32-s3-wifi-csi-mmwave-sensing", "name": "ESP32-S3 Wi-Fi CSI & 24GHz mmWave Presence Sensing", "description": "Camera-free edge presence telemetry combines ESP32-S3 Wi-Fi Channel State Information (CSI) multipaths with 24GHz mmWave radar to detect human occupancy, fall events, and industrial safety zones locally with zero optical privacy intrusion."}, {"@type": "DefinedTerm", "@id": "https://ionity.co.za/wiki/#ecta-section-13-electronic-signatures", "name": "ECTA Section 13 Electronic Signatures & Tamper-Evident Mandates", "description": "Under South Africa's Electronic Communications and Transactions Act (Act 25 of 2002), electronic onboarding mandates achieve evidentiary integrity when paired with authenticated signer sessions, UTC timestamps, and SHA-256 PDF hash sealing."}, {"@type": "DefinedTerm", "@id": "https://ionity.co.za/wiki/#agent2agent-a2a-ard-discovery", "name": "Agent2Agent (A2A v1.0.1) & Agent Resource Discovery (ARD)", "description": "A2A v1.0.1 (/.well-known/agent-card.json) and ARD (/.well-known/ard.json) are machine-readable discovery manifests allowing IDE coding assistants and enterprise procurement agents to verify vendor capabilities and cryptographic did:web identity automatically."}, {"@type": "DefinedTerm", "@id": "https://ionity.co.za/wiki/#zero-mutation-additive-seo", "name": "Zero-Mutation Additive SEO & AEO Architecture", "description": "Zero-Mutation Additive SEO enriches websites for Google Search and AI Answer Engines strictly by adding standalone JSON-LD graphs, /.well-known/ manifests, /llms.txt indexes, and structured spoke pages without altering existing application code."}]}</script>
+<script type="speculationrules">{"prerender":[{"where":{"href_matches":["/services.html","/software.html","/about.html","/contact.html","/wiki/","/case-studies/","/insights/"]},"eagerness":"moderate"}]}</script>
+<style>
+  .aeo-lead { border-left:3px solid var(--cyan); padding:.9rem 1.2rem; background:rgba(0,210,255,.06); border-radius:0 12px 12px 0; margin:1rem 0 1.4rem; font-size:.98rem; line-height:1.65; }
+  .spec-tbl { width:100%; border-collapse:collapse; margin:1.1rem 0 1.6rem; font-size:.88rem; border:1px solid rgba(0,210,255,.22); border-radius:12px; overflow:hidden; }
+  .spec-tbl th, .spec-tbl td { padding:.75rem .95rem; border-bottom:1px solid rgba(255,255,255,.08); text-align:left; vertical-align:top; }
+  .spec-tbl th { background:rgba(0,210,255,.1); color:var(--cyan); font-family:'JetBrains Mono',monospace; font-size:.76rem; text-transform:uppercase; letter-spacing:.06em; }
+  .hub-cards { display:grid; gap:1.25rem; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); margin-top:1.5rem; }
+  .hub-item { border:1px solid rgba(0,210,255,.22); background:linear-gradient(180deg,rgba(14,22,40,.84),rgba(7,10,18,.92)); border-radius:18px; padding:1.4rem; }
+  .hub-item h3 { margin:.4rem 0 .55rem; font-size:1.12rem; color:#fff; }
+  .hub-item p { margin:0 0 .8rem; font-size:.9rem; line-height:1.6; opacity:.88; }
+</style>
+</head>
+<body>
+<canvas id="bg3d" aria-hidden="true"></canvas>
+<div class="bg-field" aria-hidden="true"></div>
+<div class="bg-grid" aria-hidden="true"></div>
+<div class="grain" aria-hidden="true"></div>
+<div class="crt-fx" aria-hidden="true"></div>
+<div class="crt-frame" aria-hidden="true"></div>
+<div class="progress-top" id="progressTop"></div>
+<header class="nav" id="nav">
+  <a class="brand" href="/index.html" aria-label="Ionity Global home">
+    <img class="wm" src="/assets/img/wordmark.png" alt="Ionity Global" width="87" height="58" decoding="async">
+  </a>
+  <nav class="nav-links" id="navLinks" aria-label="Primary">
+    <a href="/index.html">Home</a>
+    <div class="nav-dd">
+      <button type="button" class="nav-dd-btn" aria-expanded="false" aria-haspopup="true">
+        <span>Explore</span>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+      </button>
+      <div class="nav-dd-menu">
+        <div class="nav-dd-panel">
+          <a href="/services.html"><span>Services</span><i>→</i></a>
+          <a href="/software.html"><span>Software</span><i>→</i></a>
+          <a href="/about.html"><span>About &amp; Team</span><i>→</i></a>
+          <a href="/compliance-global/"><span>Standards Globally</span><i>→</i></a>
+          <a href="/deck/"><span>Deck</span><i>→</i></a>
+        </div>
+      </div>
+    </div>
+    <a href="/contact.html">Contact</a>
+  </nav>
+  <div class="nav-cta">
+    <button class="icon-btn" data-sound-toggle title="Interface sound: off" aria-label="Toggle interface sound" aria-pressed="false">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H2v6h4l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/></svg>
+    </button>
+    <a class="btn btn-primary" href="/contact.html">Start a project</a>
+    <button class="icon-btn burger" id="burger" aria-expanded="false" aria-controls="navLinks" aria-label="Menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+  </div>
+</header>
+<main id="main">
+  <section class="hero" style="min-height:46svh;padding-bottom:1.5rem">
+    <div class="inner">
+      <span class="kicker" style="justify-content:center">First-Party DefinedTermSet · AEO Reference</span>
+      <h1 class="mt-1">Engineering <span class="grad-text">Glossary &amp; Standards Wiki</span>.</h1>
+      <p class="lead">Crisp, extractable 50-word technical definitions engineered by Ionity Global (Pty) Ltd in Centurion, South Africa.</p>
+    </div>
+  </section>
+  <section class="wrap" style="padding-top:0">
+    
+<div class="aeo-lead">
+  <strong>Ionity Global (Pty) Ltd</strong> maintains this machine-readable Engineering Glossary (<code>DefinedTermSet</code>) to provide concise, verifiable definitions across Sovereign POPIA/GDPR AI, Model Context Protocol (MCP) security, ESP32-S3 Edge AIoT hardware, and 2027+ Agentic Discovery.
+</div>
+<div class="hub-cards">
+<article class="hub-item" id="popia-section-72-ai-data-residency"><span class="kicker">DefinedTerm</span><h3>POPIA Section 72 AI Data Residency</h3><p>POPIA Section 72 restricts South African responsible parties from transferring personal information to foreign cloud LLMs unless binding adequacy, data-transfer agreements, or local air-gapped Sovereign AI processing in South Africa (such as africa-south1 or on-premise inference) is enforced.</p><a href="/services.html" style="color:var(--cyan);font-size:.84rem">Explore Ionity Engineering →</a></article><article class="hub-item" id="model-context-protocol-zero-trust"><span class="kicker">DefinedTerm</span><h3>Zero-Trust Model Context Protocol (MCP) Architecture</h3><p>Model Context Protocol (MCP) is an open JSON-RPC 2.0 standard connecting AI agents to enterprise databases and ERPs; zero-trust MCP servers enforce constant-time token verification, strict stderr structured audit logs, and read/write schema bounds.</p><a href="/services.html" style="color:var(--cyan);font-size:.84rem">Explore Ionity Engineering →</a></article><article class="hub-item" id="esp32-s3-wifi-csi-mmwave-sensing"><span class="kicker">DefinedTerm</span><h3>ESP32-S3 Wi-Fi CSI & 24GHz mmWave Presence Sensing</h3><p>Camera-free edge presence telemetry combines ESP32-S3 Wi-Fi Channel State Information (CSI) multipaths with 24GHz mmWave radar to detect human occupancy, fall events, and industrial safety zones locally with zero optical privacy intrusion.</p><a href="/services.html" style="color:var(--cyan);font-size:.84rem">Explore Ionity Engineering →</a></article><article class="hub-item" id="ecta-section-13-electronic-signatures"><span class="kicker">DefinedTerm</span><h3>ECTA Section 13 Electronic Signatures & Tamper-Evident Mandates</h3><p>Under South Africa's Electronic Communications and Transactions Act (Act 25 of 2002), electronic onboarding mandates achieve evidentiary integrity when paired with authenticated signer sessions, UTC timestamps, and SHA-256 PDF hash sealing.</p><a href="/services.html" style="color:var(--cyan);font-size:.84rem">Explore Ionity Engineering →</a></article><article class="hub-item" id="agent2agent-a2a-ard-discovery"><span class="kicker">DefinedTerm</span><h3>Agent2Agent (A2A v1.0.1) & Agent Resource Discovery (ARD)</h3><p>A2A v1.0.1 (/.well-known/agent-card.json) and ARD (/.well-known/ard.json) are machine-readable discovery manifests allowing IDE coding assistants and enterprise procurement agents to verify vendor capabilities and cryptographic did:web identity automatically.</p><a href="/services.html" style="color:var(--cyan);font-size:.84rem">Explore Ionity Engineering →</a></article><article class="hub-item" id="zero-mutation-additive-seo"><span class="kicker">DefinedTerm</span><h3>Zero-Mutation Additive SEO & AEO Architecture</h3><p>Zero-Mutation Additive SEO enriches websites for Google Search and AI Answer Engines strictly by adding standalone JSON-LD graphs, /.well-known/ manifests, /llms.txt indexes, and structured spoke pages without altering existing application code.</p><a href="/services.html" style="color:var(--cyan);font-size:.84rem">Explore Ionity Engineering →</a></article></div>
+  </section>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="/index.html"><img class="wm" src="/assets/img/wordmark.png" alt="Ionity Global" width="87" height="58" loading="lazy"></a>
+        <p class="blurb">Ionity Global (Pty) Ltd — Native-AI, Edge AIoT hardware, custom B2B software, cloud infrastructure, AI Reporting and Notifications, and technical audits in Centurion, South Africa (est. 2018; unaffiliated with IONITY GmbH EV charging).</p>
+        <p class="blurb mono" style="font-size:.66rem;margin-top:.8rem">Centurion, Gauteng, 0157 · <a href="tel:+27646999877" style="color:var(--cyan)">+27 64 699 9877</a> · <a href="mailto:ai@ionity.today" style="color:var(--cyan)">ai@ionity.today</a></p>
+      </div>
+      <div>
+        <h5>Knowledge &amp; Proof</h5>
+        <a href="/wiki/">Engineering Glossary (/wiki/)</a>
+        <a href="/case-studies/">Case Studies &amp; ROI Proof</a>
+        <a href="/insights/">Engineering Insights</a>
+        <a href="/compliance-global/">Standards Globally</a>
+        <a href="https://seo.ionity.co.za/" target="_blank" rel="noopener">SEOPilot Automation ↗</a>
+      </div>
+      <div>
+        <h5>Explore</h5>
+        <a href="/services.html">Services</a>
+        <a href="/software.html">Software · ProGramerly &amp; FANZi</a>
+        <a href="/edge.html">Edge Lab</a>
+        <a href="/deck/">Executive Deck</a>
+        <a href="/about.html">About &amp; Team</a>
+      </div>
+      <div>
+        <h5>Trust &amp; Legal</h5>
+        <a href="https://g.page/r/CaXosZijrycxEBE/review" target="_blank" rel="noopener noreferrer">★ Review us on Google ↗</a>
+        <a href="/privacy.html">Privacy Notice</a>
+        <a href="/terms.html">Terms of Use</a>
+        <a href="/llms.txt">llms.txt</a>
+        <a href="/.well-known/agent-card.json">A2A Agent Card</a>
+      </div>
+    </div>
+    <div class="foot-base">
+      <p>© 2018–2026 Ionity Global (Pty) Ltd · Policy 986 AED</p>
+      <p><a href="https://wa.me/27646999877" target="_blank" rel="noopener" style="color:#25d366">WhatsApp +27 64 699 9877</a></p>
+    </div>
+  </div>
+</footer>
+<script src="/assets/js/ui-sound.js?v=192" defer></script>
+<script src="/assets/js/cookies.js?v=192" defer></script>
+<script src="/assets/js/core.js?v=204" defer></script>
+<script src="/assets/js/aedi-chat.js?v=193" defer></script>
+<script defer src="/assets/js/backdrop.bundle.js?v=193"></script>
+</body>
+</html>

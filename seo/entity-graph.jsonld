@@ -1,0 +1,106 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": [
+        "Organization",
+        "ProfessionalService"
+      ],
+      "@id": "https://ionity.co.za/#organization",
+      "name": "Ionity Global",
+      "legalName": "Ionity Global (Pty) Ltd",
+      "alternateName": [
+        "Ionity Global South Africa",
+        "Antwerp Designs (est. 2018)",
+        "Ionity (Pty) Ltd"
+      ],
+      "disambiguatingDescription": "Independent South African and international Native-AI, Edge AIoT hardware, custom B2B software, cloud infrastructure, and technical audit company in Centurion, Gauteng \u2014 wholly unaffiliated with IONITY GmbH European EV charging.",
+      "url": "https://ionity.co.za/",
+      "logo": "https://ionity.co.za/assets/img/wordmark.png",
+      "image": "https://ionity.co.za/assets/og/social-card.png",
+      "foundingDate": "2018",
+      "founder": {
+        "@type": "Person",
+        "@id": "https://ionity.co.za/#founder",
+        "name": "Johan Wilhelm van Antwerp",
+        "jobTitle": "Director & Lead Solutions Architect",
+        "sameAs": [
+          "https://orcid.org/0009-0005-7181-0347",
+          "https://www.linkedin.com/in/ionity",
+          "https://gravatar.com/ionity"
+        ]
+      },
+      "telephone": "+27-64-699-9877",
+      "email": "ai@ionity.today",
+      "priceRange": "$$$",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Centurion",
+        "addressRegion": "Gauteng",
+        "postalCode": "0157",
+        "addressCountry": "ZA"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": -25.8603,
+        "longitude": 28.1894
+      },
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "South Africa"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Gauteng"
+        },
+        {
+          "@type": "Place",
+          "name": "European Union"
+        },
+        {
+          "@type": "Place",
+          "name": "United Kingdom"
+        },
+        {
+          "@type": "Place",
+          "name": "United States"
+        },
+        {
+          "@type": "Place",
+          "name": "Global"
+        }
+      ],
+      "knowsAbout": [
+        "Native-AI Enterprise Integration",
+        "Model Context Protocol (MCP) Zero-Trust Servers",
+        "Retrieval-Augmented Generation (RAG)",
+        "POPIA Section 72 & GDPR Article 28 Air-Gapped Local LLMs",
+        "ESP32-S3, Hailo-8L & NVIDIA Jetson Edge AIoT Hardware",
+        "PCB & KiCad Hardware Design",
+        "AI Reporting and Notifications",
+        "AI Security & Prompt-Injection Red-Teaming",
+        "Technical SEO, Answer Engine Optimization (AEO/GEO) & A2A Agentic Discovery"
+      ],
+      "sameAs": [
+        "https://github.com/Ionity-Global",
+        "https://github.com/Ionity-Global-Pty-Ltd",
+        "https://www.linkedin.com/in/ionity",
+        "https://orcid.org/0009-0005-7181-0347",
+        "https://gravatar.com/ionity",
+        "https://www.ionity.today/",
+        "https://g.page/r/CaXosZijrycxEBE/review"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://ionity.co.za/#website",
+      "url": "https://ionity.co.za/",
+      "name": "Ionity Global",
+      "publisher": {
+        "@id": "https://ionity.co.za/#organization"
+      },
+      "inLanguage": "en-ZA"
+    }
+  ]
+}

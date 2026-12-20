@@ -58,3 +58,13 @@
 - **Phone:** +27 64 699 9877
 - **GitHub:** https://github.com/Ionity-Global-Pty-Ltd · https://github.com/Ionity-Global · https://github.com/Antwerp-Ecosystem-Designs-Ionity
 - **Governance:** Policy 986 AED · License AED 900 · HARDLOCKED v1.13 (AED 990)
+
+## 2027+ Agentic Discovery, Proof Hubs & Customer Reviews
+
+- [Engineering Glossary (/wiki/)](https://ionity.co.za/wiki/): DefinedTermSet glossary for POPIA Sec 72 AI residency, Zero-Trust MCP servers, ESP32-S3 sensing, ECTA signatures, and A2A discovery.
+- [Case Studies & ROI Proof (/case-studies/)](https://ionity.co.za/case-studies/): Structured engineering case studies and Level-of-Effort (LoE) return benchmarks.
+- [Engineering Insights (/insights/)](https://ionity.co.za/insights/): Deep technical briefings on Sovereign LLMs, MCP servers, Edge AIoT resilience, and AI security red-teaming.
+- [SEOPilot with AEDi (seo.ionity.co.za)](https://seo.ionity.co.za/): Free multi-tenant zero-mutation SEO, AEO, GitHub/WordPress/Wix additive connector & 60-directory indexing platform by Ionity Global.
+- [A2A v1.0.1 Agent Card](https://ionity.co.za/.well-known/agent-card.json): Official Linux Foundation Agent2Agent capability manifest.
+- [Agent Resource Discovery (ARD)](https://ionity.co.za/.well-known/ard.json): Unified `did:web:ionity.co.za` & machine-discovery envelope.
+- [Customer Google Reviews](https://g.page/r/CaXosZijrycxEBE/review): Official Google Business Profile customer review portal for Ionity Global (Pty) Ltd.

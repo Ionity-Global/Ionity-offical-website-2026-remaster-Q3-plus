@@ -1,0 +1,32 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/did/v1"
+  ],
+  "id": "did:web:ionity.co.za",
+  "alsoKnownAs": [
+    "https://ionity.co.za/",
+    "https://www.ionity.today/"
+  ],
+  "service": [
+    {
+      "id": "did:web:ionity.co.za#a2a",
+      "type": "Agent2AgentService",
+      "serviceEndpoint": "https://ionity.co.za/.well-known/agent-card.json"
+    },
+    {
+      "id": "did:web:ionity.co.za#ard",
+      "type": "AgentResourceDiscovery",
+      "serviceEndpoint": "https://ionity.co.za/.well-known/ard.json"
+    },
+    {
+      "id": "did:web:ionity.co.za#llms",
+      "type": "LLMsTxtKnowledgeIndex",
+      "serviceEndpoint": "https://ionity.co.za/llms.txt"
+    },
+    {
+      "id": "did:web:ionity.co.za#seopilot",
+      "type": "SEOPilotAutomation",
+      "serviceEndpoint": "https://seo.ionity.co.za/"
+    }
+  ]
+}

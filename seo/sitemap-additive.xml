@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://ionity.co.za/wiki/</loc><lastmod>2026-12-20</lastmod><changefreq>weekly</changefreq><priority>0.86</priority></url>
+  <url><loc>https://ionity.co.za/case-studies/</loc><lastmod>2026-12-20</lastmod><changefreq>weekly</changefreq><priority>0.86</priority></url>
+  <url><loc>https://ionity.co.za/insights/</loc><lastmod>2026-12-20</lastmod><changefreq>weekly</changefreq><priority>0.86</priority></url>
+  <url><loc>https://ionity.co.za/.well-known/agent-card.json</loc><lastmod>2026-12-20</lastmod><changefreq>weekly</changefreq><priority>0.86</priority></url>
+  <url><loc>https://ionity.co.za/.well-known/ard.json</loc><lastmod>2026-12-20</lastmod><changefreq>weekly</changefreq><priority>0.86</priority></url>
+  <url><loc>https://ionity.co.za/.well-known/did.json</loc><lastmod>2026-12-20</lastmod><changefreq>weekly</changefreq><priority>0.86</priority></url>
+  <url><loc>https://ionity.co.za/seo/entity-graph.jsonld</loc><lastmod>2026-12-20</lastmod><changefreq>weekly</changefreq><priority>0.86</priority></url>
+</urlset>

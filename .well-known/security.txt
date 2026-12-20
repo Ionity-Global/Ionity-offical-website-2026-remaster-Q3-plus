@@ -1,8 +1,6 @@
-# RFC 9116 security.txt — ionity.co.za
-# Ionity Global (Pty) Ltd | AEDI | Policy 986 AED
 Contact: mailto:ai@ionity.today
-Contact: mailto:info@ionity.today
-Expires: 2027-12-15T23:59:59.000Z
+Contact: tel:+27646999877
+Expires: 2027-12-31T23:59:59.000Z
 Preferred-Languages: en, af
 Canonical: https://ionity.co.za/.well-known/security.txt
-Policy: https://www.ionity.today/license.html
+Policy: https://ionity.co.za/privacy.html

@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en-ZA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>AI, Edge Hardware & Cloud Case Studies | Ionity Global</title>
+<meta name="description" content="Measured engineering outcomes by Ionity Global (Pty) Ltd across Sovereign POPIA AI, Zero-Trust MCP servers, ESP32-S3 Edge AIoT hardware, and technical audits.">
+<link rel="canonical" href="https://ionity.co.za/case-studies/">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ionity Global">
+<meta property="og:title" content="AI, Edge Hardware & Cloud Case Studies | Ionity Global">
+<meta property="og:description" content="Measured engineering outcomes by Ionity Global (Pty) Ltd across Sovereign POPIA AI, Zero-Trust MCP servers, ESP32-S3 Edge AIoT hardware, and technical audits.">
+<meta property="og:url" content="https://ionity.co.za/case-studies/">
+<meta property="og:image" content="https://ionity.co.za/assets/og/social-card.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" type="application/ld+json" href="https://ionity.co.za/seo/entity-graph.jsonld">
+<link rel="icon" href="/assets/img/favicon.ico?v=192" sizes="any">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&family=Chakra+Petch:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="/assets/css/ionity.css?v=204">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "@id": "https://ionity.co.za/case-studies/#page", "name": "AI, Edge AIoT & Cloud Case Studies | Ionity Global", "publisher": {"@id": "https://ionity.co.za/#organization"}}</script>
+<script type="speculationrules">{"prerender":[{"where":{"href_matches":["/services.html","/software.html","/about.html","/contact.html","/wiki/","/case-studies/","/insights/"]},"eagerness":"moderate"}]}</script>
+<style>
+  .aeo-lead { border-left:3px solid var(--cyan); padding:.9rem 1.2rem; background:rgba(0,210,255,.06); border-radius:0 12px 12px 0; margin:1rem 0 1.4rem; font-size:.98rem; line-height:1.65; }
+  .spec-tbl { width:100%; border-collapse:collapse; margin:1.1rem 0 1.6rem; font-size:.88rem; border:1px solid rgba(0,210,255,.22); border-radius:12px; overflow:hidden; }
+  .spec-tbl th, .spec-tbl td { padding:.75rem .95rem; border-bottom:1px solid rgba(255,255,255,.08); text-align:left; vertical-align:top; }
+  .spec-tbl th { background:rgba(0,210,255,.1); color:var(--cyan); font-family:'JetBrains Mono',monospace; font-size:.76rem; text-transform:uppercase; letter-spacing:.06em; }
+  .hub-cards { display:grid; gap:1.25rem; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); margin-top:1.5rem; }
+  .hub-item { border:1px solid rgba(0,210,255,.22); background:linear-gradient(180deg,rgba(14,22,40,.84),rgba(7,10,18,.92)); border-radius:18px; padding:1.4rem; }
+  .hub-item h3 { margin:.4rem 0 .55rem; font-size:1.12rem; color:#fff; }
+  .hub-item p { margin:0 0 .8rem; font-size:.9rem; line-height:1.6; opacity:.88; }
+</style>
+</head>
+<body>
+<canvas id="bg3d" aria-hidden="true"></canvas>
+<div class="bg-field" aria-hidden="true"></div>
+<div class="bg-grid" aria-hidden="true"></div>
+<div class="grain" aria-hidden="true"></div>
+<div class="crt-fx" aria-hidden="true"></div>
+<div class="crt-frame" aria-hidden="true"></div>
+<div class="progress-top" id="progressTop"></div>
+<header class="nav" id="nav">
+  <a class="brand" href="/index.html" aria-label="Ionity Global home">
+    <img class="wm" src="/assets/img/wordmark.png" alt="Ionity Global" width="87" height="58" decoding="async">
+  </a>
+  <nav class="nav-links" id="navLinks" aria-label="Primary">
+    <a href="/index.html">Home</a>
+    <div class="nav-dd">
+      <button type="button" class="nav-dd-btn" aria-expanded="false" aria-haspopup="true">
+        <span>Explore</span>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+      </button>
+      <div class="nav-dd-menu">
+        <div class="nav-dd-panel">
+          <a href="/services.html"><span>Services</span><i>→</i></a>
+          <a href="/software.html"><span>Software</span><i>→</i></a>
+          <a href="/about.html"><span>About &amp; Team</span><i>→</i></a>
+          <a href="/compliance-global/"><span>Standards Globally</span><i>→</i></a>
+          <a href="/deck/"><span>Deck</span><i>→</i></a>
+        </div>
+      </div>
+    </div>
+    <a href="/contact.html">Contact</a>
+  </nav>
+  <div class="nav-cta">
+    <button class="icon-btn" data-sound-toggle title="Interface sound: off" aria-label="Toggle interface sound" aria-pressed="false">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H2v6h4l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/></svg>
+    </button>
+    <a class="btn btn-primary" href="/contact.html">Start a project</a>
+    <button class="icon-btn burger" id="burger" aria-expanded="false" aria-controls="navLinks" aria-label="Menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+  </div>
+</header>
+<main id="main">
+  <section class="hero" style="min-height:46svh;padding-bottom:1.5rem">
+    <div class="inner">
+      <span class="kicker" style="justify-content:center">Evidence-First Proof Hub</span>
+      <h1 class="mt-1">Measured Engineering <span class="grad-text">Outcomes &amp; Case Studies</span>.</h1>
+      <p class="lead">Structured architecture decisions, compliance guardrails, and Level-of-Effort (LoE) return benchmarks.</p>
+    </div>
+  </section>
+  <section class="wrap" style="padding-top:0">
+    
+<div class="aeo-lead">
+  <strong>Ionity Global (Pty) Ltd</strong> engineers measurable AI, Edge AIoT hardware, cloud modernization, and forensic audit outcomes across South Africa, Europe, and global B2B operations — pairing every deployment with a pre-verified Level-of-Effort (LoE) return scorecard.
+</div>
+<table class="spec-tbl">
+  <thead>
+    <tr><th>Deployment Blueprint</th><th>Primary Stack</th><th>Residency &amp; Compliance</th><th>Measured Operational Impact</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>01 · Sovereign Document OCR &amp; Mandate Automation</strong></td>
+      <td>Python, AEDi Orchestration, Private VM OCR, SHA-256 Vault</td>
+      <td><code>africa-south1</code> (Johannesburg) · POPIA, FICA, ECTA s13</td>
+      <td>Cuts manual KYC &amp; mandate verification turnaround by <strong>75%+</strong> with 30-day WORM Coldline immutability.</td>
+    </tr>
+    <tr>
+      <td><strong>02 · Grid-Resilient Industrial AIoT &amp; Edge Sensing</strong></td>
+      <td>ESP32-S3, C/Rust Firmware, 24GHz mmWave / Wi-Fi CSI, LiFePO4</td>
+      <td>100% On-Device Edge + Zero-Trust IO // WAY Gateway</td>
+      <td>Continuous camera-free telemetry &amp; anomaly alerting across power/connectivity drops with sub-50ms local inference.</td>
+    </tr>
+    <tr>
+      <td><strong>03 · Enterprise Zero-Trust MCP &amp; Air-Gapped RAG</strong></td>
+      <td>FastMCP, PostgreSQL / TimescaleDB, Quantized Local LLMs</td>
+      <td>On-Premise Linux / Hybrid Cloud · GDPR Art 28 &amp; POPIA Sec 72</td>
+      <td>Connects legacy SQL &amp; ERP records to natural-language AI Reporting and Notifications with zero external PII leakage.</td>
+    </tr>
+    <tr>
+      <td><strong>04 · Evidence-First Infrastructure, Security &amp; AEO Audits</strong></td>
+      <td>SEOPilot Engine, HTTP/CSP/POPIA Scanners, Cloud Cost Forensics</td>
+      <td>Cloudflare Edge, GCP, Azure &amp; Firebase · Policy 986 AED</td>
+      <td>Identifies redundant cloud spend, security header gaps, and AI citation blockers ranked strictly by ROI vs. Effort.</td>
+    </tr>
+  </tbody>
+</table>
+<div class="flex gap wrapf aic mt-2">
+  <a class="btn btn-primary" href="/contact.html">Scope Your Deployment</a>
+  <a class="btn btn-ghost" href="/deck/">View Executive Deck &amp; PDF Portfolios</a>
+  <a class="btn btn-ghost" href="https://g.page/r/CaXosZijrycxEBE/review" target="_blank" rel="noopener noreferrer">★ Customer Google Reviews ↗</a>
+</div>
+
+  </section>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="/index.html"><img class="wm" src="/assets/img/wordmark.png" alt="Ionity Global" width="87" height="58" loading="lazy"></a>
+        <p class="blurb">Ionity Global (Pty) Ltd — Native-AI, Edge AIoT hardware, custom B2B software, cloud infrastructure, AI Reporting and Notifications, and technical audits in Centurion, South Africa (est. 2018; unaffiliated with IONITY GmbH EV charging).</p>
+        <p class="blurb mono" style="font-size:.66rem;margin-top:.8rem">Centurion, Gauteng, 0157 · <a href="tel:+27646999877" style="color:var(--cyan)">+27 64 699 9877</a> · <a href="mailto:ai@ionity.today" style="color:var(--cyan)">ai@ionity.today</a></p>
+      </div>
+      <div>
+        <h5>Knowledge &amp; Proof</h5>
+        <a href="/wiki/">Engineering Glossary (/wiki/)</a>
+        <a href="/case-studies/">Case Studies &amp; ROI Proof</a>
+        <a href="/insights/">Engineering Insights</a>
+        <a href="/compliance-global/">Standards Globally</a>
+        <a href="https://seo.ionity.co.za/" target="_blank" rel="noopener">SEOPilot Automation ↗</a>
+      </div>
+      <div>
+        <h5>Explore</h5>
+        <a href="/services.html">Services</a>
+        <a href="/software.html">Software · ProGramerly &amp; FANZi</a>
+        <a href="/edge.html">Edge Lab</a>
+        <a href="/deck/">Executive Deck</a>
+        <a href="/about.html">About &amp; Team</a>
+      </div>
+      <div>
+        <h5>Trust &amp; Legal</h5>
+        <a href="https://g.page/r/CaXosZijrycxEBE/review" target="_blank" rel="noopener noreferrer">★ Review us on Google ↗</a>
+        <a href="/privacy.html">Privacy Notice</a>
+        <a href="/terms.html">Terms of Use</a>
+        <a href="/llms.txt">llms.txt</a>
+        <a href="/.well-known/agent-card.json">A2A Agent Card</a>
+      </div>
+    </div>
+    <div class="foot-base">
+      <p>© 2018–2026 Ionity Global (Pty) Ltd · Policy 986 AED</p>
+      <p><a href="https://wa.me/27646999877" target="_blank" rel="noopener" style="color:#25d366">WhatsApp +27 64 699 9877</a></p>
+    </div>
+  </div>
+</footer>
+<script src="/assets/js/ui-sound.js?v=192" defer></script>
+<script src="/assets/js/cookies.js?v=192" defer></script>
+<script src="/assets/js/core.js?v=204" defer></script>
+<script src="/assets/js/aedi-chat.js?v=193" defer></script>
+<script defer src="/assets/js/backdrop.bundle.js?v=193"></script>
+</body>
+</html>
