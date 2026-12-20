@@ -33,6 +33,10 @@
 - [WIPO IP & UNGM Notices](https://ionity.co.za/wipo/): WIPO treaties, WIPO Lex, Frontier AI & IP policy, PATENTSCOPE, UDRP, and UNGM WIPO Individual Consultant notices.
 - [Executive Deck & Portfolio Vault](https://ionity.co.za/deck/): Interactive digital card of Founder Johan Wilhelm van Antwerp plus downloadable PDFs (Ionity Short Deck, Founder Dossier, and Ionity Global Portfolio V7 Rev 2).
 - [Contact](https://ionity.co.za/contact/): Start a project with Ionity Global (Pty) Ltd via info@ionity.today , ai@ionity.today , or +27 64 699 9877 (Centurion, Gauteng, South Africa — remote global delivery).
+- [AI Pretoria Hub](https://ionity.co.za/ai-pretoria/): Practical business AI automation, 24/7 WhatsApp FICA/KYC chatbots, POPIA offline LLMs, custom B2B software & ESP32 Edge IoT serving Pretoria, Menlyn, Hatfield & Tshwane.
+- [AI Centurion Headquarters (0157)](https://ionity.co.za/ai-centurion/): Centurion HQ engineering for Native-AI MCP servers, custom software, KiCad PCB prototyping & LiFePO4 industrial IoT.
+- [AI Johannesburg & Sandton Hub](https://ionity.co.za/ai-johannesburg/): Enterprise africa-south1 POPIA Sovereign AI, WhatsApp FICA/ECTA onboarding, AI security red-teaming & cloud software for Johannesburg & Sandton.
+- [AI Company South Africa](https://ionity.co.za/ai-south-africa/): Nationwide South African AI automation, Sally WhatsApp KYC, TaxPilot SARS AI, SEOPilot free AI SEO & ProGramerly dev suite.
 - [Privacy Notice](https://ionity.co.za/privacy/): Ionity Global Privacy Notice explains transparent data protection practices on ionity.co.za aligned with South African POPIA and international GDPR standards.
 - [Cookie Policy](https://ionity.co.za/cookies/): Ionity Global Cookie Policy details essential browser storage, consent controls, and privacy-respecting preferences used on ionity.co.za.
 - [Terms of Use](https://ionity.co.za/terms/): Ionity Global Terms of Use govern access to ionity.co.za, software downloads, freebies, and intellectual property under South African law and Policy 986 AED.

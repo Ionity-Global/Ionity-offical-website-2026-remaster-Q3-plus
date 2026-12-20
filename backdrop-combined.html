@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ionity Global — Combined 2027 Flagship Backdrop</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body {
+    height: 100%;
+    background: #03050c;
+    color: #f4f7ff;
+    font-family: 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif;
+    overflow-x: hidden;
+  }
+  canvas#combinedBg {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+    display: block;
+  }
+  .aurora {
+    position: fixed;
+    inset: -20%;
+    z-index: 1;
+    pointer-events: none;
+    background:
+      radial-gradient(45% 40% at 20% 26%, rgba(0, 121, 227, 0.2), transparent 68%),
+      radial-gradient(42% 38% at 80% 22%, rgba(0, 210, 255, 0.14), transparent 68%),
+      radial-gradient(38% 35% at 55% 84%, rgba(255, 149, 0, 0.09), transparent 70%);
+    filter: blur(44px);
+    animation: auroraDrift 18s ease-in-out infinite alternate;
+  }
+  @keyframes auroraDrift {
+    0%   { transform: translate3d(-2%, -1%, 0) scale(1); }
+    100% { transform: translate3d(2.5%, 2%, 0) scale(1.06); }
+  }
+  .dot-spotlight {
+    position: fixed;
+    inset: 0;
+    z-index: 2;
+    pointer-events: none;
+    background-image: radial-gradient(rgba(0, 210, 255, 0.3) 1px, transparent 1px);
+    background-size: 28px 28px;
+    -webkit-mask-image: radial-gradient(340px circle at var(--mx, 50%) var(--my, 50%), #000 0%, transparent 75%);
+    mask-image: radial-gradient(340px circle at var(--mx, 50%) var(--my, 50%), #000 0%, transparent 75%);
+  }
+  .vignette {
+    position: fixed;
+    inset: 0;
+    z-index: 3;
+    pointer-events: none;
+    background: radial-gradient(circle at 50% 42%, transparent 42%, rgba(3, 5, 12, 0.76) 100%);
+  }
+  .ui {
+    position: relative;
+    z-index: 5;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 3rem 6vw;
+  }
+  .badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 7px 16px;
+    border-radius: 999px;
+    background: rgba(8, 12, 24, 0.72);
+    border: 1px solid rgba(255, 149, 0, 0.45);
+    color: #ffb74d;
+    font-family: 'Courier New', monospace;
+    font-size: 0.74rem;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    backdrop-filter: blur(12px);
+    margin-bottom: 1.5rem;
+  }
+  .badge i {
+    width: 7px; height: 7px; border-radius: 50%;
+    background: #ff9500; box-shadow: 0 0 10px #ff9500;
+  }
+  h1 {
+    font-size: clamp(2.3rem, 5.2vw, 4rem);
+    font-weight: 800;
+    line-height: 1.08;
+    letter-spacing: -0.025em;
+    max-width: 18ch;
+    margin-bottom: 1rem;
+  }
+  h1 span {
+    background: linear-gradient(95deg, #00d2ff 0%, #5b8cff 52%, #ff9500 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  p.sub {
+    max-width: 58ch;
+    color: rgba(230, 240, 255, 0.76);
+    font-size: 1.04rem;
+    line-height: 1.65;
+  }
+</style>
+</head>
+<body>
+<canvas id="combinedBg" aria-hidden="true"></canvas>
+<div class="aurora" aria-hidden="true"></div>
+<div class="dot-spotlight" aria-hidden="true"></div>
+<div class="vignette" aria-hidden="true"></div>
+
+<main class="ui">
+  <div class="badge"><i></i> Combined 2027 Flagship Backdrop &bull; Live</div>
+  <h1>Volumetric Silk + <span>Living Neural Fabric</span>.</h1>
+  <p class="sub">Aurora depth, flowing cobalt-cyan-amber silk waves, cursor spotlight dot matrix, and a 3D parallax neural mesh with live electric signal pulses — all in one lightweight 60fps layer.</p>
+</main>
+
+<script>
+(() => {
+  const c = document.getElementById('combinedBg');
+  const ctx = c.getContext('2d');
+  let W, H, dpr, t = 0;
+  let mx = 0.5, my = 0.5, sx = 0.5, sy = 0.5;
+  let nodes = [], pulses = [];
+
+  function resize() {
+    dpr = Math.min(window.devicePixelRatio || 1, 2);
+    W = window.innerWidth; H = window.innerHeight;
+    c.width = W * dpr; c.height = H * dpr;
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    const n = Math.min(82, Math.max(36, Math.floor((W * H) / 19000)));
+    nodes = Array.from({ length: n }, () => ({
+      x: Math.random() * W,
+      y: Math.random() * H,
+      z: 0.35 + Math.random() * 0.9,
+      vx: (Math.random() - 0.5) * 0.26,
+      vy: (Math.random() - 0.5) * 0.26,
+      r: 1.0 + Math.random() * 1.5
+    }));
+  }
+
+  window.addEventListener('resize', resize, { passive: true });
+  window.addEventListener('mousemove', (e) => {
+    mx = e.clientX / W;
+    my = e.clientY / H;
+    document.documentElement.style.setProperty('--mx', e.clientX + 'px');
+    document.documentElement.style.setProperty('--my', e.clientY + 'px');
+  }, { passive: true });
+
+  resize();
+
+  function drawSilk() {
+    const ribbons = [
+      { yBase: 0.33, amp: 60, freq: 0.0021, speed: 0.010, color: 'rgba(0, 121, 227, 0.20)', width: 145 },
+      { yBase: 0.50, amp: 76, freq: 0.0017, speed: -0.008, color: 'rgba(0, 210, 255, 0.14)', width: 125 },
+      { yBase: 0.67, amp: 52, freq: 0.0025, speed: 0.007, color: 'rgba(255, 149, 0, 0.09)', width: 105 }
+    ];
+    ctx.save();
+    ctx.globalCompositeOperation = 'lighter';
+    for (const rb of ribbons) {
+      ctx.beginPath();
+      const y0 = H * rb.yBase + (sy - 0.5) * 55;
+      for (let x = -40; x <= W + 40; x += 28) {
+        const y = y0 + Math.sin(x * rb.freq + t * rb.speed * 60) * rb.amp + Math.cos(x * rb.freq * 0.5 - t * rb.speed * 35) * (rb.amp * 0.45);
+        if (x === -40) ctx.moveTo(x, y); else ctx.lineTo(x, y);
+      }
+      ctx.strokeStyle = rb.color;
+      ctx.lineWidth = rb.width;
+      ctx.lineCap = 'round';
+      ctx.filter = 'blur(42px)';
+      ctx.stroke();
+    }
+    ctx.restore();
+  }
+
+  function tick() {
+    t += 0.016;
+    sx += (mx - sx) * 0.05;
+    sy += (my - sy) * 0.05;
+    const pxOff = (sx - 0.5) * 28;
+    const pyOff = (sy - 0.5) * 28;
+    const cx = sx * W, cy = sy * H;
+
+    ctx.fillStyle = '#03050c';
+    ctx.fillRect(0, 0, W, H);
+
+    drawSilk();
+
+    for (const n of nodes) {
+      n.x += n.vx * n.z; n.y += n.vy * n.z;
+      if (n.x < -30) n.x = W + 30; if (n.x > W + 30) n.x = -30;
+      if (n.y < -30) n.y = H + 30; if (n.y > H + 30) n.y = -30;
+    }
+
+    const maxDist = 160;
+    for (let i = 0; i < nodes.length; i++) {
+      const a = nodes[i];
+      const ax = a.x + pxOff * a.z, ay = a.y + pyOff * a.z;
+      const distC = Math.hypot(ax - cx, ay - cy);
+      const boost = distC < 230 ? (1 - distC / 230) * 0.4 : 0;
+
+      for (let j = i + 1; j < nodes.length; j++) {
+        const b = nodes[j];
+        const bx = b.x + pxOff * b.z, by = b.y + pyOff * b.z;
+        const d = Math.hypot(ax - bx, ay - by);
+        if (d < maxDist) {
+          const alpha = (1 - d / maxDist) * (0.16 + boost * 0.3) * Math.min(a.z, b.z);
+          ctx.strokeStyle = `rgba(0, 210, 255, ${alpha.toFixed(3)})`;
+          ctx.lineWidth = 0.75;
+          ctx.beginPath(); ctx.moveTo(ax, ay); ctx.lineTo(bx, by); ctx.stroke();
+
+          if (pulses.length < 20 && Math.random() < 0.0006) {
+            pulses.push({ a, b, t: 0, speed: 0.012 + Math.random() * 0.015, orange: Math.random() < 0.28 });
+          }
+        }
+      }
+
+      ctx.fillStyle = boost > 0.15
+        ? `rgba(255, 175, 64, ${(0.45 + boost).toFixed(2)})`
+        : `rgba(140, 230, 255, ${(0.24 + a.z * 0.42).toFixed(2)})`;
+      ctx.beginPath(); ctx.arc(ax, ay, a.r * a.z + boost * 1.3, 0, Math.PI * 2); ctx.fill();
+    }
+
+    for (let i = pulses.length - 1; i >= 0; i--) {
+      const p = pulses[i];
+      p.t += p.speed;
+      if (p.t >= 1) { pulses.splice(i, 1); continue; }
+      const ax = p.a.x + pxOff * p.a.z, ay = p.a.y + pyOff * p.a.z;
+      const bx = p.b.x + pxOff * p.b.z, by = p.b.y + pyOff * p.b.z;
+      const px = ax + (bx - ax) * p.t, py = ay + (by - ay) * p.t;
+      const col = p.orange ? '255,149,0' : '0,229,255';
+      const g = ctx.createRadialGradient(px, py, 0, px, py, 9);
+      g.addColorStop(0, `rgba(${col}, 0.95)`);
+      g.addColorStop(1, `rgba(${col}, 0)`);
+      ctx.fillStyle = g;
+      ctx.beginPath(); ctx.arc(px, py, 9, 0, Math.PI * 2); ctx.fill();
+    }
+
+    requestAnimationFrame(tick);
+  }
+  requestAnimationFrame(tick);
+})();
+</script>
+</body>
+</html>

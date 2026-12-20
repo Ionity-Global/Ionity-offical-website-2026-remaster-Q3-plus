@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ionity Global — 2027 Standard Backdrop Concept</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body {
+    height: 100%;
+    background: #03050c;
+    color: #f4f7ff;
+    font-family: 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif;
+    overflow-x: hidden;
+  }
+  canvas#stage2027 {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+    display: block;
+  }
+  /* Cursor-reactive architectural dot matrix */
+  .dot-spotlight {
+    position: fixed;
+    inset: 0;
+    z-index: 1;
+    pointer-events: none;
+    background-image: radial-gradient(rgba(0, 210, 255, 0.28) 1px, transparent 1px);
+    background-size: 28px 28px;
+    -webkit-mask-image: radial-gradient(320px circle at var(--mx, 50%) var(--my, 50%), #000 0%, transparent 75%);
+    mask-image: radial-gradient(320px circle at var(--mx, 50%) var(--my, 50%), #000 0%, transparent 75%);
+  }
+  .vignette {
+    position: fixed;
+    inset: 0;
+    z-index: 2;
+    pointer-events: none;
+    background: radial-gradient(circle at 50% 40%, transparent 40%, rgba(3, 5, 12, 0.78) 100%);
+  }
+  .ui {
+    position: relative;
+    z-index: 5;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 3rem 6vw;
+  }
+  .badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 7px 16px;
+    border-radius: 999px;
+    background: rgba(8, 12, 24, 0.72);
+    border: 1px solid rgba(255, 149, 0, 0.4);
+    color: #ffb74d;
+    font-family: 'Courier New', monospace;
+    font-size: 0.74rem;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    backdrop-filter: blur(12px);
+    margin-bottom: 1.5rem;
+  }
+  .badge i {
+    width: 7px; height: 7px; border-radius: 50%;
+    background: #ff9500; box-shadow: 0 0 10px #ff9500;
+  }
+  h1 {
+    font-size: clamp(2.3rem, 5.2vw, 4rem);
+    font-weight: 800;
+    line-height: 1.08;
+    letter-spacing: -0.025em;
+    max-width: 17ch;
+    margin-bottom: 1rem;
+  }
+  h1 span {
+    background: linear-gradient(95deg, #00d2ff 0%, #5b8cff 52%, #ff9500 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  p.sub {
+    max-width: 58ch;
+    color: rgba(230, 240, 255, 0.74);
+    font-size: 1.04rem;
+    line-height: 1.65;
+    margin-bottom: 2rem;
+  }
+  .modes {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.65rem;
+    margin-bottom: 2.2rem;
+  }
+  .mode-btn {
+    padding: 0.65rem 1.2rem;
+    border-radius: 999px;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    background: rgba(10, 16, 32, 0.68);
+    color: #dbeaff;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    cursor: pointer;
+    backdrop-filter: blur(10px);
+    transition: all 0.2s ease;
+  }
+  .mode-btn.active, .mode-btn:hover {
+    border-color: #00d2ff;
+    color: #fff;
+    box-shadow: 0 0 20px rgba(0, 210, 255, 0.35);
+    background: rgba(0, 210, 255, 0.16);
+  }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 1rem;
+    width: min(900px, 100%);
+  }
+  .card {
+    text-align: left;
+    padding: 1.35rem;
+    border-radius: 14px;
+    background: rgba(9, 13, 25, 0.62);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+  }
+  .card span {
+    display: block;
+    font-family: 'Courier New', monospace;
+    font-size: 0.68rem;
+    letter-spacing: 0.16em;
+    color: #ff9500;
+    text-transform: uppercase;
+    margin-bottom: 0.4rem;
+  }
+  .card strong { display: block; font-size: 1.02rem; margin-bottom: 0.35rem; }
+  .card small { color: rgba(230, 240, 255, 0.68); font-size: 0.84rem; line-height: 1.5; }
+</style>
+</head>
+<body>
+<canvas id="stage2027" aria-hidden="true"></canvas>
+<div class="dot-spotlight" aria-hidden="true"></div>
+<div class="vignette" aria-hidden="true"></div>
+
+<main class="ui">
+  <div class="badge"><i></i> Ionity 2027 Standard Backdrop &bull; Interactive</div>
+  <h1>Spatial Silk Flow &amp; <span>Tactile Light</span>.</h1>
+  <p class="sub">Move your cursor across the screen. Volumetric cobalt-cyan-amber silk waves, a cursor-illuminated architectural dot matrix, and gravity-reactive depth particles — 60fps, zero clutter.</p>
+
+  <div class="modes" role="group" aria-label="Backdrop mode">
+    <button class="mode-btn active" data-mode="hybrid">2027 Hybrid (Recommended)</button>
+    <button class="mode-btn" data-mode="silk">Volumetric Silk Only</button>
+    <button class="mode-btn" data-mode="neural">Spatial Neural Field</button>
+  </div>
+
+  <div class="grid">
+    <div class="card">
+      <span>01 · Tactile Surface</span>
+      <strong>Cursor Spotlight Matrix</strong>
+      <small>An ultra-clean architectural grid that only reveals itself softly around your cursor.</small>
+    </div>
+    <div class="card">
+      <span>02 · Volumetric Depth</span>
+      <strong>Iridescent Silk Ribbons</strong>
+      <small>Layered cobalt, cyan, and Ionity amber light waves flowing smoothly at 60fps.</small>
+    </div>
+    <div class="card">
+      <span>03 · Enterprise Polish</span>
+      <strong>Zero Visual Fatigue</strong>
+      <small>Built so headlines, glass cards, and CTAs stay razor-sharp on 4K and mobile screens.</small>
+    </div>
+  </div>
+</main>
+
+<script>
+(() => {
+  const c = document.getElementById('stage2027');
+  const ctx = c.getContext('2d');
+  let W, H, dpr, t = 0, mode = 'hybrid';
+  let mx = 0.5, my = 0.5, sx = 0.5, sy = 0.5;
+  let stars = [];
+
+  document.querySelectorAll('.mode-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('.mode-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      mode = btn.dataset.mode;
+    });
+  });
+
+  function resize() {
+    dpr = Math.min(window.devicePixelRatio || 1, 2);
+    W = window.innerWidth; H = window.innerHeight;
+    c.width = W * dpr; c.height = H * dpr;
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    const n = Math.min(90, Math.max(40, Math.floor((W * H) / 17000)));
+    stars = Array.from({ length: n }, () => ({
+      x: Math.random() * W,
+      y: Math.random() * H,
+      z: 0.3 + Math.random() * 0.9,
+      vx: (Math.random() - 0.5) * 0.25,
+      vy: (Math.random() - 0.5) * 0.25,
+      r: 0.9 + Math.random() * 1.5
+    }));
+  }
+
+  window.addEventListener('resize', resize, { passive: true });
+  window.addEventListener('mousemove', (e) => {
+    mx = e.clientX / W;
+    my = e.clientY / H;
+    document.documentElement.style.setProperty('--mx', e.clientX + 'px');
+    document.documentElement.style.setProperty('--my', e.clientY + 'px');
+  }, { passive: true });
+
+  resize();
+
+  function drawSilk() {
+    const ribbons = [
+      { yBase: 0.34, amp: 65, freq: 0.0022, speed: 0.011, color: 'rgba(0, 121, 227, 0.22)', width: 150 },
+      { yBase: 0.50, amp: 80, freq: 0.0018, speed: -0.009, color: 'rgba(0, 210, 255, 0.16)', width: 130 },
+      { yBase: 0.66, amp: 55, freq: 0.0026, speed: 0.007, color: 'rgba(255, 149, 0, 0.10)', width: 110 }
+    ];
+    ctx.save();
+    ctx.globalCompositeOperation = 'lighter';
+    for (const rb of ribbons) {
+      ctx.beginPath();
+      const y0 = H * rb.yBase + (sy - 0.5) * 60;
+      for (let x = -40; x <= W + 40; x += 28) {
+        const y = y0 + Math.sin(x * rb.freq + t * rb.speed * 60) * rb.amp + Math.cos(x * rb.freq * 0.5 - t * rb.speed * 35) * (rb.amp * 0.45);
+        if (x === -40) ctx.moveTo(x, y); else ctx.lineTo(x, y);
+      }
+      ctx.strokeStyle = rb.color;
+      ctx.lineWidth = rb.width;
+      ctx.lineCap = 'round';
+      ctx.filter = 'blur(42px)';
+      ctx.stroke();
+    }
+    ctx.restore();
+  }
+
+  function drawNeural() {
+    const cx = sx * W, cy = sy * H;
+    for (const s of stars) {
+      s.x += s.vx * s.z; s.y += s.vy * s.z;
+      if (s.x < -20) s.x = W + 20; if (s.x > W + 20) s.x = -20;
+      if (s.y < -20) s.y = H + 20; if (s.y > H + 20) s.y = -20;
+    }
+    for (let i = 0; i < stars.length; i++) {
+      const a = stars[i];
+      const dxC = a.x - cx, dyC = a.y - cy;
+      const distC = Math.hypot(dxC, dyC);
+      const boost = distC < 240 ? (1 - distC / 240) * 0.45 : 0;
+
+      for (let j = i + 1; j < stars.length; j++) {
+        const b = stars[j];
+        const d = Math.hypot(a.x - b.x, a.y - b.y);
+        if (d < 150) {
+          const alpha = (1 - d / 150) * (0.14 + boost * 0.35);
+          ctx.strokeStyle = `rgba(0, 210, 255, ${alpha.toFixed(3)})`;
+          ctx.lineWidth = 0.75;
+          ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke();
+        }
+      }
+      ctx.fillStyle = boost > 0.15
+        ? `rgba(255, 175, 64, ${(0.45 + boost).toFixed(2)})`
+        : `rgba(140, 225, 255, ${(0.22 + a.z * 0.4).toFixed(2)})`;
+      ctx.beginPath(); ctx.arc(a.x, a.y, a.r * a.z + boost * 1.4, 0, Math.PI * 2); ctx.fill();
+    }
+  }
+
+  function tick() {
+    t += 0.016;
+    sx += (mx - sx) * 0.06;
+    sy += (my - sy) * 0.06;
+
+    ctx.fillStyle = '#03050c';
+    ctx.fillRect(0, 0, W, H);
+
+    if (mode === 'hybrid' || mode === 'silk') drawSilk();
+    if (mode === 'hybrid' || mode === 'neural') drawNeural();
+
+    requestAnimationFrame(tick);
+  }
+  requestAnimationFrame(tick);
+})();
+</script>
+</body>
+</html>
