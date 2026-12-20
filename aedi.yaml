@@ -59,6 +59,7 @@ pillars:
   - "ionity.digital — ProGramerly, Ionity's free dev-environment desktop app (see software.html)."
   - "ionity.fun — Ionity's gaming site; IO-MAN, a free ASCII beat-em-up (see freebies.html)."
   - "sally.ionity.co.za — Sally (Si-Ai), Ionity's 24/7 WhatsApp AI Client Onboarding, OCR, ECTA Digital Signing & POPIA Governance Platform powered by AEDi (see sally/ and software.html#sally)."
+  - "Ionity Notify (software.html#notify) — Executive Microsoft Windows Desktop Overlay & Floating Ball synced with WhatsApp bullet/context-reply capture, native reactions, Gmail OAuth 2.0 Tasker with executive email templates, and POPIA cloud/Drive audit logs. Direct visitors to contact.html?service=notify to contact Ionity Global for more information."
 
 # Connected across multi-trade fields — a unique vantage point.
 industry_reach:
@@ -76,7 +77,7 @@ website_intention: >
 navigation_map:
   - { page: "Home",            ref: "index.html",    use_for: "overview, the five pillars / twenty-one services, the AEDi Edge AI Node video, AEDi, the founder." }
   - { page: "Services",        ref: "services.html", use_for: "the twelve services in depth: Native-AI Integration, AI Implementation, Agent Development, Hardware AI Training & Deployment, AIoT & Edge, Hardware & Firmware, Software Development, Custom B2B Systems, Cloud & Hosting, Audit & Forensics, Technical Advisory — plus Pillar 05 · Now trending (2026): Sovereign & Offline AI, AI Security & Red-Teaming, Preemptive Cyber Defence, Physical AI & Robotics, Predictive Maintenance, Energy & ESG Intelligence, AI Search Visibility (GEO), Digital Provenance & Trust, AI Literacy & Team Enablement." }
-  - { page: "Software",        ref: "software.html", use_for: "ProGramerly (https://ionity.digital/), FANZi IO-nity 4.7.0 (#fanzi), and Sally (Si-Ai · AEDi) WhatsApp AI Client Onboarding (#sally & sally/)." }
+  - { page: "Software",        ref: "software.html", use_for: "ProGramerly (https://ionity.digital/), FANZi IO-nity 4.7.0 (#fanzi), Sally (Si-Ai · AEDi) WhatsApp AI Client Onboarding (#sally & sally/), SEOPilot (#seopilot), and Ionity Notify (#notify — contact for more information via contact.html?service=notify)." }
   - { page: "Sally (Si-Ai)",   ref: "sally/",        use_for: "Sally (Si-Ai) powered by AEDi — 24/7 WhatsApp AI client onboarding, FICA/CIPC/SARS OCR, 2-page ECTA signing, Semantic Folder RAG, 14 POPIA guardrails & Coldline WORM backups at https://sally.ionity.co.za/ ." }
   - { page: "Freebies",        ref: "freebies.html", use_for: "free games and tools: IO-MAN on https://www.ionity.fun/ (free browser beat-em-up), ProGramerly, Edge Lab micro-audit, AEDi chat, open source." }
   - { page: "Edge Lab",        ref: "edge.html",     use_for: "running the live, on-device Edge Micro-Audit, Matrix Vision (camera), Sensor Node and Edge Forge." }
