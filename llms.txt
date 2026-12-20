@@ -37,6 +37,7 @@
 - [Cookie Policy](https://ionity.co.za/cookies/): Ionity Global Cookie Policy details essential browser storage, consent controls, and privacy-respecting preferences used on ionity.co.za.
 - [Terms of Use](https://ionity.co.za/terms/): Ionity Global Terms of Use govern access to ionity.co.za, software downloads, freebies, and intellectual property under South African law and Policy 986 AED.
 - [WRC Recorder Privacy Policy](https://ionity.co.za/wrc-privacy/): Privacy policy for WRC — WoW Record Combat by Ionity , confirming local-first combat log processing with zero unauthorized personal data collection.
+- [FANZi by Ionity Privacy Policy & Code Signing](https://ionity.co.za/fanzi-privacy/): Official Microsoft Store (`9MW490NDDHH6`) and desktop privacy policy and code-signing disclosure for FANZi by Ionity (`IonityGlobal.FANZibyIonity`), detailing local-first PC hardware telemetry (`%APPDATA%\FANZI`), optional opt-in cloud sync, and POPIA/GDPR compliance.
 
 ## Core Offerings & Flagship Products
 
