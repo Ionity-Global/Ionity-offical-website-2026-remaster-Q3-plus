@@ -61,3 +61,5 @@ Sitemap: https://ionity.co.za/sitemap.xml
 Sitemap: https://ionity.co.za/seo/sitemap-additive.xml
 # A2A v1.0.1 Agent Card: https://ionity.co.za/.well-known/agent-card.json
 # Agent Resource Discovery: https://ionity.co.za/.well-known/ard.json
+# Official MCP Registry Manifest: https://ionity.co.za/.well-known/mcp.json
+# Canonical Entity Feed: https://ionity.co.za/seo/canonical-entity.json

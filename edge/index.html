@@ -1,0 +1,394 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<base href="/">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Edge Lab — live, on-device micro-audit, vision &amp; sensors | Ionity</title>
+<meta name="description" content="Run a real, on-device diagnostic of your hardware and network — measured entirely in your browser, nothing transmitted. A live taste of how Ionity audits infrastructure.">
+<link rel="canonical" href="https://ionity.co.za/edge/">
+<!-- IONITY-HREFLANG:START -->
+<link rel="alternate" hreflang="en-ZA" href="https://ionity.co.za/edge/">
+<link rel="alternate" hreflang="en-US" href="https://ionity.co.za/edge/">
+<link rel="alternate" hreflang="en-GB" href="https://ionity.co.za/edge/">
+<link rel="alternate" hreflang="en" href="https://ionity.co.za/edge/">
+<link rel="alternate" hreflang="x-default" href="https://ionity.co.za/edge/">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="en_GB">
+<!-- IONITY-HREFLANG:END -->
+<meta name="theme-color" content="#07080D">
+<meta name="author" content="Johan Wilhelm van Antwerp — Ionity Global (Pty) Ltd">
+<meta name="generator" content="Ionity remaster build v19.2">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+<meta name="geo.region" content="ZA-GP">
+<meta name="geo.placename" content="Centurion, Gauteng, South Africa">
+<meta name="geo.position" content="-25.8603;28.1894">
+<meta name="ICBM" content="-25.8603, 28.1894">
+<meta name="ai-content-declaration" content="human-directed, AI-assisted">
+<link rel="me" href="https://www.linkedin.com/in/ionity">
+<link rel="me" href="https://orcid.org/0009-0005-7181-0347">
+<meta name="dmca-site-verification" content="S0hYZnZSRHl0dksxMFdTdkh0K3A1Zz090">
+<meta name="keywords" content="Ionity, Ionity Global, Ionity South Africa, Ionity AI, AEDi, Native-AI, AIoT, IoT, edge computing hardware, cloud hosting, software development, custom MCP, AI Reporting and Notifications, digital twins, website audit, digital forensics, Level of Effort, RuView, Wi-Fi sensing, automation, autonomous AI, mechanical engineering, electrotechnics, toolmaking, fabrication, rapid prototyping, product design, real-time sensing, edge nodes, FMCG, robotics, medical, aerospace, industrial, energy, household automation, security, B2B, B2G, B2C, Antwerp Designs, Johan Wilhelm van Antwerp, Solutionist, Tech-PUG, Design Engineer, Centurion">
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ionity Global">
+<meta property="og:title" content="Edge Micro-Audit — live, on-device | Ionity">
+<meta property="og:description" content="Run a real, on-device diagnostic of your hardware and network — measured entirely in your browser, nothing transmitted. A live taste of how Ionity audits infrastructure.">
+<meta property="og:url" content="https://ionity.co.za/edge/">
+<meta property="og:image" content="https://ionity.co.za/assets/og/social-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Ionity Global — Native-AI · AIoT · Cloud · Edge · Audit">
+<meta property="og:locale" content="en_ZA">
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Edge Micro-Audit — live, on-device | Ionity">
+<meta name="twitter:description" content="Run a real, on-device diagnostic of your hardware and network — measured entirely in your browser, nothing transmitted. A live taste of how Ionity audits infrastructure.">
+<meta name="twitter:image" content="https://ionity.co.za/assets/og/social-card.png">
+<meta name="twitter:image:alt" content="Ionity Global — Native-AI · AIoT · Cloud · Edge · Audit">
+<!-- Icons / PWA -->
+<link rel="icon" href="assets/img/favicon.ico?v=192" sizes="any">
+<link rel="icon" href="assets/img/favicon-64.png?v=192" type="image/png" sizes="64x64">
+<link rel="icon" href="assets/img/icon-192.png?v=192" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png?v=192">
+<link rel="manifest" href="manifest.json">
+<!-- Fonts (no cookies set; degrades to system) -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<!-- Model/3D CDNs — pre-resolved so the vision pipeline warms fast (warmed lazily, never blocks paint) -->
+<link rel="dns-prefetch" href="https://storage.googleapis.com">
+<link rel="preconnect" href="https://storage.googleapis.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&family=Chakra+Petch:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="assets/css/ionity.css?v=204">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://ionity.co.za/"},{"@type":"ListItem","position":2,"name":"Edge Micro-Audit","item":"https://ionity.co.za/edge.html"}]}</script>
+<!-- IONITY-HEAD-SEO:START -->
+    <link rel="search" type="application/opensearchdescription+xml" title="Search Ionity Global (Pty) Ltd | ionity.co.za" href="/opensearch.xml">
+    <link rel="alternate" type="text/plain" title="Ionity Global LLMs Guide" href="/llms.txt">
+    <link rel="alternate" type="text/plain" title="Ionity Global Full AI Dossier" href="/llms-full.txt">
+    <script type="application/ld+json" id="ionity-aeo-graph">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://ionity.co.za/#organization","name":"Ionity Global (Pty) Ltd","legalName":"Ionity (Pty) Ltd","alternateName":["Ionity Global","Ionity (Pty) Ltd","AEDI","AEDi","Antwerp Ecosystems Designs Ionity","Antwerp Designs"],"url":"https://ionity.co.za/","logo":{"@type":"ImageObject","url":"https://ionity-global-pty-ltd.github.io/ionity-assets/brand/logos/ionity-global-logo-primary.png"},"image":"https://ionity.co.za/assets/og/social-card.png","slogan":"Building Tomorrow, Today.","description":"South African Native-AI, Edge AI, AIoT, industrial automation, digital twin, cloud architecture, and software engineering company founded in 2018 by Johan Wilhelm van Antwerp. Operating at www.ionity.today and ionity.co.za; not affiliated with ionity.com.","foundingDate":"2018","founder":{"@id":"https://ionity.co.za/#founder"},"email":"info@ionity.today","telephone":"+27 64 699 9877","address":{"@type":"PostalAddress","addressLocality":"Centurion","addressRegion":"Gauteng","postalCode":"0157","addressCountry":"ZA"},"sameAs":["https://www.ionity.today/","https://ionity.co.za/","https://ionity-global-pty-ltd.github.io/ionity-assets/","https://github.com/Ionity-Global-Pty-Ltd","https://github.com/Ionity-Global","https://github.com/Antwerp-Ecosystem-Designs-Ionity","https://github.com/AntwerpDesignsIonity","https://www.linkedin.com/in/ionity","https://www.youtube.com/@Ionityglobal","https://www.youtube.com/channel/UCQz2VHGFGhtdRVJU1CWGPMA","https://www.gravatar.com/ionity"]},{"@type":"Person","@id":"https://ionity.co.za/#founder","name":"Johan Wilhelm van Antwerp","jobTitle":"Founder, CEO & Lead Ecosystems Architect","worksFor":{"@id":"https://ionity.co.za/#organization"},"url":"https://ionity-global-pty-ltd.github.io/ionity-assets/card/","identifier":{"@type":"PropertyValue","propertyID":"ORCID","value":"0009-0005-7181-0347"},"sameAs":["https://orcid.org/0009-0005-7181-0347","https://www.linkedin.com/in/johanvanantwerp","https://github.com/AntwerpDesignsIonity","https://x.com/JohanAntwerp","https://bsky.app/profile/antwerpdesigns.bsky.social","https://stackoverflow.com/users/30675785/johan-wilhelm-van-antwerp","https://www.gravatar.com/ionity"]},{"@type":"WebSite","@id":"https://ionity.co.za/#website","url":"https://ionity.co.za/","name":"Ionity Global (Pty) Ltd | ionity.co.za","inLanguage":"en-ZA","publisher":{"@id":"https://ionity.co.za/#organization"},"potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://ionity.co.za/search.html?q={search_term_string}"},"query-input":"required name=search_term_string"}},{"@type":"WebPage","@id":"https://ionity.co.za/edge.html#webpage","url":"https://ionity.co.za/edge.html","name":"Edge Lab — live, on-device micro-audit, vision & sensors | Ionity","description":"Run a real, on-device diagnostic of your hardware and network — measured entirely in your browser, nothing transmitted. A live taste of how Ionity audits infrastructure.","isPartOf":{"@id":"https://ionity.co.za/#website"},"about":{"@id":"https://ionity.co.za/#organization"},"dateModified":"2026-12-15","inLanguage":"en-ZA","breadcrumb":{"@id":"https://ionity.co.za/edge.html#breadcrumb"},"relatedLink":["https://ionity.co.za/software.html","https://ionity.co.za/services.html","https://ionity.co.za/about.html","https://ionity.co.za/faq.html","https://www.ionity.today/","https://ionity-global-pty-ltd.github.io/ionity-assets/"],"speakable":{"@type":"SpeakableSpecification","cssSelector":["h1",".ion-aeo-answer",".ion-faq-a"]}},{"@type":"BreadcrumbList","@id":"https://ionity.co.za/edge.html#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://ionity.co.za/"},{"@type":"ListItem","position":2,"name":"Edge Lab","item":"https://ionity.co.za/edge.html"}]},{"@type":"FAQPage","@id":"https://ionity.co.za/edge.html#faq","mainEntity":[{"@type":"Question","name":"Does Ionity Edge Lab upload my camera or audit data to a server?","acceptedAnswer":{"@type":"Answer","text":"No. Edge Lab executes entirely on-device inside your browser so your data stays private and local."}}]}]}</script>
+    <!-- IONITY-HEAD-SEO:END -->
+</head>
+<body>
+<canvas id="bg3d" aria-hidden="true"></canvas>
+<div class="bg-field" aria-hidden="true"></div>
+<div class="bg-grid" aria-hidden="true"></div>
+<div class="grain" aria-hidden="true"></div>
+<div class="crt-fx" aria-hidden="true"></div>
+<div class="crt-frame" aria-hidden="true"></div>
+<div class="progress-top" id="progressTop"></div>
+<div class="loader" id="loader" aria-hidden="true"><img class="mark" src="assets/img/ionity-anim.webp" onerror="this.onerror=null;this.src='assets/img/ai-mark-white.png?v=192';this.style.cssText='width:72px;height:72px'" alt="" width="280" height="147"><span class="lbl">Initialising edge…</span></div>
+
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav" id="nav">
+  <a class="brand" href="index.html" aria-label="Ionity Global home">
+    <img class="wm" src="assets/img/wordmark.png" alt="Ionity Global" width="87" height="58" decoding="async">
+  </a>
+  <nav class="nav-links" id="navLinks" aria-label="Primary">
+    <a href="index.html">Home</a>
+    <div class="nav-dd">
+      <button type="button" class="nav-dd-btn" aria-expanded="false" aria-haspopup="true">
+        <span>Explore</span>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+      </button>
+      <div class="nav-dd-menu">
+        <div class="nav-dd-panel">
+          <a href="services.html"><span>Services</span><i>→</i></a>
+          <a href="software.html"><span>Software</span><i>→</i></a>
+          <a href="about.html"><span>About &amp; Team</span><i>→</i></a>
+          <a href="compliance-global/"><span>Standards Globally</span><i>→</i></a>
+          <a href="deck/"><span>Deck</span><i>→</i></a>
+        </div>
+      </div>
+    </div>
+    <a href="contact.html">Contact</a>
+  </nav>
+  <div class="nav-cta">
+    <button class="icon-btn" data-sound-toggle title="Interface sound: off" aria-label="Toggle interface sound" aria-pressed="false">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H2v6h4l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/></svg>
+    </button>
+    <a class="btn btn-primary" href="contact.html">Start a project</a>
+    <button class="icon-btn burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="navLinks">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+  </div>
+</header>
+<main id="main">
+<section class="hero" style="min-height:54svh" data-act="Edge">
+  <div class="inner">
+    <span class="pill" style="margin-inline:auto"><span class="dot"></span> 100% on-device · no upload</span>
+    <h1 class="mt-1">The <span class="grad-text">Edge Lab</span>.</h1>
+    <p class="lead">Four live tools — micro-audit, matrix vision, sensor node and Edge Forge — running on <em>this</em> device, computed in your browser. No simulation. This is the honest, evidence-first lens Ionity brings to infrastructure — pointed, for a moment, at you.</p>
+  </div>
+</section>
+<section class="wrap" id="edge" data-act="Run scan">
+<div class="feature split reveal">
+  <div class="hud">
+    <div class="hud-head"><span class="t">ionity · edge micro-audit</span><span class="pill"><span class="dot"></span> on-device</span></div>
+    <div class="flex gap aic wrapf" style="justify-content:space-between">
+      <div><div class="k mono" style="font-size:.6rem;letter-spacing:.2em;color:var(--faint)">EDGE READINESS</div>
+        <div style="font-family:var(--f-display);font-size:3.2rem;font-weight:700;line-height:1" class="grad-text"><span id="edgeScore">··</span><span style="font-size:1rem;color:var(--faint)">/100</span></div></div>
+      <button class="btn btn-primary" id="edgeRun">Run edge scan <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+    </div>
+    <div class="metric-grid mt-2" id="edgeMetrics"></div>
+    <div class="terminal" id="edgeTerm" aria-live="polite"><div class="ln"><span class="ts">[ready]</span> press “Run edge scan” — all computation stays on this device.</div></div>
+  </div>
+  <div>
+    <h3>What it actually measures</h3>
+    <p class="mt-1">Real browser APIs and live in-browser measurements — GPU &amp; renderer, CPU threads, device memory, a compute benchmark, display refresh sampled from frame timing, measured network round-trips and throughput, battery and storage.</p>
+    <p class="note mt-2">Privacy by design: nothing is transmitted. The scan reads only what your browser already exposes and times work locally. This is the honest version of a “scan” — no fabricated radar, no fake device list.</p>
+  </div>
+</div></section>
+<hr class="divider wrap">
+<section class="wrap" id="vision" data-act="Matrix Vision">
+  <div class="section-head reveal"><span class="kicker">matrix vision</span><h2>See the room in <span class="grad-text">blue digits</span></h2><p>Enable your camera and Ionity renders the live view as matrix digits — entirely on-device. The frame is turned to glyphs and discarded; nothing is recorded or uploaded.</p></div>
+  
+<div class="feature split reveal">
+  <div class="hud mx-hud">
+    <div class="hud-head"><span class="t">ionity · vision matrix</span><span class="pill live"><span class="dot"></span> <span id="mxStatus" data-kind="idle">CAMERA OFF</span></span></div>
+    <div class="mx-stage" id="mxStage" tabindex="-1">
+      <video id="mxVideo" playsinline muted autoplay></video>
+      <canvas id="mxCanvas" width="384" height="288" aria-label="Live matrix camera view"></canvas>
+      <div class="mx-scanline" aria-hidden="true"></div>
+      <div class="mx-off" id="mxOff">CAMERA OFF</div>
+    </div>
+    <div class="metric-grid mt-2 mx-metrics" style="grid-template-columns:repeat(3,1fr)">
+      <div class="metric"><div class="k">PEOPLE</div><div class="v live" id="mxPeople">0</div></div>
+      <div class="metric"><div class="k">FACES</div><div class="v live" id="mxFaces">—</div></div>
+      <div class="metric"><div class="k">HANDS</div><div class="v live" id="mxHands">—</div></div>
+      <div class="metric"><div class="k">OBJECTS</div><div class="v live" id="mxObjects">0</div></div>
+      <div class="metric"><div class="k">PRESENCE</div><div class="v live" id="mxPresence">—</div></div>
+      <div class="metric"><div class="k">MOTION</div><div class="bar"><i id="mxMotion"></i></div></div>
+    </div>
+    <div class="metric mx-seen mt-1" style="grid-column:1/-1"><div class="k">SEEN</div><div class="v" id="mxLabels" style="font-size:.72rem;letter-spacing:.04em">—</div></div>
+  </div>
+  <div>
+    <h3>See the room in <span class="grad-text">matrix</span></h3>
+    <p class="mt-1">Motion detection · Recognition · Object detection. <strong>Anything is possible.</strong></p>
+    <div class="cta-row mt-2"><button class="btn btn-primary" id="mxStart" data-sfx="confirm">Enable camera <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button> <button class="btn btn-ghost" id="mxStop" hidden>Stop camera</button></div>
+    <p class="note mt-2" id="mxNote">100% on-device: the video never leaves your browser — it's drawn straight to a canvas as digits and discarded frame by frame. Nothing is recorded or uploaded. Camera permission is asked on tap; deny it and this simply stays off.</p>
+  </div>
+</div>
+</section>
+<hr class="divider wrap">
+<section class="wrap" id="sensor" data-act="Sensor Node">
+  <div class="section-head reveal"><span class="kicker">Edge sensing</span><h2>This device as an <span class="grad-text">Ionity node</span></h2><p>Wake the real sensors on your device — motion, tilt, compass, ambient light and live sound — the same signals our field nodes read.</p></div>
+  
+<div class="feature split reveal">
+  <div>
+    <h3>Your browser, as an <span class="grad-text">edge sensor node</span></h3>
+    <p class="mt-1">This is what an Ionity node does in the field — now in your hand. Tap to wake the real sensors on <em>this</em> device: motion, tilt &amp; compass, ambient light, and a live microphone sound meter. Readings are live and stay on-device.</p>
+    <div class="cta-row mt-2"><button class="btn btn-warm" id="snStart">Activate sensors <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div>
+    <p class="note mt-2">Sensors in action — locally, anywhere, anyplace.</p>
+  </div>
+  <div class="hud">
+    <div class="hud-head"><span class="t">edge node · this device</span><span class="pill live"><span class="dot"></span> <span id="snStatus" data-kind="idle">DORMANT</span></span></div>
+    <div class="sn-level"><div class="sn-horizon" id="snHorizon"></div><span class="sn-bubble" id="snBubble"></span></div>
+    <div class="metric-grid mt-2">
+      <div class="metric metric-graph"><div class="k">SOUND · dBFS — live spectrum<span class="v live" id="snSound" style="float:right">—</span></div><canvas class="sn-graph" id="snSoundGraph"></canvas></div>
+      <div class="metric"><div class="k">MOVEMENT · m/s</div><div class="bar"><i id="snVelBar"></i></div><div class="v" id="snVel">—</div></div>
+      <div class="metric"><div class="k">ACCEL · m/s²</div><div class="bar"><i id="snAccelBar"></i></div><div class="v" id="snAccel">—</div></div>
+      <div class="metric"><div class="k">TILT β/γ</div><div class="bar"><i id="snTiltBar"></i></div><div class="v live" id="snTilt">—</div></div>
+      <div class="metric"><div class="k">COMPASS</div><div class="bar"><i id="snHeadingBar"></i></div><div class="v live" id="snHeading">—</div></div>
+      <div class="metric"><div class="k">AMBIENT LIGHT</div><div class="bar"><i id="snLightBar"></i></div><div class="v" id="snLight">—</div></div>
+    </div>
+  </div>
+</div>
+</section>
+<hr class="divider wrap">
+<section class="wrap" id="forge" data-act="Edge Forge">
+  <div class="section-head reveal"><span class="kicker">edge forge · generative AIoT</span><h2>Forge a live <span class="grad-text">AIoT blueprint</span></h2><p>Name a real-world problem and AEDi designs a sensor → edge → AI → cloud architecture, drawn live in your browser. No backend, no upload — just Ionity's intelligence sketching how it would build it.</p></div>
+  <div class="feature split reveal" id="forgeStage">
+    <div class="hud forge-hud">
+      <div class="hud-head"><span class="t">ionity · edge forge</span><span class="pill live"><span class="dot"></span> AEDi</span></div>
+      <canvas class="forge-canvas" id="forgeCanvas" aria-label="Generated AIoT architecture diagram"></canvas>
+      <div class="forge-out"><strong class="forge-title" id="forgeTitle">Edge AIoT reference blueprint</strong><p class="forge-rationale" id="forgeRationale"></p></div>
+    </div>
+    <div>
+      <h3>Describe the system</h3>
+      <p class="mt-1">Pick a scenario or type your own — AEDi forges the topology in seconds, layer by layer.</p>
+      <div class="forge-chips mt-2">
+        <button class="forge-chip" data-prompt="Smart factory line that predicts machine failure before it happens">Predictive factory</button>
+        <button class="forge-chip" data-prompt="Cold-chain monitoring for medical vaccines across a fleet of trucks">Cold-chain medical</button>
+        <button class="forge-chip" data-prompt="Smart building occupancy, energy and security without cameras">Smart building</button>
+        <button class="forge-chip" data-prompt="Precision agriculture: soil, weather and irrigation automation on a remote farm">Precision farming</button>
+        <button class="forge-chip" data-prompt="Aerospace component traceability with predictive maintenance">Aerospace</button>
+      </div>
+      <div class="forge-input-row mt-2">
+        <input class="forge-input" id="forgeInput" type="text" maxlength="160" placeholder="e.g. monitor a remote water-treatment plant…" aria-label="Describe a scenario for Edge Forge">
+        <button class="btn btn-primary" id="forgeRun" data-sfx="confirm">Forge <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      </div>
+      <p class="note mt-2" id="forgeNote">AI-generated illustration, not final engineering · <a href="contact.html">Start a real project ↗</a></p>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="index.html"><img class="wm" src="assets/img/wordmark.png" alt="Ionity Global" width="114" height="76" loading="lazy" decoding="async"></a>
+        <p class="blurb">Ionity Global (Pty) Ltd — a Native-AI solutionist company delivering AI implementation, business AI solutions, cloud infrastructure, audits, AI reporting and notifications, and technical advisory. Grown from Antwerp Designs (2018).</p>
+        <p class="blurb mono" style="font-size:.66rem;margin-top:.8rem">Centurion, South Africa · <a href="tel:+27646999877" style="color:var(--cyan)">+27 646 999 877</a> · <a href="mailto:ai@ionity.today" style="color:var(--cyan)">ai@ionity.today</a></p>
+        <div class="socials">
+          <a href="https://www.linkedin.com/in/ionity" target="_blank" rel="noopener me" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V21h-4v-5.3c0-1.26-.02-2.9-1.77-2.9-1.77 0-2.04 1.38-2.04 2.8V21H9z"/></svg></a>
+          <a href="https://github.com/Ionity-Global" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48l-.01-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.46-1.11-1.46-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.36 1.09 2.94.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.6 9.6 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.69-4.57 4.94.36.31.68.92.68 1.85l-.01 2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2z"/></svg></a>
+          <a href="https://gravatar.com/ionity" target="_blank" rel="noopener me" aria-label="Gravatar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="10" r="3"/><path d="M6.2 18.8A4 4 0 0 1 10 16h4a4 4 0 0 1 3.8 2.9"/></svg></a>
+          <a href="https://wa.me/27646999877" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm0 18.13h-.01a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.11.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.24-8.23 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.82c0 4.54-3.69 8.23-8.23 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.5.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.47-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28z"/></svg></a>
+          <a href="mailto:ai@ionity.today" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h5>Services</h5>
+        <a href="services.html#native-ai">Native-AI Integration</a>
+        <a href="services.html#ai-implementation">AI Implementation</a>
+        <a href="services.html#agents">Agent Development</a>
+        <a href="services.html#hardware-ai">Hardware AI Training &amp; Deployment</a>
+        <a href="services.html#aiot">AIoT &amp; Edge</a>
+        <a href="services.html#hardware">Hardware &amp; Firmware</a>
+        <a href="services.html#software">Software Development</a>
+        <a href="services.html#b2b">Custom B2B Systems</a>
+        <a href="services.html#cloud">Cloud, Data &amp; Hosting</a>
+        <a href="services.html#audit">Audit &amp; Forensics</a>
+        <a href="services.html#advisory">Technical Advisory</a>
+      </div>
+      <div>
+        <h5>Now trending</h5>
+        <a href="services.html#sovereign-ai">Sovereign &amp; Offline AI</a>
+        <a href="services.html#ai-security">AI Security &amp; Red-Teaming</a>
+        <a href="services.html#cyber-defence">Preemptive Cyber Defence</a>
+        <a href="services.html#physical-ai">Physical AI &amp; Robotics</a>
+        <a href="services.html#predictive-maintenance">Predictive Maintenance</a>
+        <a href="services.html#energy-esg">Energy &amp; ESG Intelligence</a>
+        <a href="services.html#ai-visibility">AI Search Visibility (GEO)</a>
+        <a href="services.html#provenance">Digital Provenance &amp; Trust</a>
+        <a href="services.html#ai-literacy">AI Literacy &amp; Enablement</a>
+      </div>
+      <div>
+        <h5>Explore</h5>
+        <a href="software.html">Software · ProGramerly</a>
+        <a href="https://ionity.digital/" target="_blank" rel="noopener">ionity.digital ↗</a>
+        <a href="https://www.ionity.fun/" target="_blank" rel="noopener">ionity.fun ↗</a>
+        <a href="about.html">About &amp; AEDi</a>
+        <a href="faq.html">FAQ</a>
+        <a href="contact.html">Contact</a>
+        <a href="assets/docs/ionity-global-portfolio-v7.pdf" download="Ionity-Global-Portfolio-V7-Rev2.pdf" type="application/pdf">Download portfolio (PDF, 3.4 MB) ↓</a>
+        <a href="assets/docs/portfolio-johan-wilhelm-van-antwerp.pdf" download="Portfolio-Johan-Wilhelm-van-Antwerp.pdf" type="application/pdf">Founder portfolio — Johan (PDF) ↓</a>
+        <a href="https://github.com/Ionity-Global" target="_blank" rel="noopener">Open source ↗</a>
+      </div>
+      <div>
+        <h5>Trust</h5>
+        <a href="https://g.page/r/CaXosZijrycxEBE/review" target="_blank" rel="noopener noreferrer">★ Review us on Google ↗</a>
+        <a href="/press/">Entity &amp; Press Fact Sheet</a>
+        <a href="/software/comparisons/">Software Matrix</a>
+        <a href="/regions/europe-uk/">EU &amp; UK (GDPR · GMT+2)</a>
+        <a href="/regions/united-states/">USA &amp; Global B2B</a>
+        <a href="/regions/south-africa-africa/">South Africa &amp; Africa</a>
+        <a href="compliance-global/">Standards Globally</a>
+        <a href="world-standards/">World Standards</a>
+        <a href="gdpr/">International GDPR</a>
+        <a href="popia/">POPIA (SA)</a>
+        <a href="wipo/">WIPO &amp; IP</a>
+        <a href="deck/">Executive Deck</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="cookies.html">Cookie policy</a>
+        <a href="terms.html">Terms</a>
+        <a href="#" data-cookie-open>Cookie settings</a>
+        <a href="https://ionity.co.za/security.txt">Security</a>
+        <a href="https://ionity.co.za/llms.txt">llms.txt</a>
+      </div>
+    </div>
+    <p class="foot-verse">“Loof die Here, want Hy is goed; aan Sy liefde is daar geen einde nie. Sy trou duur van geslag tot geslag.”</p>
+    <div class="foot-base">
+      <p>© <span data-year>2026</span> Ionity Global (Pty) Ltd. All rights reserved. · Policy 986 AED</p>
+      <p>Built Native-AI · <a href="https://ionity.co.za/humans.txt">humans.txt</a> · ionity.co.za · <span class="ver-chip">v19.2</span></p>
+    </div>
+    <p class="foot-sally-legal" style="margin-top:.65rem;font-size:.72rem;opacity:.82;display:flex;flex-wrap:wrap;justify-content:center;gap:.4rem .85rem;text-align:center;">
+      <span>Sally Onboarding Legal:</span>
+      <a href="https://www.ionity.co.za/terms-sally">Terms &amp; Conditions</a>
+      <a href="https://www.ionity.co.za/terms-sally#compliance">Compliance</a>
+      <a href="https://www.ionity.co.za/terms-sally#data-retention">Data Retention</a>
+      <a href="https://www.ionity.co.za/terms-sally#popia-rights">POPIA Rights</a>
+      <a href="https://www.ionity.co.za/privacy-sally">Privacy Policy</a>
+      <a href="https://www.ionity.co.za/data-deletion-sally">Data Deletion</a>
+    </p>
+    <p class="foot-center">Ionity Global</p>
+  </div>
+</footer>
+
+<section class="cookie" id="cookie" role="dialog" aria-live="polite" aria-label="Cookie consent">
+  <h4>Cookies &amp; your choices</h4>
+  <p>We use a strictly-necessary cookie to remember this choice. Optional cookies stay <strong>off</strong> until you allow them. Read our <a href="cookies.html">cookie policy</a> and <a href="privacy.html">privacy notice</a>.</p>
+  <div id="cookieDetails" hidden>
+    <div class="cookie-toggles" id="cookieToggles"></div>
+  </div>
+  <div class="row">
+    <button class="btn btn-primary" id="ckAccept">Accept all</button>
+    <button class="btn btn-ghost" id="ckReject">Reject non-essential</button>
+    <button class="btn btn-ghost" id="ckCustomize">Customize</button>
+    <button class="btn btn-ghost" id="ckSave" style="display:none">Save choices</button>
+  </div>
+</section>
+<aside class="scroll-rail" id="scrollRail" aria-hidden="true"></aside>
+
+<!-- Trust badges (bottom-right): DMCA protection + Govchain registered-company -->
+<div class="trust-badges">
+  <a class="dmca-badge" href="https://www.dmca.com/Protection/Status.aspx?ID=d853202c-5fcd-41cd-aa39-a4b50ab5b5d4" target="_blank" rel="noopener" title="DMCA.com Protection Status">
+    <img src="https://images.dmca.com/Badges/dmca_protected_sml_120l.png?ID=d853202c-5fcd-41cd-aa39-a4b50ab5b5d4" alt="DMCA.com Protection Status" width="120" height="20" loading="lazy">
+  </a>
+  <a class="gov-badge" href="https://govchain.co.za" target="_blank" rel="noopener" title="Registered Company — verified by Govchain" aria-label="Registered company, verified by Govchain">
+    <span class="gov-head">
+      <svg class="gov-check" viewBox="0 0 24 24" fill="none" stroke="#0b0c10" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6"/></svg>
+      <span class="gov-txt"><span class="gov-reg">Registered</span><span class="gov-co">Company</span></span>
+    </span>
+    <span class="gov-bar">VERIFIED BY <strong>Govchain</strong></span>
+  </a>
+</div>
+
+<!-- AEDi on-site AI assistant -->
+<div class="aedi-wrap" id="aediWrap">
+  <button class="aedi-fab" id="aediToggle" aria-label="Chat with AEDi — Ionity AI" aria-expanded="false" title="Chat with AEDi">
+    <img class="aedi-fab-logo" src="assets/img/ai-mark-white.png?v=192" alt="" width="24" height="24" aria-hidden="true">
+    <span class="aedi-badge">AEDi</span>
+    <span class="aedi-pulse" aria-hidden="true"></span>
+  </button>
+  <div class="aedi-panel" id="aediPanel" role="dialog" aria-label="AEDi — Ionity AI" aria-hidden="true" hidden>
+    <div class="aedi-head">
+      <img class="aedi-head-logo" src="assets/img/ai-mark-white.png?v=192" alt="" width="22" height="22" aria-hidden="true">
+      <div>
+        <span class="aedi-name">AEDi</span>
+        <span class="aedi-sub">Automated Ecosystems Intelligence</span>
+      </div>
+      <div class="aedi-status"><span class="dot"></span><span id="aediStatusText">Online</span></div>
+      <button class="aedi-close" id="aediClose" aria-label="Close AEDi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+    </div>
+    <div class="aedi-messages" id="aediMessages"></div>
+    <div class="aedi-thumb" id="aediThumb" hidden></div>
+    <div class="aedi-input-row">
+      <button class="aedi-icon aedi-attach" id="aediAttach" aria-label="Attach an image"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><path d="M21.44 11.05 12.25 20.24a5 5 0 0 1-7.07-7.07l9.19-9.19a3 3 0 0 1 4.24 4.24l-9.2 9.19a1 1 0 0 1-1.41-1.41l8.49-8.49"/></svg></button>
+      <input class="aedi-file" id="aediFile" type="file" accept="image/*" hidden>
+      <input class="aedi-input" id="aediInput" type="text" placeholder="Ask AEDi — or “draw me…”, attach an image…" autocomplete="off" maxlength="500" aria-label="Message AEDi">
+      <button class="aedi-send" id="aediSend" aria-label="Send message"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="15" height="15"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg></button>
+    </div>
+    <p class="aedi-disc">AEDi by Ionity · text, code, images, vision &amp; web</p>
+  </div>
+</div>
+
+<script src="assets/js/ui-sound.js?v=192" defer></script>
+<script src="assets/js/cookies.js?v=192" defer></script>
+<script src="assets/js/core.js?v=204" defer></script>
+<script src="assets/js/refine.js?v=192" defer></script>
+<script src="assets/js/edge-diagnostics.js?v=192" defer></script>
+<script src="assets/js/matrix-cam.js?v=192" defer></script>
+<script src="assets/js/sensor-node.js?v=192" defer></script>
+<script src="assets/js/neural-gpu.js?v=192" defer></script>
+<script src="assets/js/disciplines-graph.js?v=192" defer></script>
+<script src="assets/js/edge-forge.js?v=192" defer></script>
+<script src="assets/js/aedi-chat.js?v=193" defer></script>
+<script>window.IonityGlitch=window.IonityGlitch||{};window.IonityGlitch.config={zIndex:3000};</script>
+<script src="assets/js/glitch.js?v=192" defer></script>
+<!-- Three.js WebGL backdrop (self-hosted bundle; degrades to CSS via html.no3d) -->
+<script defer src="assets/js/backdrop.bundle.js?v=193"></script>
+<!-- DMCA badge helper (makes the protection badge verifiable) -->
+<script src="https://images.dmca.com/Badges/DMCABadgeHelper.min.js" async></script>
+</body>
+</html>

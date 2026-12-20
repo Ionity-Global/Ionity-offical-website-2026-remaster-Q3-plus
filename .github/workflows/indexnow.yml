@@ -1,9 +1,7 @@
-name: IndexNow
+name: SEO Canonical Audit & IndexNow Syndication
 
-# Auto-submit the site's URLs to IndexNow (Bing · Yandex · Seznam · Naver · Yep)
-# on every content deploy, so changes get crawled in minutes instead of days.
-# The key file (5dea41546142f5de1ed02f0e76d56288.txt) lives at the site root.
-# No secrets needed — the IndexNow key is public by design.
+# Validates JSON-LD / MCP / Canonical NAP invariants and submits all canonical URLs
+# from sitemap.xml + seo/sitemap-additive.xml to IndexNow (Bing, ChatGPT Search, Copilot, Yandex, Seznam, Naver).
 
 on:
   push:
@@ -11,6 +9,11 @@ on:
     paths:
       - '**/*.html'
       - 'sitemap.xml'
+      - 'seo/**'
+      - 'llms*.txt'
+      - '.well-known/**'
+      - 'mcp/**'
+      - 'README*.md'
   workflow_dispatch: {}
 
 permissions:
@@ -21,27 +24,34 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  ping:
+  audit-and-ping:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Submit sitemap URLs to IndexNow
+
+      - name: Validate JSON-LD, MCP & Canonical Entity Schemas
+        run: |
+          set -euo pipefail
+          for f in .well-known/agent-card.json .well-known/ard.json .well-known/did.json .well-known/mcp.json mcp/server.json seo/entity-graph.jsonld seo/canonical-entity.json seo/directories-54-manifest.json; do
+            jq empty "$f"
+            echo "Validated $f"
+          done
+          grep -q "+27 64 699 9877" seo/entity-graph.jsonld
+          grep -q "0157" seo/entity-graph.jsonld
+
+      - name: Submit all Sitemap URLs to IndexNow Mesh
         run: |
           set -euo pipefail
           KEY=5dea41546142f5de1ed02f0e76d56288
           HOST=ionity.co.za
-          # pull every <loc> out of the sitemap so the list stays in sync automatically
-          urls=$(grep -oE '<loc>[^<]+</loc>' sitemap.xml | sed -E 's#</?loc>##g')
-          if [ -z "$urls" ]; then echo "No URLs found in sitemap.xml"; exit 1; fi
-          json=$(jq -nc \
-            --arg host "$HOST" \
-            --arg key "$KEY" \
-            --arg kl "https://$HOST/$KEY.txt" \
-            '{host:$host, key:$key, keyLocation:$kl, urlList:$ARGS.positional}' \
-            --args $urls)
-          echo "Payload: $json"
-          code=$(curl -s -o /tmp/resp -w "%{http_code}" -X POST "https://api.indexnow.org/indexnow" \
-            -H "Content-Type: application/json; charset=utf-8" --data "$json")
-          echo "IndexNow responded HTTP $code"; cat /tmp/resp || true
-          # 200 = accepted, 202 = received/queued; anything else is a failure
-          case "$code" in 200|202) echo "✅ submitted $(echo "$urls" | wc -l) URLs";; *) exit 1;; esac
+          urls=$(grep -hoE '<loc>[^<]+</loc>' sitemap.xml seo/sitemap-additive.xml | sed -E 's#</?loc>##g' | sort -u)
+          if [ -z "$urls" ]; then echo "No URLs found in sitemaps"; exit 1; fi
+          json=$(jq -nc             --arg host "$HOST"             --arg key "$KEY"             --arg kl "https://$HOST/$KEY.txt"             '{host:$host, key:$key, keyLocation:$kl, urlList:$ARGS.positional}'             --args $urls)
+          count=$(echo "$urls" | wc -l)
+          echo "Submitting $count unique canonical URLs to IndexNow..."
+          for endpoint in "https://api.indexnow.org/indexnow" "https://www.bing.com/indexnow"; do
+            code=$(curl -s -o /tmp/resp -w "%{http_code}" -X POST "$endpoint"               -H "Content-Type: application/json; charset=utf-8" --data "$json")
+            echo "$endpoint -> HTTP $code"
+            case "$code" in 200|202) ;; *) cat /tmp/resp || true; exit 1;; esac
+          done
+          echo "Successfully syndicated $count canonical URLs."

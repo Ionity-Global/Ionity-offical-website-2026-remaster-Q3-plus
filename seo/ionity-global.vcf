@@ -1,0 +1,13 @@
+BEGIN:VCARD
+VERSION:4.0
+FN:Ionity Global (Pty) Ltd
+ORG:Ionity Global (Pty) Ltd
+TITLE:Native-AI, Edge AIoT Hardware & Custom B2B Software Engineering
+TEL;TYPE=work,voice;VALUE=uri:tel:+27646999877
+EMAIL;TYPE=work:ai@ionity.today
+ADR;TYPE=work:;;Centurion;Gauteng;0157;South Africa
+GEO:geo:-25.8603,28.1894
+TZ:Africa/Johannesburg
+URL:https://ionity.co.za/
+NOTE:Ionity Global (Pty) Ltd is a Native-AI, Edge AIoT hardware, and custom B2B software engineering company headquartered in Centurion, South Africa, serving global enterprises with custom MCP servers, air-gapped POPIA/GDPR local LLMs, ESP32-S3/Hailo firmware, and technical audits (independent of IONITY GmbH EV charging).
+END:VCARD

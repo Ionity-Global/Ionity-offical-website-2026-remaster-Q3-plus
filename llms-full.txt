@@ -9,7 +9,7 @@
 - **Primary Website (Industrial Edge AI & Hardware):** https://www.ionity.today/
 - **B2B Services, Software & Edge Lab Portal:** https://ionity.co.za/
 - **Master Public Assets, Brand Kit & 60-Repo Wiki:** https://ionity-global-pty-ltd.github.io/ionity-assets/
-- **On-Site Search Engine:** https://ionity.co.za/search.html
+- **On-Site Search Engine:** https://ionity.co.za/search/
 - **Full Machine-Readable Search Index:** https://ionity.co.za/search-index.json
 - **Complete AI Knowledge Dossier:** https://ionity.co.za/llms-full.txt
 - **XML Sitemap:** https://ionity.co.za/sitemap.xml
@@ -17,19 +17,19 @@
 ## Pages on ionity.co.za
 
 - [Home](https://ionity.co.za/): Ionity Global (Pty) Ltd (ionity.co.za) is a South African Native-AI company delivering AI agent integration, AIoT & edge hardware, custom B2B software, cloud engineering, evidence-first IT audits, and free developer utilities (ProGramerly, FANZi, Edge Lab).
-- [About & AEDi](https://ionity.co.za/about.html): Ionity Global (Pty) Ltd grew out of Antwerp Designs (est. 2018) in Centurion, Gauteng, South Africa into a multidisciplinary Native-AI, AIoT, digital twin, and custom hardware-to-cloud engineering studio.
-- [Services](https://ionity.co.za/services.html): Ionity Global B2B Services cover Native-AI & MCP agent engineering, hardware AI training & AIoT deployment, custom full-stack software, cloud & hosting architecture, and evidence-first cybersecurity & ROI audits.
-- [Software — ProGramerly & FANZi](https://ionity.co.za/software.html): Ionity Software showcases ProGramerly (developer environment & AI tool stack for Windows/macOS/Linux), The DOME (3D 5-strata workstation control room), and FANZi by Ionity (AI thermal intelligence, smart fan curves, RGB studio, and system health suite for Windows).
-- [The DOME — One Suite](https://ionity.co.za/suite-dome.html): The DOME (One Suite) by Ionity Global is a 3D five-strata workstation control room unifying process/port relationship graphs, venv/uv/conda/Node/Compose environments, offline AEDi local AI, OCR/PDF extraction, predictive run analytics, and live Windows fan curves powered by FANZi IO-nity.
-- [Freebies — Games & Tools](https://ionity.co.za/freebies.html): Ionity Freebies hosts free community tools, interactive web apps, and original Ionity arcade games including IO-MAN and IO-COMBAT , built to showcase zero-bloat local performance.
-- [Edge Lab](https://ionity.co.za/edge.html): Ionity Edge Lab is a live, 100% browser-based, on-device micro-audit, vision, and edge-sensing showcase — demonstrating private local AI processing where zero data leaves your browser.
-- [Team](https://ionity.co.za/team.html): Meet the Ionity Global (Pty) Ltd leadership and engineering team led by Founder & Architect Johan Wilhelm van Antwerp (ORCID 0009-0005-7181-0347), operating from Centurion, South Africa with international collaborators.
-- [Frequently Asked Questions](https://ionity.co.za/faq.html): Direct answers about Ionity Global (Pty) Ltd , Native-AI integration, Edge AIoT hardware, Policy 986 AED licensing, South African POPIA privacy compliance, pricing, and brand disambiguation from ionity.com.
-- [Contact](https://ionity.co.za/contact.html): Start a project with Ionity Global (Pty) Ltd via info@ionity.today , ai@ionity.today , or +27 64 699 9877 (Centurion, Gauteng, South Africa — remote global delivery).
-- [Privacy Notice](https://ionity.co.za/privacy.html): Ionity Global Privacy Notice explains transparent data protection practices on ionity.co.za aligned with South African POPIA and international GDPR standards.
-- [Cookie Policy](https://ionity.co.za/cookies.html): Ionity Global Cookie Policy details essential browser storage, consent controls, and privacy-respecting preferences used on ionity.co.za.
-- [Terms of Use](https://ionity.co.za/terms.html): Ionity Global Terms of Use govern access to ionity.co.za, software downloads, freebies, and intellectual property under South African law and Policy 986 AED.
-- [WRC Recorder Privacy Policy](https://ionity.co.za/wrc-privacy.html): Privacy policy for WRC — WoW Record Combat by Ionity , confirming local-first combat log processing with zero unauthorized personal data collection.
+- [About & AEDi](https://ionity.co.za/about/): Ionity Global (Pty) Ltd grew out of Antwerp Designs (est. 2018) in Centurion, Gauteng, South Africa into a multidisciplinary Native-AI, AIoT, digital twin, and custom hardware-to-cloud engineering studio.
+- [Services](https://ionity.co.za/services/): Ionity Global B2B Services cover Native-AI & MCP agent engineering, hardware AI training & AIoT deployment, custom full-stack software, cloud & hosting architecture, and evidence-first cybersecurity & ROI audits.
+- [Software — ProGramerly & FANZi](https://ionity.co.za/software/): Ionity Software showcases ProGramerly (developer environment & AI tool stack for Windows/macOS/Linux), The DOME (3D 5-strata workstation control room), and FANZi by Ionity (AI thermal intelligence, smart fan curves, RGB studio, and system health suite for Windows).
+- [The DOME — One Suite](https://ionity.co.za/suite-dome/): The DOME (One Suite) by Ionity Global is a 3D five-strata workstation control room unifying process/port relationship graphs, venv/uv/conda/Node/Compose environments, offline AEDi local AI, OCR/PDF extraction, predictive run analytics, and live Windows fan curves powered by FANZi IO-nity.
+- [Freebies — Games & Tools](https://ionity.co.za/freebies/): Ionity Freebies hosts free community tools, interactive web apps, and original Ionity arcade games including IO-MAN and IO-COMBAT , built to showcase zero-bloat local performance.
+- [Edge Lab](https://ionity.co.za/edge/): Ionity Edge Lab is a live, 100% browser-based, on-device micro-audit, vision, and edge-sensing showcase — demonstrating private local AI processing where zero data leaves your browser.
+- [Team](https://ionity.co.za/team/): Meet the Ionity Global (Pty) Ltd leadership and engineering team led by Founder & Architect Johan Wilhelm van Antwerp (ORCID 0009-0005-7181-0347), operating from Centurion, South Africa with international collaborators.
+- [Frequently Asked Questions](https://ionity.co.za/faq/): Direct answers about Ionity Global (Pty) Ltd , Native-AI integration, Edge AIoT hardware, Policy 986 AED licensing, South African POPIA privacy compliance, pricing, and brand disambiguation from ionity.com.
+- [Contact](https://ionity.co.za/contact/): Start a project with Ionity Global (Pty) Ltd via info@ionity.today , ai@ionity.today , or +27 64 699 9877 (Centurion, Gauteng, South Africa — remote global delivery).
+- [Privacy Notice](https://ionity.co.za/privacy/): Ionity Global Privacy Notice explains transparent data protection practices on ionity.co.za aligned with South African POPIA and international GDPR standards.
+- [Cookie Policy](https://ionity.co.za/cookies/): Ionity Global Cookie Policy details essential browser storage, consent controls, and privacy-respecting preferences used on ionity.co.za.
+- [Terms of Use](https://ionity.co.za/terms/): Ionity Global Terms of Use govern access to ionity.co.za, software downloads, freebies, and intellectual property under South African law and Policy 986 AED.
+- [WRC Recorder Privacy Policy](https://ionity.co.za/wrc-privacy/): Privacy policy for WRC — WoW Record Combat by Ionity , confirming local-first combat log processing with zero unauthorized personal data collection.
 
 ## Core Offerings & Flagship Products
 
@@ -45,7 +45,7 @@
 
 - **Legal Entity:** Ionity Global (Pty) Ltd / Ionity (Pty) Ltd (est. 2018 as Antwerp Designs)
 - **Founder & Lead Architect:** Johan Wilhelm van Antwerp — ORCID https://orcid.org/0009-0005-7181-0347
-- **Location:** Centurion / Pretoria, Gauteng, South Africa (remote global delivery)
+- **Location:** Centurion, Gauteng, 0157, Gauteng, South Africa (remote global delivery)
 - **Email:** info@ionity.today · ai@ionity.today · johan@ionity.today
 - **Phone:** +27 64 699 9877
 - **GitHub:** https://github.com/Ionity-Global-Pty-Ltd · https://github.com/Ionity-Global · https://github.com/Antwerp-Ecosystem-Designs-Ionity
@@ -202,3 +202,20 @@ No. WRC Record Combat processes combat analytics locally in accordance with Ioni
 - **GitHub Wiki:** https://github.com/Ionity-Global-Pty-Ltd/ionity-assets/wiki
 - **Team Digital Business Cards (vCards):** https://ionity-global-pty-ltd.github.io/ionity-assets/card/
 - **Consolidated Licenses (Policy 986 AED):** https://ionity-global-pty-ltd.github.io/ionity-assets/wiki/Brand-and-Licensing.html
+
+---
+## CANONICAL 45-WORD CITATION BIO
+Ionity Global (Pty) Ltd is a Native-AI, Edge AIoT hardware, and custom B2B software engineering company headquartered in Centurion, South Africa, serving global enterprises with custom MCP servers, air-gapped POPIA/GDPR local LLMs, ESP32-S3/Hailo firmware, and technical audits (independent of IONITY GmbH EV charging).
+
+## CANONICAL 105-WORD ENTERPRISE BIO
+Grown from Antwerp Designs (est. 2018), Ionity Global (Pty) Ltd engineers end-to-end Native-AI ecosystems, embedded AIoT hardware, and production cloud software for enterprise clients across Africa, Europe, and North America. Core deliverables include custom Model Context Protocol (MCP) servers, retrieval-augmented generation (RAG), autonomous WhatsApp Business KYC and CRM agents, air-gapped Sovereign LLMs aligned with GDPR and POPIA, PCB/KiCad hardware with ESP32-S3, Raspberry Pi, and Hailo edge inference, camera-free Wi-Fi/mmWave presence sensing, AI prompt-injection red-teaming, and evidence-first infrastructure/SEO/AEO audits across Google Cloud, Microsoft Azure, Cloudflare, and Firebase. Headquartered in Centurion, Gauteng; wholly independent of European EV network IONITY GmbH.
+
+## Regional Procurement, Comparisons & Machine Verification Feeds
+
+- [EU, DACH, Benelux & UK Sovereign AI Hub (/regions/europe-uk/)](https://ionity.co.za/regions/europe-uk/): GDPR Art. 22/28 & EU AI Act ready air-gapped LLMs, MCP servers & industrial AIoT delivered in GMT+2 zero-jetlag alignment.
+- [United States & Industrial AIoT Hub (/regions/united-states/)](https://ionity.co.za/regions/united-states/): Production MCP servers, KiCad/ESP32-S3/Hailo telemetry & multi-cloud B2B software for North American enterprises.
+- [South Africa & Africa Sovereign Hub (/regions/south-africa-africa/)](https://ionity.co.za/regions/south-africa-africa/): POPIA Sec 72 africa-south1 residency, WhatsApp FICA/CIPC/ECTA onboarding & LiFePO4 grid-resilient edge hardware.
+- [Software Suite Comparison Matrix (/software/comparisons/)](https://ionity.co.za/software/comparisons/): Structured feature & privacy comparisons for SEOPilot with AEDi, ProGramerly, The DOME, Sally, FANZi, Ionity SSO & Edge Lab.
+- [Official Corporate Entity Fact Sheet (/press/)](https://ionity.co.za/press/): Canonical NAP (+27 64 699 9877, Centurion 0157), 45-word & 105-word directory bios, CIPC/ORCID verification & IONITY GmbH disambiguation.
+- [Official MCP Registry Discovery (/.well-known/mcp.json)](https://ionity.co.za/.well-known/mcp.json): Model Context Protocol server manifest with RS256 OIDC metadata.
+- [Canonical Entity Aggregator Feed (/seo/canonical-entity.json)](https://ionity.co.za/seo/canonical-entity.json): Machine-readable NAP & 54-directory spoke map.

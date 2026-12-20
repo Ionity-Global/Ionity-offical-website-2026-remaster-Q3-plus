@@ -10,28 +10,29 @@
       "name": "Ionity Global",
       "legalName": "Ionity Global (Pty) Ltd",
       "alternateName": [
-        "Ionity Global South Africa",
-        "Antwerp Designs (est. 2018)",
-        "Ionity (Pty) Ltd"
+        "Ionity Global (Pty) Ltd",
+        "Ionity",
+        "Ionity South Africa",
+        "AEDi",
+        "Antwerp Ecosystems Designs Ionity",
+        "Antwerp Designs (est. 2018)"
       ],
-      "disambiguatingDescription": "Independent South African and international Native-AI, Edge AIoT hardware, custom B2B software, cloud infrastructure, and technical audit company in Centurion, Gauteng \u2014 wholly unaffiliated with IONITY GmbH European EV charging.",
       "url": "https://ionity.co.za/",
-      "logo": "https://ionity.co.za/assets/img/wordmark.png",
-      "image": "https://ionity.co.za/assets/og/social-card.png",
-      "foundingDate": "2018",
-      "founder": {
-        "@type": "Person",
-        "@id": "https://ionity.co.za/#founder",
-        "name": "Johan Wilhelm van Antwerp",
-        "jobTitle": "Director & Lead Solutions Architect",
-        "sameAs": [
-          "https://orcid.org/0009-0005-7181-0347",
-          "https://www.linkedin.com/in/ionity",
-          "https://gravatar.com/ionity"
-        ]
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://ionity.co.za/assets/img/icon-512.png"
       },
-      "telephone": "+27-64-699-9877",
+      "image": "https://ionity.co.za/assets/og/social-card.png",
+      "slogan": "Building Tomorrow, Today — Native-AI automation across cloud & offline AI, into hardware.",
+      "description": "Grown from Antwerp Designs (est. 2018), Ionity Global (Pty) Ltd engineers end-to-end Native-AI ecosystems, embedded AIoT hardware, and production cloud software for enterprise clients across Africa, Europe, and North America. Core deliverables include custom Model Context Protocol (MCP) servers, retrieval-augmented generation (RAG), autonomous WhatsApp Business KYC and CRM agents, air-gapped Sovereign LLMs aligned with GDPR and POPIA, PCB/KiCad hardware with ESP32-S3, Raspberry Pi, and Hailo edge inference, camera-free Wi-Fi/mmWave presence sensing, AI prompt-injection red-teaming, and evidence-first infrastructure/SEO/AEO audits across Google Cloud, Microsoft Azure, Cloudflare, and Firebase. Headquartered in Centurion, Gauteng; wholly independent of European EV network IONITY GmbH.",
+      "disambiguatingDescription": "Ionity Global (Pty) Ltd (grown from Antwerp Designs, est. 2018) is an independent South African and international Native-AI, Edge AIoT hardware, custom B2B software, cloud infrastructure, and forensic audit engineering firm headquartered in Centurion, Gauteng, 0157, South Africa. Wholly unaffiliated with the European electric-vehicle charging joint venture IONITY GmbH (ionity.eu / ionity.com).",
+      "foundingDate": "2018",
+      "foundingLocation": {
+        "@type": "Place",
+        "name": "Centurion, Gauteng, South Africa"
+      },
       "email": "ai@ionity.today",
+      "telephone": "+27 64 699 9877",
       "priceRange": "$$$",
       "address": {
         "@type": "PostalAddress",
@@ -45,51 +46,114 @@
         "latitude": -25.8603,
         "longitude": 28.1894
       },
+      "contactPoint": [
+        {
+          "@type": "ContactPoint",
+          "contactType": "sales",
+          "email": "ai@ionity.today",
+          "telephone": "+27646999877",
+          "areaServed": [
+            "ZA",
+            "EU",
+            "GB",
+            "US",
+            "Worldwide"
+          ],
+          "availableLanguage": [
+            "en",
+            "af"
+          ]
+        }
+      ],
       "areaServed": [
         {
           "@type": "Country",
           "name": "South Africa"
         },
         {
-          "@type": "AdministrativeArea",
-          "name": "Gauteng"
-        },
-        {
           "@type": "Place",
           "name": "European Union"
         },
         {
-          "@type": "Place",
+          "@type": "Country",
           "name": "United Kingdom"
         },
         {
-          "@type": "Place",
+          "@type": "Country",
           "name": "United States"
         },
         {
           "@type": "Place",
-          "name": "Global"
+          "name": "Africa"
+        },
+        {
+          "@type": "Place",
+          "name": "Worldwide"
+        }
+      ],
+      "founder": {
+        "@id": "https://ionity.co.za/#founder"
+      },
+      "employee": [
+        {
+          "@type": "Person",
+          "name": "Johan Wilhelm van Antwerp",
+          "jobTitle": "Director & Founder — Lead Ecosystems Architect"
+        },
+        {
+          "@type": "Person",
+          "name": "Ian Jaco Raven",
+          "jobTitle": "Industrial Engineer, Partner"
+        },
+        {
+          "@type": "Person",
+          "name": "William Njabulo Kodua",
+          "jobTitle": "Shareholder, Partner"
+        },
+        {
+          "@type": "Person",
+          "name": "Dennis Grobler",
+          "jobTitle": "Tech Manager"
+        },
+        {
+          "@type": "Person",
+          "name": "Robin Mary du Toit",
+          "jobTitle": "Systems Administrator"
         }
       ],
       "knowsAbout": [
         "Native-AI Enterprise Integration",
         "Model Context Protocol (MCP) Zero-Trust Servers",
         "Retrieval-Augmented Generation (RAG)",
-        "POPIA Section 72 & GDPR Article 28 Air-Gapped Local LLMs",
-        "ESP32-S3, Hailo-8L & NVIDIA Jetson Edge AIoT Hardware",
-        "PCB & KiCad Hardware Design",
-        "AI Reporting and Notifications",
+        "POPIA Section 72 & GDPR Article 28 Air-Gapped Sovereign LLMs",
+        "ESP32-S3, Raspberry Pi, Hailo & Jetson Edge AIoT Hardware",
+        "KiCad PCB Design & LiFePO4 Power Systems",
+        "Camera-Free Wi-Fi CSI & 24GHz mmWave Presence Sensing",
+        "WhatsApp Business Cloud API KYC & ECTA Digital Onboarding",
         "AI Security & Prompt-Injection Red-Teaming",
-        "Technical SEO, Answer Engine Optimization (AEO/GEO) & A2A Agentic Discovery"
+        "Technical SEO, Answer Engine Optimization (AEO/GEO) & A2A Discovery"
       ],
       "sameAs": [
+        "https://ionity.co.za/",
+        "https://www.ionity.today/",
+        "https://seo.ionity.co.za/",
+        "https://sally.ionity.co.za/",
+        "https://sso.ionity.co.za/",
+        "https://taxpilot.co.za/",
+        "https://ionity.digital/",
+        "https://ionity.fun/",
+        "https://g.page/r/CaXosZijrycxEBE/review",
+        "https://play.google.com/store/apps/dev?id=5533935049198668445",
+        "https://orcid.org/0009-0005-7181-0347",
+        "https://www.linkedin.com/in/ionity",
+        "https://www.linkedin.com/in/johanvanantwerp",
         "https://github.com/Ionity-Global",
         "https://github.com/Ionity-Global-Pty-Ltd",
-        "https://www.linkedin.com/in/ionity",
-        "https://orcid.org/0009-0005-7181-0347",
-        "https://gravatar.com/ionity",
-        "https://www.ionity.today/",
-        "https://g.page/r/CaXosZijrycxEBE/review"
+        "https://github.com/Antwerp-Ecosystem-Designs-Ionity",
+        "https://github.com/AntwerpDesignsIonity",
+        "https://www.youtube.com/@Ionityglobal",
+        "https://www.youtube.com/channel/UCQz2VHGFGhtdRVJU1CWGPMA",
+        "https://gravatar.com/ionity"
       ]
     },
     {
@@ -100,7 +164,7 @@
       "publisher": {
         "@id": "https://ionity.co.za/#organization"
       },
-      "inLanguage": "en-ZA"
+      "inLanguage": "en"
     }
   ]
 }

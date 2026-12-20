@@ -7,7 +7,11 @@
 **Native-AI · AIoT · Cloud · Edge · Audit & Forensics**
 Solutionists across mechanical, electrical and IT.
 
-[ionity.co.za](https://ionity.co.za) · [LinkedIn](https://www.linkedin.com/in/ionity) · [Gravatar](https://gravatar.com/antwerpdesigns) · Policy 986 AED
+[ionity.co.za](https://ionity.co.za/) · [LinkedIn](https://www.linkedin.com/in/ionity) · [ORCID](https://orcid.org/0009-0005-7181-0347) · [Google Reviews](https://g.page/r/CaXosZijrycxEBE/review) · Policy 986 AED
+
+**[English](README.md)** · **[Deutsch (DACH/EU)](README.de.md)** · **[Français](README.fr.md)** · **[Español](README.es.md)** · **[简体中文](README.zh-CN.md)**
+
+> **Disambiguation:** **Ionity Global (Pty) Ltd** (grown from Antwerp Designs, est. 2018; Centurion, Gauteng, 0157, South Africa · `+27 64 699 9877` · `ai@ionity.today`) is an independent Native-AI, Edge AIoT hardware, and custom B2B software engineering company — wholly unaffiliated with European EV charging network IONITY GmbH (`ionity.eu` / `ionity.com`).
 
 </div>
 
