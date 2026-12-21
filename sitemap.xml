@@ -3,311 +3,332 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://ionity.co.za/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.00</priority>
     <image:image><image:loc>https://ionity.co.za/assets/og/social-card.png</image:loc></image:image>
   </url>
   <url>
     <loc>https://ionity.co.za/services/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.96</priority>
   </url>
   <url>
     <loc>https://ionity.co.za/software/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
     <image:image><image:loc>https://ionity.co.za/assets/img/software/seopilot-hero-1200x630.png</image:loc></image:image>
   </url>
   <url>
     <loc>https://ionity.co.za/software/comparisons/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.93</priority>
   </url>
   <url>
     <loc>https://ionity.co.za/sally/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.94</priority>
     <image:image><image:loc>https://ionity.co.za/assets/img/sally/sally-hero-1200x630.png</image:loc></image:image>
   </url>
   <url>
     <loc>https://ionity.co.za/about/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.92</priority>
   </url>
   <url>
     <loc>https://ionity.co.za/press/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.91</priority>
   </url>
   <url>
     <loc>https://ionity.co.za/services/native-ai-mcp-integration/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.94</priority>
   </url>
   <url>
     <loc>https://ionity.co.za/services/sovereign-offline-ai/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.94</priority>
   </url>
   <url>
     <loc>https://ionity.co.za/services/aiot-edge-hardware-firmware/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.94</priority>
   </url>
   <url>
     <loc>https://ionity.co.za/services/whatsapp-ai-onboarding-automation/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.93</priority>
   </url>
   <url>
     <loc>https://ionity.co.za/services/custom-b2b-software-cloud/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.93</priority>
   </url>
   <url>
     <loc>https://ionity.co.za/services/ai-security-red-teaming/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.92</priority>
   </url>
   <url>
     <loc>https://ionity.co.za/services/technical-seo-aeo-forensic-audits/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.93</priority>
   </url>
   <url>
     <loc>https://ionity.co.za/regions/europe-uk/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.92</priority>
   </url>
   <url>
     <loc>https://ionity.co.za/ai-pretoria/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.96</priority>
   </url>
   <url>
     <loc>https://ionity.co.za/ai-centurion/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
   </url>
   <url>
     <loc>https://ionity.co.za/ai-johannesburg/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
   </url>
   <url>
     <loc>https://ionity.co.za/ai-south-africa/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
   </url>
   <url>
     <loc>https://ionity.co.za/regions/united-states/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.92</priority>
   </url>
   <url>
     <loc>https://ionity.co.za/regions/south-africa-africa/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.92</priority>
   </url>
   <url>
     <loc>https://ionity.co.za/suite-dome/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
     <loc>https://ionity.co.za/edge/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.88</priority>
   </url>
   <url>
     <loc>https://ionity.co.za/freebies/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://ionity.co.za/team/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://ionity.co.za/faq/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.87</priority>
   </url>
   <url>
     <loc>https://ionity.co.za/contact/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.88</priority>
   </url>
   <url>
     <loc>https://ionity.co.za/wiki/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.89</priority>
   </url>
   <url>
     <loc>https://ionity.co.za/case-studies/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
     <loc>https://ionity.co.za/insights/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
     <loc>https://ionity.co.za/compliance-global/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.92</priority>
   </url>
   <url>
     <loc>https://ionity.co.za/world-standards/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
     <loc>https://ionity.co.za/gdpr/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
     <loc>https://ionity.co.za/popia/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
     <loc>https://ionity.co.za/wipo/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.89</priority>
   </url>
   <url>
     <loc>https://ionity.co.za/deck/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.91</priority>
   </url>
   <url>
     <loc>https://ionity.co.za/iam/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
   </url>
   <url>
     <loc>https://ionity.co.za/search/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.78</priority>
   </url>
   <url>
     <loc>https://ionity.co.za/privacy/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.45</priority>
   </url>
   <url>
     <loc>https://ionity.co.za/cookies/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.40</priority>
   </url>
   <url>
     <loc>https://ionity.co.za/terms/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.45</priority>
   </url>
   <url>
     <loc>https://ionity.co.za/wrc-privacy/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.40</priority>
   </url>
   <url>
     <loc>https://ionity.co.za/fanzi-privacy/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
     <loc>https://ionity.co.za/llms.txt</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://ionity.co.za/llms-full.txt</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://ionity.co.za/.well-known/agent-card.json</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.82</priority>
   </url>
   <url>
     <loc>https://ionity.co.za/.well-known/ard.json</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.82</priority>
   </url>
   <url>
     <loc>https://ionity.co.za/.well-known/mcp.json</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.84</priority>
   </url>
   <url>
     <loc>https://ionity.co.za/seo/canonical-entity.json</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
   </url>
   <url>
     <loc>https://ionity.co.za/assets/docs/ionity-global-portfolio-v7.pdf</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.65</priority>
   </url>
   <url>
     <loc>https://ionity.co.za/assets/docs/portfolio-johan-wilhelm-van-antwerp.pdf</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.60</priority>
   </url>
+  <url><loc>https://ionity.co.za/wiki/model-context-protocol-zero-trust/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.82</priority></url>
+  <url><loc>https://ionity.co.za/wiki/sovereign-ai/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.82</priority></url>
+  <url><loc>https://ionity.co.za/wiki/popia-section-72-ai-data-residency/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.82</priority></url>
+  <url><loc>https://ionity.co.za/wiki/rag-retrieval-augmented-generation/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.82</priority></url>
+  <url><loc>https://ionity.co.za/wiki/ai-agents/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.82</priority></url>
+  <url><loc>https://ionity.co.za/wiki/ai-red-teaming-prompt-injection/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.82</priority></url>
+  <url><loc>https://ionity.co.za/wiki/edge-aiot/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.82</priority></url>
+  <url><loc>https://ionity.co.za/wiki/esp32-s3-wifi-csi-mmwave-sensing/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.82</priority></url>
+  <url><loc>https://ionity.co.za/wiki/ecta-section-13-electronic-signatures/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.82</priority></url>
+  <url><loc>https://ionity.co.za/wiki/whatsapp-business-ai-agents/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.82</priority></url>
+  <url><loc>https://ionity.co.za/wiki/answer-engine-optimization/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.82</priority></url>
+  <url><loc>https://ionity.co.za/wiki/generative-engine-optimization/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.82</priority></url>
+  <url><loc>https://ionity.co.za/wiki/llms-txt/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.82</priority></url>
+  <url><loc>https://ionity.co.za/wiki/agent2agent-a2a-ard-discovery/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.82</priority></url>
+  <url><loc>https://ionity.co.za/wiki/zero-mutation-additive-seo/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.82</priority></url>
+  <url><loc>https://ionity.co.za/insights/popia-compliant-local-llm-architecture/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.88</priority></url>
+  <url><loc>https://ionity.co.za/insights/mcp-server-zero-trust-checklist/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.88</priority></url>
+  <url><loc>https://ionity.co.za/insights/offline-first-edge-ai-node/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.88</priority></url>
+  <url><loc>https://ionity.co.za/insights/camera-free-presence-sensing-esp32-mmwave/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.88</priority></url>
+  <url><loc>https://ionity.co.za/insights/prompt-injection-vectors-rag-audits/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.88</priority></url>
+  <url><loc>https://ionity.co.za/software/seopilot/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.93</priority></url>
 </urlset>
