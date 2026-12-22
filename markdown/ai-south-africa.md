@@ -5,6 +5,8 @@
 > **Publisher:** Ionity Global (Pty) Ltd · Centurion, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
 > **Last updated:** 2026-12-22 · Policy 986 AED
 
+Looking for an **AI agency in South Africa** that ships real systems? Ionity Global is an AI agency and engineering firm headquartered in Centurion, serving Pretoria, Johannesburg, Cape Town, Durban and international clients with AI automation, agents, custom software and edge IoT.
+
 Pretoria · Centurion · Johannesburg · Cape Town · Durban · Nationwide ZA
 
 **Ionity Global (Pty) Ltd** (grown from Antwerp Designs, est. 2018 in Centurion, Gauteng · `+27 64 699 9877`) is an independent South African Native-AI, custom B2B software, and Edge AIoT hardware company delivering **POPIA Section 72 compliant AI automation** across Pretoria, Johannesburg, Cape Town, Durban, and international corridors (wholly unaffiliated with European EV charging network IONITY GmbH).

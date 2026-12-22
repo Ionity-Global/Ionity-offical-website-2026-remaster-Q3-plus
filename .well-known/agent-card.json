@@ -80,7 +80,7 @@
   "markdown": {
     "agentGuide": "https://ionity.co.za/agents.md",
     "directory": "https://ionity.co.za/markdown/index.md",
-    "count": 86,
+    "count": 87,
     "note": "Every indexable page has a clean Markdown mirror at /markdown/<slug>.md and declares rel=alternate type=text/markdown in HTML."
   },
   "mcpServers": [

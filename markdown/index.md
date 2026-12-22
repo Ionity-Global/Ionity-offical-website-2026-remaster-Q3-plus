@@ -102,3 +102,7 @@
 - [Deploying Air-Gapped Local LLMs On-Premise for Full POPIA Sec 72 & GDPR Data Residency](https://ionity.co.za/markdown/insights-popia-compliant-local-llm-architecture.md) — A layered blueprint for running large language models in South Africa while keeping personal information inside a POPIA-aligned environment. _(HTML: https://ionity.co.za/insights/popia-compliant-local-llm-architecture/)_
 - [Red-Teaming Enterprise RAG & Agent Pipelines: 7 Prompt-Injection Vectors Found in Audits](https://ionity.co.za/markdown/insights-prompt-injection-vectors-rag-audits.md) — Seven prompt-injection and data-leakage vectors found in production RAG and agent audits, and the controls that close them. _(HTML: https://ionity.co.za/insights/prompt-injection-vectors-rag-audits/)_
 - [WhatsApp Business API pricing in South Africa: what you actually pay](https://ionity.co.za/markdown/insights-whatsapp-business-api-pricing-south-africa.md) — WhatsApp Business API costs in South Africa combine Meta’s conversation-based fees (which vary by category and market), a business solution provider… _(HTML: https://ionity.co.za/insights/whatsapp-business-api-pricing-south-africa/)_
+
+## Other pages
+
+- [Scope — Terms & Conditions](https://ionity.co.za/markdown/terms-scope.md) — Terms & Conditions for Scope — Forensic Software Analysis by Ionity Global (Pty) Ltd: authorised use, Scope Drive, privacy and POPIA, third-party software, desk _(HTML: https://www.ionity.co.za/terms-scope/)_

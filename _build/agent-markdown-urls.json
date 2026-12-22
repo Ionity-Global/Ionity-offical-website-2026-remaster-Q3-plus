@@ -175,6 +175,11 @@
     "canonical": "https://ionity.co.za/wipo/"
   },
   {
+    "slug": "terms-scope",
+    "md": "https://ionity.co.za/markdown/terms-scope.md",
+    "canonical": "https://www.ionity.co.za/terms-scope/"
+  },
+  {
     "slug": "wiki-model-context-protocol-zero-trust",
     "md": "https://ionity.co.za/markdown/wiki-model-context-protocol-zero-trust.md",
     "canonical": "https://ionity.co.za/wiki/model-context-protocol-zero-trust/"
