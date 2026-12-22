@@ -116,12 +116,12 @@ ul { list-style:none; }
 /* ------------------------------------------------------------- TYPOGRAPHY -- */
 h1,h2,h3,h4 { font-family:var(--f-display); font-weight:700; line-height:1.05; letter-spacing:-.02em; }
 /* technical/industrial display headings (Chakra Petch) — distinctive, readable */
-h1, h2, .portal-main h2, .section-head h2 {
+h1, h2, .portal-main h1, .portal-main h2, .section-head h2 {
   font-family:var(--f-stencil); font-weight:600; letter-spacing:.005em; line-height:1.15;
   text-transform:uppercase;
 }
 h1 { font-weight:700; }
-.portal-main h2 { letter-spacing:.015em; }
+.portal-main h1, .portal-main h2 { letter-spacing:.015em; }
 h1 { font-size:var(--step-4); }
 h2 { font-size:var(--step-3); }
 h3 { font-size:var(--step-2); }
@@ -426,7 +426,7 @@ main > section { scroll-margin-top: calc(var(--nav-h) + var(--crt-bezel)); }
 .portal { display:flex; flex-direction:column; align-items:center; text-align:center; gap:.45rem; }
 .portal-main { z-index:3; }
 .portal-kicker { font-family:var(--f-mono); font-size:.7rem; letter-spacing:.34em; text-transform:uppercase; color:var(--cyan); }
-.portal-main h2 { font-size:clamp(1.3rem,.9rem + 1.7vw,2.15rem); line-height:1.12; letter-spacing:-.01em; margin:.1rem 0 .25rem; }
+.portal-main h1, .portal-main h2 { font-size:clamp(1.3rem,.9rem + 1.7vw,2.15rem); line-height:1.12; letter-spacing:-.01em; margin:.1rem 0 .25rem; }
 .portal-main p { font-size:var(--step--1); color:var(--muted); max-width:40ch; margin:.65rem auto 0; }
 /* "Talk to AEDi" CTA removed everywhere — the floating chat FAB launches AEDi */
 .aedi-cta { display:none; }

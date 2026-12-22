@@ -421,3 +421,105 @@ URL: https://ionity.co.za/af/aeo-sigbaarheid/
 Summary: Die AEO Visibility Engine van Ionity Global maak jou besigheid sigbaar in Google én in KI-antwoordmasjiene soos ChatGPT, Perplexity, Copilot en Google AI Mode. Ons oudit jou webwerf uit 100, voeg die masjienleesbare laag en antwoordblaaie by wat KI-assistente soek — sonder om jou bestaande ontwerp te verander — en rapporteer die voor-en-na.
 Sections: Wat die AEO Visibility Engine insluit | Veilig vir jou webwerf | Bewys op ons eie platforms | Algemene vrae
 
+# Expansion Batch: Wiki Terms, Guides, City & Industry Pages (added 2026-12-22)
+
+## AI Automation
+URL: https://ionity.co.za/wiki/ai-automation/
+Summary: AI automation uses artificial intelligence — language models, document understanding, classification and agents — inside business workflows so software can read unstructured information, decide next steps and act across systems with less human effort.
+Sections: What AI automation includes | How to start safely | Frequently Asked Buyer Questions
+
+## WhatsApp Business API
+URL: https://ionity.co.za/wiki/whatsapp-business-api/
+Summary: The WhatsApp Business API (now delivered through the WhatsApp Cloud API) lets a business send and receive WhatsApp messages programmatically via webhooks, with verified templates, interactive buttons and automated workflows connected to its own CRM or backend.
+Sections: What it enables | Pricing and compliance | Frequently Asked Buyer Questions
+
+## AI Voice Agents
+URL: https://ionity.co.za/wiki/ai-voice-agents/
+Summary: AI voice agents combine speech recognition, a language model and speech synthesis so callers can speak naturally to a business, get accurate answers from approved knowledge and complete tasks such as booking, screening or routing to a human.
+Sections: Where voice agents help | What to plan for | Frequently Asked Buyer Questions
+
+## Prompt Engineering
+URL: https://ionity.co.za/wiki/prompt-engineering/
+Summary: Prompt engineering is the practice of designing instructions, examples and context for a large language model so it produces accurate, consistent and safe outputs — including how it uses tools, admits uncertainty and formats its answers for downstream systems.
+Sections: What good prompts contain | Why prompts are not enough on their own | Frequently Asked Buyer Questions
+
+## Fine-Tuning (LLMs)
+URL: https://ionity.co.za/wiki/fine-tuning/
+Summary: Fine-tuning adapts a pre-trained language model to a specific style, format or narrow task by training it further on curated examples, changing the model weights rather than only the prompt.
+Sections: When fine-tuning helps | When to use RAG instead | Frequently Asked Buyer Questions
+
+## Digital Twin
+URL: https://ionity.co.za/wiki/digital-twin/
+Summary: A digital twin is a live virtual model of a physical asset, process or facility, kept synchronised with real-time sensor data so teams can monitor performance, simulate changes and predict problems before they happen.
+Sections: What a practical digital twin needs | Where Ionity applies it | Frequently Asked Buyer Questions
+
+## Predictive Maintenance
+URL: https://ionity.co.za/wiki/predictive-maintenance/
+Summary: Predictive maintenance uses sensor data and machine-learning models to estimate when equipment is likely to fail, so maintenance happens just in time instead of on a fixed schedule or after a breakdown.
+Sections: How it works | Why edge AI matters | Frequently Asked Buyer Questions
+
+## Edge Computing
+URL: https://ionity.co.za/wiki/edge-computing/
+Summary: Edge computing processes data close to where it is created — on devices, gateways or local servers — instead of sending everything to a distant cloud, reducing latency, bandwidth cost and privacy exposure while keeping systems running without connectivity.
+Sections: Why edge computing matters | Where Ionity builds it | Frequently Asked Buyer Questions
+
+## Zero-Trust Security
+URL: https://ionity.co.za/wiki/zero-trust-security/
+Summary: Zero-trust security assumes no user, device or AI agent is inherently trusted: every request is authenticated, authorised for least privilege and logged, whether it comes from outside the network or from inside it.
+Sections: Core principles | Zero trust for AI | Frequently Asked Buyer Questions
+
+## Structured Data (Schema.org)
+URL: https://ionity.co.za/wiki/structured-data/
+Summary: Structured data is machine-readable markup — most commonly JSON-LD using Schema.org vocabulary — added to a page to describe entities such as an organisation, service, product, FAQ or person so search engines and AI assistants can understand facts without guessing.
+Sections: Why it matters for SEO and AEO | Rules of thumb | Frequently Asked Buyer Questions
+
+## WhatsApp Business API pricing in South Africa: what you actually pay
+URL: https://ionity.co.za/insights/whatsapp-business-api-pricing-south-africa/
+Summary: WhatsApp Business API costs in South Africa combine Meta’s conversation-based fees (which vary by category and market), a business solution provider fee for hosting and tooling, and the cost of any custom automation you build. Template marketing messages cost more than service replies, and automation lowers cost per outcome by replacing manual handling.
+Sections: The three cost layers | How to keep it economical | Frequently Asked Buyer Questions
+
+## How to choose an AI consultant in South Africa
+URL: https://ionity.co.za/insights/how-to-choose-an-ai-consultant-south-africa/
+Summary: Choose an AI consultant in South Africa by checking three things: vendor-neutral advice, proof of delivery (not just slides), and POPIA-aware architecture. Ask for a fixed-scope assessment, a data-flow map and an implementation plan your own team can execute or that the consultant can build.
+Sections: Questions that reveal real capability | Red flags | Frequently Asked Buyer Questions
+
+## AEO vs GEO vs SEO: what’s the difference?
+URL: https://ionity.co.za/insights/aeo-vs-geo-vs-seo/
+Summary: SEO earns rankings in classic search results. AEO (Answer Engine Optimization) structures content and machine-readable files so AI assistants can extract and cite your answers. GEO (Generative Engine Optimization) is the broader discipline of increasing how often a brand is mentioned in AI-generated answers across ChatGPT, Perplexity, Copilot and Google AI Mode.
+Sections: Side by side | They share one foundation | Frequently Asked Buyer Questions
+
+## How to get cited in AI search: 9-step AEO checklist
+URL: https://ionity.co.za/insights/how-to-get-cited-in-ai-search/
+Summary: To get cited in AI search engines, make your business facts easy to verify and reuse: publish a connected entity graph, keep pages crawlable without JavaScript, add llms.txt and answer-first pages for real buyer questions, and corroborate the same facts across reviews, directories and press.
+Sections: The 9-step checklist | Frequently Asked Buyer Questions
+
+## Custom MCP server development: what to expect
+URL: https://ionity.co.za/insights/custom-mcp-server-development-guide/
+Summary: A custom Model Context Protocol (MCP) server exposes approved tools, data and workflows to AI assistants and agents through a typed JSON-RPC interface. A production build takes one to four weeks and covers authentication, least-privilege tools, audit logging, testing and deployment alongside your existing systems.
+Sections: Typical project phases | What it costs and saves | Frequently Asked Buyer Questions
+
+## AI Company in Durban
+URL: https://ionity.co.za/ai-durban/
+Summary: Ionity Global is a South African AI and software engineering company serving Durban and KwaZulu-Natal. We build AI automation, WhatsApp AI agents, custom MCP servers, POPIA-compliant local LLMs, web software and edge IoT — with remote delivery and on-site workshops when needed.
+Sections: What Durban businesses ask us for | Why Durban clients choose Ionity | Frequently Asked Buyer Questions
+
+## AI Company in Cape Town
+URL: https://ionity.co.za/ai-cape-town/
+Summary: Ionity Global is a South African AI and software engineering company serving Cape Town and the Western Cape. We build AI automation, WhatsApp AI agents, custom MCP servers, POPIA-compliant local LLMs, web software and edge IoT — with remote delivery and on-site workshops when needed.
+Sections: What Cape Town businesses ask us for | Why Cape Town clients choose Ionity | Frequently Asked Buyer Questions
+
+## AI Company in Sandton
+URL: https://ionity.co.za/ai-sandton/
+Summary: Ionity Global is a South African AI and software engineering company serving Sandton and Johannesburg and Gauteng business districts. We build AI automation, WhatsApp AI agents, custom MCP servers, POPIA-compliant local LLMs, web software and edge IoT — with remote delivery and on-site workshops when needed.
+Sections: What Sandton businesses ask us for | Why Sandton clients choose Ionity | Frequently Asked Buyer Questions
+
+## AI for Recruitment & Staffing Agencies in South Africa
+URL: https://ionity.co.za/for/recruitment/
+Summary: Ionity Global helps South African recruitment and staffing agencies automate candidate onboarding over WhatsApp, process CVs and compliance documents with private OCR, publish JobPosting structured data, and get new job pages indexed fast using IndexNow plus the optional Google Indexing API.
+Sections: Where AI saves recruiters real hours | Why job pages need special indexing | Frequently Asked Buyer Questions
+
+## AI for Law Firms in South Africa
+URL: https://ionity.co.za/for/legal/
+Summary: Ionity Global builds POPIA-aware AI for South African law firms: air-gapped or in-region local LLMs for confidential documents, retrieval-augmented research over approved matter files, and WhatsApp client onboarding with audit trails — keeping privileged information inside the firm’s control.
+Sections: What we build for legal teams | Why local and POPIA-first matters for legal data | Frequently Asked Buyer Questions
+
