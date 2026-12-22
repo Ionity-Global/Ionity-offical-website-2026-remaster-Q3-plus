@@ -1,9 +1,9 @@
 {
-  "name": "AEDi \u2014 Ionity Global Engineering Intake & Architecture Agent",
+  "name": "AEDi — Ionity Global Engineering Intake & Architecture Agent",
   "description": "Official Native-AI technical scoping and discovery agent for Ionity Global (Pty) Ltd (Centurion, Gauteng, South Africa; independent of and unaffiliated with IONITY GmbH European EV charging).",
   "version": "1.0.1",
   "url": "https://ionity.co.za/",
-  "documentationUrl": "https://ionity.co.za/llms.txt",
+  "documentationUrl": "https://ionity.co.za/agents.md",
   "provider": {
     "organization": "Ionity Global (Pty) Ltd",
     "url": "https://ionity.co.za/",
@@ -76,5 +76,19 @@
         "forensics"
       ]
     }
-  ]
+  ],
+  "markdown": {
+    "agentGuide": "https://ionity.co.za/agents.md",
+    "directory": "https://ionity.co.za/markdown/index.md",
+    "count": 86,
+    "note": "Every indexable page has a clean Markdown mirror at /markdown/<slug>.md and declares rel=alternate type=text/markdown in HTML."
+  },
+  "mcpServers": [
+    {
+      "name": "seopilot-mcp",
+      "url": "https://seo.ionity.co.za/api/mcp",
+      "docs": "https://seo.ionity.co.za/mcp/"
+    }
+  ],
+  "updated": "2026-12-22"
 }

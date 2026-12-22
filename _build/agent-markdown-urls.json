@@ -1,0 +1,432 @@
+[
+  {
+    "slug": "home",
+    "md": "https://ionity.co.za/markdown/home.md",
+    "canonical": "https://ionity.co.za/"
+  },
+  {
+    "slug": "services",
+    "md": "https://ionity.co.za/markdown/services.md",
+    "canonical": "https://ionity.co.za/services/"
+  },
+  {
+    "slug": "software",
+    "md": "https://ionity.co.za/markdown/software.md",
+    "canonical": "https://ionity.co.za/software/"
+  },
+  {
+    "slug": "software-comparisons",
+    "md": "https://ionity.co.za/markdown/software-comparisons.md",
+    "canonical": "https://ionity.co.za/software/comparisons/"
+  },
+  {
+    "slug": "sally",
+    "md": "https://ionity.co.za/markdown/sally.md",
+    "canonical": "https://ionity.co.za/sally/"
+  },
+  {
+    "slug": "about",
+    "md": "https://ionity.co.za/markdown/about.md",
+    "canonical": "https://ionity.co.za/about/"
+  },
+  {
+    "slug": "press",
+    "md": "https://ionity.co.za/markdown/press.md",
+    "canonical": "https://ionity.co.za/press/"
+  },
+  {
+    "slug": "services-native-ai-mcp-integration",
+    "md": "https://ionity.co.za/markdown/services-native-ai-mcp-integration.md",
+    "canonical": "https://ionity.co.za/services/native-ai-mcp-integration/"
+  },
+  {
+    "slug": "services-sovereign-offline-ai",
+    "md": "https://ionity.co.za/markdown/services-sovereign-offline-ai.md",
+    "canonical": "https://ionity.co.za/services/sovereign-offline-ai/"
+  },
+  {
+    "slug": "services-aiot-edge-hardware-firmware",
+    "md": "https://ionity.co.za/markdown/services-aiot-edge-hardware-firmware.md",
+    "canonical": "https://ionity.co.za/services/aiot-edge-hardware-firmware/"
+  },
+  {
+    "slug": "services-whatsapp-ai-onboarding-automation",
+    "md": "https://ionity.co.za/markdown/services-whatsapp-ai-onboarding-automation.md",
+    "canonical": "https://ionity.co.za/services/whatsapp-ai-onboarding-automation/"
+  },
+  {
+    "slug": "services-custom-b2b-software-cloud",
+    "md": "https://ionity.co.za/markdown/services-custom-b2b-software-cloud.md",
+    "canonical": "https://ionity.co.za/services/custom-b2b-software-cloud/"
+  },
+  {
+    "slug": "services-ai-security-red-teaming",
+    "md": "https://ionity.co.za/markdown/services-ai-security-red-teaming.md",
+    "canonical": "https://ionity.co.za/services/ai-security-red-teaming/"
+  },
+  {
+    "slug": "services-technical-seo-aeo-forensic-audits",
+    "md": "https://ionity.co.za/markdown/services-technical-seo-aeo-forensic-audits.md",
+    "canonical": "https://ionity.co.za/services/technical-seo-aeo-forensic-audits/"
+  },
+  {
+    "slug": "regions-europe-uk",
+    "md": "https://ionity.co.za/markdown/regions-europe-uk.md",
+    "canonical": "https://ionity.co.za/regions/europe-uk/"
+  },
+  {
+    "slug": "ai-pretoria",
+    "md": "https://ionity.co.za/markdown/ai-pretoria.md",
+    "canonical": "https://ionity.co.za/ai-pretoria/"
+  },
+  {
+    "slug": "ai-centurion",
+    "md": "https://ionity.co.za/markdown/ai-centurion.md",
+    "canonical": "https://ionity.co.za/ai-centurion/"
+  },
+  {
+    "slug": "ai-johannesburg",
+    "md": "https://ionity.co.za/markdown/ai-johannesburg.md",
+    "canonical": "https://ionity.co.za/ai-johannesburg/"
+  },
+  {
+    "slug": "ai-south-africa",
+    "md": "https://ionity.co.za/markdown/ai-south-africa.md",
+    "canonical": "https://ionity.co.za/ai-south-africa/"
+  },
+  {
+    "slug": "regions-united-states",
+    "md": "https://ionity.co.za/markdown/regions-united-states.md",
+    "canonical": "https://ionity.co.za/regions/united-states/"
+  },
+  {
+    "slug": "regions-south-africa-africa",
+    "md": "https://ionity.co.za/markdown/regions-south-africa-africa.md",
+    "canonical": "https://ionity.co.za/regions/south-africa-africa/"
+  },
+  {
+    "slug": "suite-dome",
+    "md": "https://ionity.co.za/markdown/suite-dome.md",
+    "canonical": "https://ionity.co.za/suite-dome/"
+  },
+  {
+    "slug": "edge",
+    "md": "https://ionity.co.za/markdown/edge.md",
+    "canonical": "https://ionity.co.za/edge/"
+  },
+  {
+    "slug": "freebies",
+    "md": "https://ionity.co.za/markdown/freebies.md",
+    "canonical": "https://ionity.co.za/freebies/"
+  },
+  {
+    "slug": "team",
+    "md": "https://ionity.co.za/markdown/team.md",
+    "canonical": "https://ionity.co.za/team/"
+  },
+  {
+    "slug": "faq",
+    "md": "https://ionity.co.za/markdown/faq.md",
+    "canonical": "https://ionity.co.za/faq/"
+  },
+  {
+    "slug": "contact",
+    "md": "https://ionity.co.za/markdown/contact.md",
+    "canonical": "https://ionity.co.za/contact/"
+  },
+  {
+    "slug": "wiki",
+    "md": "https://ionity.co.za/markdown/wiki.md",
+    "canonical": "https://ionity.co.za/wiki/"
+  },
+  {
+    "slug": "case-studies",
+    "md": "https://ionity.co.za/markdown/case-studies.md",
+    "canonical": "https://ionity.co.za/case-studies/"
+  },
+  {
+    "slug": "insights",
+    "md": "https://ionity.co.za/markdown/insights.md",
+    "canonical": "https://ionity.co.za/insights/"
+  },
+  {
+    "slug": "compliance-global",
+    "md": "https://ionity.co.za/markdown/compliance-global.md",
+    "canonical": "https://ionity.co.za/compliance-global/"
+  },
+  {
+    "slug": "world-standards",
+    "md": "https://ionity.co.za/markdown/world-standards.md",
+    "canonical": "https://ionity.co.za/world-standards/"
+  },
+  {
+    "slug": "gdpr",
+    "md": "https://ionity.co.za/markdown/gdpr.md",
+    "canonical": "https://ionity.co.za/gdpr/"
+  },
+  {
+    "slug": "popia",
+    "md": "https://ionity.co.za/markdown/popia.md",
+    "canonical": "https://ionity.co.za/popia/"
+  },
+  {
+    "slug": "wipo",
+    "md": "https://ionity.co.za/markdown/wipo.md",
+    "canonical": "https://ionity.co.za/wipo/"
+  },
+  {
+    "slug": "wiki-model-context-protocol-zero-trust",
+    "md": "https://ionity.co.za/markdown/wiki-model-context-protocol-zero-trust.md",
+    "canonical": "https://ionity.co.za/wiki/model-context-protocol-zero-trust/"
+  },
+  {
+    "slug": "wiki-sovereign-ai",
+    "md": "https://ionity.co.za/markdown/wiki-sovereign-ai.md",
+    "canonical": "https://ionity.co.za/wiki/sovereign-ai/"
+  },
+  {
+    "slug": "wiki-popia-section-72-ai-data-residency",
+    "md": "https://ionity.co.za/markdown/wiki-popia-section-72-ai-data-residency.md",
+    "canonical": "https://ionity.co.za/wiki/popia-section-72-ai-data-residency/"
+  },
+  {
+    "slug": "wiki-rag-retrieval-augmented-generation",
+    "md": "https://ionity.co.za/markdown/wiki-rag-retrieval-augmented-generation.md",
+    "canonical": "https://ionity.co.za/wiki/rag-retrieval-augmented-generation/"
+  },
+  {
+    "slug": "wiki-ai-agents",
+    "md": "https://ionity.co.za/markdown/wiki-ai-agents.md",
+    "canonical": "https://ionity.co.za/wiki/ai-agents/"
+  },
+  {
+    "slug": "wiki-ai-red-teaming-prompt-injection",
+    "md": "https://ionity.co.za/markdown/wiki-ai-red-teaming-prompt-injection.md",
+    "canonical": "https://ionity.co.za/wiki/ai-red-teaming-prompt-injection/"
+  },
+  {
+    "slug": "wiki-edge-aiot",
+    "md": "https://ionity.co.za/markdown/wiki-edge-aiot.md",
+    "canonical": "https://ionity.co.za/wiki/edge-aiot/"
+  },
+  {
+    "slug": "wiki-esp32-s3-wifi-csi-mmwave-sensing",
+    "md": "https://ionity.co.za/markdown/wiki-esp32-s3-wifi-csi-mmwave-sensing.md",
+    "canonical": "https://ionity.co.za/wiki/esp32-s3-wifi-csi-mmwave-sensing/"
+  },
+  {
+    "slug": "wiki-ecta-section-13-electronic-signatures",
+    "md": "https://ionity.co.za/markdown/wiki-ecta-section-13-electronic-signatures.md",
+    "canonical": "https://ionity.co.za/wiki/ecta-section-13-electronic-signatures/"
+  },
+  {
+    "slug": "wiki-whatsapp-business-ai-agents",
+    "md": "https://ionity.co.za/markdown/wiki-whatsapp-business-ai-agents.md",
+    "canonical": "https://ionity.co.za/wiki/whatsapp-business-ai-agents/"
+  },
+  {
+    "slug": "wiki-answer-engine-optimization",
+    "md": "https://ionity.co.za/markdown/wiki-answer-engine-optimization.md",
+    "canonical": "https://ionity.co.za/wiki/answer-engine-optimization/"
+  },
+  {
+    "slug": "wiki-generative-engine-optimization",
+    "md": "https://ionity.co.za/markdown/wiki-generative-engine-optimization.md",
+    "canonical": "https://ionity.co.za/wiki/generative-engine-optimization/"
+  },
+  {
+    "slug": "wiki-llms-txt",
+    "md": "https://ionity.co.za/markdown/wiki-llms-txt.md",
+    "canonical": "https://ionity.co.za/wiki/llms-txt/"
+  },
+  {
+    "slug": "wiki-agent2agent-a2a-ard-discovery",
+    "md": "https://ionity.co.za/markdown/wiki-agent2agent-a2a-ard-discovery.md",
+    "canonical": "https://ionity.co.za/wiki/agent2agent-a2a-ard-discovery/"
+  },
+  {
+    "slug": "wiki-zero-mutation-additive-seo",
+    "md": "https://ionity.co.za/markdown/wiki-zero-mutation-additive-seo.md",
+    "canonical": "https://ionity.co.za/wiki/zero-mutation-additive-seo/"
+  },
+  {
+    "slug": "insights-popia-compliant-local-llm-architecture",
+    "md": "https://ionity.co.za/markdown/insights-popia-compliant-local-llm-architecture.md",
+    "canonical": "https://ionity.co.za/insights/popia-compliant-local-llm-architecture/"
+  },
+  {
+    "slug": "insights-mcp-server-zero-trust-checklist",
+    "md": "https://ionity.co.za/markdown/insights-mcp-server-zero-trust-checklist.md",
+    "canonical": "https://ionity.co.za/insights/mcp-server-zero-trust-checklist/"
+  },
+  {
+    "slug": "insights-offline-first-edge-ai-node",
+    "md": "https://ionity.co.za/markdown/insights-offline-first-edge-ai-node.md",
+    "canonical": "https://ionity.co.za/insights/offline-first-edge-ai-node/"
+  },
+  {
+    "slug": "insights-camera-free-presence-sensing-esp32-mmwave",
+    "md": "https://ionity.co.za/markdown/insights-camera-free-presence-sensing-esp32-mmwave.md",
+    "canonical": "https://ionity.co.za/insights/camera-free-presence-sensing-esp32-mmwave/"
+  },
+  {
+    "slug": "insights-prompt-injection-vectors-rag-audits",
+    "md": "https://ionity.co.za/markdown/insights-prompt-injection-vectors-rag-audits.md",
+    "canonical": "https://ionity.co.za/insights/prompt-injection-vectors-rag-audits/"
+  },
+  {
+    "slug": "software-seopilot",
+    "md": "https://ionity.co.za/markdown/software-seopilot.md",
+    "canonical": "https://ionity.co.za/software/seopilot/"
+  },
+  {
+    "slug": "ai-automation-south-africa",
+    "md": "https://ionity.co.za/markdown/ai-automation-south-africa.md",
+    "canonical": "https://ionity.co.za/ai-automation-south-africa/"
+  },
+  {
+    "slug": "ai-seo-agency-south-africa",
+    "md": "https://ionity.co.za/markdown/ai-seo-agency-south-africa.md",
+    "canonical": "https://ionity.co.za/ai-seo-agency-south-africa/"
+  },
+  {
+    "slug": "software-development-pretoria",
+    "md": "https://ionity.co.za/markdown/software-development-pretoria.md",
+    "canonical": "https://ionity.co.za/software-development-pretoria/"
+  },
+  {
+    "slug": "software-development-centurion",
+    "md": "https://ionity.co.za/markdown/software-development-centurion.md",
+    "canonical": "https://ionity.co.za/software-development-centurion/"
+  },
+  {
+    "slug": "ai-agents-south-africa",
+    "md": "https://ionity.co.za/markdown/ai-agents-south-africa.md",
+    "canonical": "https://ionity.co.za/ai-agents-south-africa/"
+  },
+  {
+    "slug": "ai-consultant-south-africa",
+    "md": "https://ionity.co.za/markdown/ai-consultant-south-africa.md",
+    "canonical": "https://ionity.co.za/ai-consultant-south-africa/"
+  },
+  {
+    "slug": "aeo-visibility",
+    "md": "https://ionity.co.za/markdown/aeo-visibility.md",
+    "canonical": "https://ionity.co.za/aeo-visibility/"
+  },
+  {
+    "slug": "case-studies-ionity-co-za-aeo-sprint",
+    "md": "https://ionity.co.za/markdown/case-studies-ionity-co-za-aeo-sprint.md",
+    "canonical": "https://ionity.co.za/case-studies/ionity-co-za-aeo-sprint/"
+  },
+  {
+    "slug": "af",
+    "md": "https://ionity.co.za/markdown/af.md",
+    "canonical": "https://ionity.co.za/af/"
+  },
+  {
+    "slug": "af-aeo-sigbaarheid",
+    "md": "https://ionity.co.za/markdown/af-aeo-sigbaarheid.md",
+    "canonical": "https://ionity.co.za/af/aeo-sigbaarheid/"
+  },
+  {
+    "slug": "wiki-ai-automation",
+    "md": "https://ionity.co.za/markdown/wiki-ai-automation.md",
+    "canonical": "https://ionity.co.za/wiki/ai-automation/"
+  },
+  {
+    "slug": "wiki-whatsapp-business-api",
+    "md": "https://ionity.co.za/markdown/wiki-whatsapp-business-api.md",
+    "canonical": "https://ionity.co.za/wiki/whatsapp-business-api/"
+  },
+  {
+    "slug": "wiki-ai-voice-agents",
+    "md": "https://ionity.co.za/markdown/wiki-ai-voice-agents.md",
+    "canonical": "https://ionity.co.za/wiki/ai-voice-agents/"
+  },
+  {
+    "slug": "wiki-prompt-engineering",
+    "md": "https://ionity.co.za/markdown/wiki-prompt-engineering.md",
+    "canonical": "https://ionity.co.za/wiki/prompt-engineering/"
+  },
+  {
+    "slug": "wiki-fine-tuning",
+    "md": "https://ionity.co.za/markdown/wiki-fine-tuning.md",
+    "canonical": "https://ionity.co.za/wiki/fine-tuning/"
+  },
+  {
+    "slug": "wiki-digital-twin",
+    "md": "https://ionity.co.za/markdown/wiki-digital-twin.md",
+    "canonical": "https://ionity.co.za/wiki/digital-twin/"
+  },
+  {
+    "slug": "wiki-predictive-maintenance",
+    "md": "https://ionity.co.za/markdown/wiki-predictive-maintenance.md",
+    "canonical": "https://ionity.co.za/wiki/predictive-maintenance/"
+  },
+  {
+    "slug": "wiki-edge-computing",
+    "md": "https://ionity.co.za/markdown/wiki-edge-computing.md",
+    "canonical": "https://ionity.co.za/wiki/edge-computing/"
+  },
+  {
+    "slug": "wiki-zero-trust-security",
+    "md": "https://ionity.co.za/markdown/wiki-zero-trust-security.md",
+    "canonical": "https://ionity.co.za/wiki/zero-trust-security/"
+  },
+  {
+    "slug": "wiki-structured-data",
+    "md": "https://ionity.co.za/markdown/wiki-structured-data.md",
+    "canonical": "https://ionity.co.za/wiki/structured-data/"
+  },
+  {
+    "slug": "insights-whatsapp-business-api-pricing-south-africa",
+    "md": "https://ionity.co.za/markdown/insights-whatsapp-business-api-pricing-south-africa.md",
+    "canonical": "https://ionity.co.za/insights/whatsapp-business-api-pricing-south-africa/"
+  },
+  {
+    "slug": "insights-how-to-choose-an-ai-consultant-south-africa",
+    "md": "https://ionity.co.za/markdown/insights-how-to-choose-an-ai-consultant-south-africa.md",
+    "canonical": "https://ionity.co.za/insights/how-to-choose-an-ai-consultant-south-africa/"
+  },
+  {
+    "slug": "insights-aeo-vs-geo-vs-seo",
+    "md": "https://ionity.co.za/markdown/insights-aeo-vs-geo-vs-seo.md",
+    "canonical": "https://ionity.co.za/insights/aeo-vs-geo-vs-seo/"
+  },
+  {
+    "slug": "insights-how-to-get-cited-in-ai-search",
+    "md": "https://ionity.co.za/markdown/insights-how-to-get-cited-in-ai-search.md",
+    "canonical": "https://ionity.co.za/insights/how-to-get-cited-in-ai-search/"
+  },
+  {
+    "slug": "insights-custom-mcp-server-development-guide",
+    "md": "https://ionity.co.za/markdown/insights-custom-mcp-server-development-guide.md",
+    "canonical": "https://ionity.co.za/insights/custom-mcp-server-development-guide/"
+  },
+  {
+    "slug": "ai-durban",
+    "md": "https://ionity.co.za/markdown/ai-durban.md",
+    "canonical": "https://ionity.co.za/ai-durban/"
+  },
+  {
+    "slug": "ai-cape-town",
+    "md": "https://ionity.co.za/markdown/ai-cape-town.md",
+    "canonical": "https://ionity.co.za/ai-cape-town/"
+  },
+  {
+    "slug": "ai-sandton",
+    "md": "https://ionity.co.za/markdown/ai-sandton.md",
+    "canonical": "https://ionity.co.za/ai-sandton/"
+  },
+  {
+    "slug": "for-recruitment",
+    "md": "https://ionity.co.za/markdown/for-recruitment.md",
+    "canonical": "https://ionity.co.za/for/recruitment/"
+  },
+  {
+    "slug": "for-legal",
+    "md": "https://ionity.co.za/markdown/for-legal.md",
+    "canonical": "https://ionity.co.za/for/legal/"
+  }
+]

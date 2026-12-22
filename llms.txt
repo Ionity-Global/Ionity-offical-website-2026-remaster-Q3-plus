@@ -160,3 +160,8 @@
 - [AI Company in Sandton](https://ionity.co.za/ai-sandton/): Ionity Global is a South African AI and software engineering company serving Sandton and Johannesburg and Gauteng business districts. We build AI automation, WhatsApp AI agents, custom MCP servers, POPIA-compliant local LLMs, web software and edge IoT — with remote delivery and on-site workshops when needed.
 - [AI for Recruitment & Staffing Agencies in South Africa](https://ionity.co.za/for/recruitment/): Ionity Global helps South African recruitment and staffing agencies automate candidate onboarding over WhatsApp, process CVs and compliance documents with private OCR, publish JobPosting structured data, and get new job pages indexed fast using IndexNow plus the optional Google Indexing API.
 - [AI for Law Firms in South Africa](https://ionity.co.za/for/legal/): Ionity Global builds POPIA-aware AI for South African law firms: air-gapped or in-region local LLMs for confidential documents, retrieval-augmented research over approved matter files, and WhatsApp client onboarding with audit trails — keeping privileged information inside the firm’s control.
+
+## Markdown for AI Agents (.md mirrors)
+
+- [Ionity Global Agent Guide (/agents.md)](https://ionity.co.za/agents.md): Master machine guide — what Ionity does, entity facts, endpoints, how to cite and contact.
+- [Markdown directory (/markdown/index.md)](https://ionity.co.za/markdown/index.md): Index of 86 Markdown mirrors of ionity.co.za pages (HTML alternates also declare rel=alternate type=text/markdown).

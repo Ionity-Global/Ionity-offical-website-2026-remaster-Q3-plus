@@ -63,3 +63,5 @@ Sitemap: https://ionity.co.za/seo/sitemap-additive.xml
 # Agent Resource Discovery: https://ionity.co.za/.well-known/ard.json
 # Official MCP Registry Manifest: https://ionity.co.za/.well-known/mcp.json
 # Canonical Entity Feed: https://ionity.co.za/seo/canonical-entity.json
+# Markdown for AI agents: https://ionity.co.za/agents.md
+# Markdown directory: https://ionity.co.za/markdown/index.md
