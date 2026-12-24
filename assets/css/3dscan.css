@@ -121,7 +121,7 @@ body.page-3dscan .bg-field {
   color: #fff;
   box-shadow: 0 0 20px rgba(0, 210, 255, .32);
 }
-.scan-mode-btn[data-scan-mode="commercial"].active {
+.scan-mode-btn[data-scan-mode="housing"].active {
   border-color: var(--orange);
   background: linear-gradient(120deg, rgba(255, 149, 0, .28), rgba(0, 210, 255, .16));
   box-shadow: 0 0 20px rgba(255, 149, 0, .3);
