@@ -3,7 +3,7 @@
 > **Source:** https://ionity.co.za/wiki/predictive-maintenance/  
 > **Summary:** Predictive maintenance uses sensor data and machine-learning models to estimate when equipment is likely to fail, so maintenance happens just in time…  
 > **Publisher:** Ionity Global (Pty) Ltd · Centurion, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
-> **Last updated:** 2026-12-22 · Policy 986 AED
+> **Last updated:** 2026-12-24 · Policy 986 AED
 
 Engineering Glossary · DefinedTerm
 

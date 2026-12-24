@@ -3,7 +3,7 @@
 > **Source:** https://ionity.co.za/insights/camera-free-presence-sensing-esp32-mmwave/  
 > **Summary:** Why radio-frequency presence sensing with ESP32-S3 Wi-Fi CSI and 24 GHz mmWave radar is replacing cameras for occupancy, utilisation and safety telemetry.  
 > **Publisher:** Ionity Global (Pty) Ltd · Centurion, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
-> **Last updated:** 2026-12-22 · Policy 986 AED
+> **Last updated:** 2026-12-24 · Policy 986 AED
 
 Engineering Brief · RF Sensing
 

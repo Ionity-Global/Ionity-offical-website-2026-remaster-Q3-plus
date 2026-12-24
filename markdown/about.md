@@ -3,7 +3,7 @@
 > **Source:** https://ionity.co.za/about/  
 > **Summary:** Grown from Antwerp Designs (2018) in Centurion & Pretoria, Gauteng: meet Ionity Global (Pty) Ltd, AEDi our Native-AI fabric, and our multidisciplinary mechanical, electrical & software engineering team.  
 > **Publisher:** Ionity Global (Pty) Ltd · Centurion, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
-> **Last updated:** 2026-12-22 · Policy 986 AED
+> **Last updated:** 2026-12-24 · Policy 986 AED
 
 Who we are
 

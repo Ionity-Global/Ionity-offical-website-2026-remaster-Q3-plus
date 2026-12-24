@@ -3,7 +3,7 @@
 > **Source:** https://ionity.co.za/ai-seo-agency-south-africa/  
 > **Summary:** AI SEO and AEO agency in South Africa. Rank on Google and get cited by ChatGPT, Perplexity, Copilot and Google AI Mode — zero-mutation delivery.  
 > **Publisher:** Ionity Global (Pty) Ltd · Centurion, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
-> **Last updated:** 2026-12-22 · Policy 986 AED
+> **Last updated:** 2026-12-24 · Policy 986 AED
 
 AI SEO · AEO · GEO · South Africa
 

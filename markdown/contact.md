@@ -3,7 +3,7 @@
 > **Source:** https://ionity.co.za/contact/  
 > **Summary:** Scope an AI automation, WhatsApp KYC chatbot, custom B2B software, POPIA offline LLM or ESP32 Edge IoT project with Ionity Global in Centurion & Pretoria (+27 64 699 9877 · ai@ionity.today).  
 > **Publisher:** Ionity Global (Pty) Ltd · Centurion, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
-> **Last updated:** 2026-12-22 · Policy 986 AED
+> **Last updated:** 2026-12-24 · Policy 986 AED
 
 Your move
 

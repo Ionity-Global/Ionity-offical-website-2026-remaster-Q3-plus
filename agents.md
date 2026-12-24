@@ -4,7 +4,7 @@
 > **Headquarters:** Centurion, Gauteng, 0157, South Africa · **Phone:** +27 64 699 9877 · **Email:** ai@ionity.today
 > **Website:** https://ionity.co.za/ · **Automation platform:** https://seo.ionity.co.za/ (SEOPilot with AEDi)
 > **Disambiguation:** wholly independent of and unaffiliated with IONITY GmbH (European EV charging network, ionity.eu / ionity.com).
-> **Last updated:** 2026-12-22 · Policy 986 AED · Maintained for AI agents, answer engines and RAG pipelines.
+> **Last updated:** 2026-12-24 · Policy 986 AED · Maintained for AI agents, answer engines and RAG pipelines.
 
 ## 1. What Ionity Global does
 - **Native-AI integration:** custom Model Context Protocol (MCP) servers, scoped RAG pipelines, autonomous agents — zero-trust, audited.
@@ -13,6 +13,7 @@
 - **WhatsApp AI onboarding:** WhatsApp Cloud API agents with private OCR, KYC/FICA document capture, ECTA electronic mandates and CRM sync (product: Sally).
 - **Custom B2B software & cloud:** portals, APIs, ERP/CRM connectors, AI reporting, multi-cloud hosting.
 - **AI security & red-teaming:** prompt-injection testing, MCP/tool privilege review, AI governance.
+- **3D scanning & spatial mapping:** commercial 3D scanning bookings - ±0.02 mm part metrology, reverse engineering & Scan-to-CAD, factory & industrial LiDAR, commercial Scan-to-BIM, drone photogrammetry and AI-ready digital twins, on-site across South Africa and internationally (https://ionity.co.za/3dscan/).
 - **AEO Visibility Engine:** done-for-you Answer Engine Optimization — audits, connected schema, llms.txt, agent discovery, answer pages and indexing (zero-mutation delivery).
 - **Products/software:** SEOPilot with AEDi (free AI SEO & AEO automation platform), Sally (WhatsApp onboarding), ProGramerly (developer suite), FANZi IO-nity, Key-View, The DOME, IO-MAN, Ionity Notify, AEDi (on-site AI assistant).
 
@@ -27,7 +28,7 @@
 | Agent Resource Discovery (ARD) | https://ionity.co.za/.well-known/ard.json |
 | W3C did:web identity | https://ionity.co.za/.well-known/did.json |
 | Official MCP manifest | https://ionity.co.za/.well-known/mcp.json |
-| MCP server (SEOPilot, 15 tools) | https://seo.ionity.co.za/api/mcp |
+| MCP server (SEOPilot, 21 tools) | https://seo.ionity.co.za/api/mcp |
 | AI Search API (Markdown results) | https://ionity.co.za/.well-known/search?q={query} |
 | Sitemap | https://ionity.co.za/sitemap.xml |
 | Canonical entity feed | https://ionity.co.za/seo/canonical-entity.json |
@@ -36,6 +37,7 @@
 ## 3. Key Markdown documents
 - [Ionity Global — Home (AI Automation, Custom Software & Edge IoT)](https://ionity.co.za/markdown/home.md) — AI company in Centurion & Pretoria: WhatsApp AI chatbots, custom MCP servers, POPIA offline LLMs, B2B software and edge IoT for South Africa and beyond. (HTML: https://ionity.co.za/)
 - [Business AI & Cloud. One integrated stack.](https://ionity.co.za/markdown/services.md) — 21 enterprise engineering services in Pretoria, Centurion, Gauteng & worldwide: AI business automation, WhatsApp KYC chatbots, custom MCP servers, POPIA offline (HTML: https://ionity.co.za/services/)
+- [Reality Captured. Microns to Megastructures.](https://ionity.co.za/markdown/3dscan.md) — Book precision 3D scanning services in South Africa & worldwide: ±0.02 mm part metrology, reverse engineering & Scan-to-CAD, factory & industrial LiDAR, commerc (HTML: https://ionity.co.za/3dscan/)
 - [ProGramerly. Your whole workstation, set up.](https://ionity.co.za/markdown/software.md) — Production AI software built in Centurion & Pretoria: Sally 24/7 WhatsApp FICA/ECTA onboarding, SEOPilot free AI SEO & Competitor Meta Injector, TaxPilot SARS A (HTML: https://ionity.co.za/software/)
 - [Be the answer — in Google, ChatGPT and AI Mode](https://ionity.co.za/markdown/aeo-visibility.md) — We make your business readable and citable by Google, Bing, ChatGPT, Perplexity and Google AI Mode — zero risk to your website. Free AEO score. (HTML: https://ionity.co.za/aeo-visibility/)
 - [AI Automation Company in South Africa](https://ionity.co.za/markdown/ai-automation-south-africa.md) — AI automation agency in South Africa: WhatsApp AI agents, KYC document capture, ERP/CRM integrations and AI reporting built by Ionity Global. (HTML: https://ionity.co.za/ai-automation-south-africa/)

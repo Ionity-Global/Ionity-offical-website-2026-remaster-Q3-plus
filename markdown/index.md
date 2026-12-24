@@ -1,6 +1,6 @@
 # Ionity Global — Markdown directory for AI agents
 
-> Every major page on [ionity.co.za](https://ionity.co.za/) is mirrored as clean Markdown for AI assistants, crawlers and RAG pipelines. Updated 2026-12-22. Master guide: [agents.md](https://ionity.co.za/agents.md). Full dossier: [llms-full.txt](https://ionity.co.za/llms-full.txt).
+> Every major page on [ionity.co.za](https://ionity.co.za/) is mirrored as clean Markdown for AI assistants, crawlers and RAG pipelines. Updated 2026-12-24. Master guide: [agents.md](https://ionity.co.za/agents.md). Full dossier: [llms-full.txt](https://ionity.co.za/llms-full.txt).
 
 ## Core
 
@@ -56,6 +56,10 @@
 - [Software Development Company in Pretoria](https://ionity.co.za/markdown/software-development-pretoria.md) — Software development company in Pretoria: custom B2B software, AI automation, MCP servers, WhatsApp agents and cloud built by Ionity Global. _(HTML: https://ionity.co.za/software-development-pretoria/)_
 - [Ionity Software Suite — Technical Capabilities, Residency & Alternatives Matrix](https://ionity.co.za/markdown/software-comparisons.md) — Structured feature, privacy, and architecture comparison matrix for SEOPilot with AEDi, ProGramerly, Sally WhatsApp Onboarding, The DOME, FANZi, and Edge Lab. _(HTML: https://ionity.co.za/software/comparisons/)_
 - [SEOPilot with AEDi — Zero-Mutation SEO, AEO & Search Console Autopilot](https://ionity.co.za/markdown/software-seopilot.md) — Free AI SEO & AEO platform by Ionity Global: zero-breakage metadata and schema injection, Search Console & GA4 sync, llms.txt, agent discovery and 60 directories. _(HTML: https://ionity.co.za/software/seopilot/)_
+
+## 3D Scanning & spatial mapping
+
+- [Reality Captured. Microns to Megastructures.](https://ionity.co.za/markdown/3dscan.md) — Book precision 3D scanning services in South Africa & worldwide: ±0.02 mm part metrology, reverse engineering & Scan-to-CAD, factory & industrial LiDAR, commercial BIM mapping, dro _(HTML: https://ionity.co.za/3dscan/)_
 
 ## Afrikaans (af)
 

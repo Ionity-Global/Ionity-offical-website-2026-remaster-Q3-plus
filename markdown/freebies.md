@@ -3,7 +3,7 @@
 > **Source:** https://ionity.co.za/freebies/  
 > **Summary:** Free from Ionity: play IO-MAN, our ASCII beat-em-up, on ionity.fun — plus ProGramerly, FANZi IO-nity 4.7.0 (fan control, RGB Studio, thermal AI for Windows, macOS and Linux), the Edge Lab micro-audit, the AEDi assistant and open-source code. No sign-up.  
 > **Publisher:** Ionity Global (Pty) Ltd · Centurion, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
-> **Last updated:** 2026-12-22 · Policy 986 AED
+> **Last updated:** 2026-12-24 · Policy 986 AED
 
 Freebies · by Ionity
 

@@ -3,7 +3,7 @@
 > **Source:** https://ionity.co.za/ai-south-africa/  
 > **Summary:** South African Native-AI, custom software & Edge IoT engineering company (Pretoria, Johannesburg, Cape Town & Durban): WhatsApp FICA chatbots, POPIA local LLMs, SARS AI & ESP32 hardware.  
 > **Publisher:** Ionity Global (Pty) Ltd · Centurion, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
-> **Last updated:** 2026-12-22 · Policy 986 AED
+> **Last updated:** 2026-12-24 · Policy 986 AED
 
 Looking for an **AI agency in South Africa** that ships real systems? Ionity Global is an AI agency and engineering firm headquartered in Centurion, serving Pretoria, Johannesburg, Cape Town, Durban and international clients with AI automation, agents, custom software and edge IoT.
 

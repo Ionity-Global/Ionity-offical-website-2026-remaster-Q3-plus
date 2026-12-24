@@ -3,7 +3,7 @@
 > **Source:** https://ionity.co.za/wiki/ai-red-teaming-prompt-injection/  
 > **Summary:** AI red-teaming is the adversarial testing of AI systems — LLM applications, RAG pipelines, agents and MCP tool servers — to find prompt-injection,…  
 > **Publisher:** Ionity Global (Pty) Ltd · Centurion, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
-> **Last updated:** 2026-12-22 · Policy 986 AED
+> **Last updated:** 2026-12-24 · Policy 986 AED
 
 Engineering Glossary · DefinedTerm
 

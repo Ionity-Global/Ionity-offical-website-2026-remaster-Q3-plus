@@ -64,6 +64,21 @@
       ]
     },
     {
+      "id": "3d-scanning-spatial-mapping",
+      "name": "3D Scanning, Metrology, LiDAR & Spatial Mapping",
+      "description": "Commercial 3D scanning: ±0.02 mm part metrology, reverse engineering & Scan-to-CAD, factory & industrial LiDAR, commercial Scan-to-BIM, drone photogrammetry and AI-ready digital twins, on-site across South Africa and internationally.",
+      "tags": [
+        "3d-scanning",
+        "metrology",
+        "reverse-engineering",
+        "scan-to-cad",
+        "lidar",
+        "scan-to-bim",
+        "digital-twins",
+        "south-africa"
+      ]
+    },
+    {
       "id": "technical-seo-aeo-audit",
       "name": "Evidence-First Infrastructure, Security, SEO & AEO Audits",
       "description": "Zero-mutation SEO/AEO/GEO readiness audits, AI prompt-injection red-teaming, and Level-of-Effort (LoE) ROI verification.",
@@ -80,7 +95,7 @@
   "markdown": {
     "agentGuide": "https://ionity.co.za/agents.md",
     "directory": "https://ionity.co.za/markdown/index.md",
-    "count": 87,
+    "count": 88,
     "note": "Every indexable page has a clean Markdown mirror at /markdown/<slug>.md and declares rel=alternate type=text/markdown in HTML."
   },
   "mcpServers": [
@@ -90,5 +105,5 @@
       "docs": "https://seo.ionity.co.za/mcp/"
     }
   ],
-  "updated": "2026-12-22"
+  "updated": "2026-12-24"
 }

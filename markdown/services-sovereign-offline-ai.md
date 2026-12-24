@@ -3,7 +3,7 @@
 > **Source:** https://ionity.co.za/services/sovereign-offline-ai/  
 > **Summary:** Deploy air-gapped on-premise local LLMs and africa-south1 Sovereign AI infrastructure with Ionity Global for full POPIA Section 72 & GDPR compliance.  
 > **Publisher:** Ionity Global (Pty) Ltd · Centurion, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
-> **Last updated:** 2026-12-22 · Policy 986 AED
+> **Last updated:** 2026-12-24 · Policy 986 AED
 
 Ionity Global Engineering Practice · Centurion & Global
 

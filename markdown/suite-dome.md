@@ -3,7 +3,7 @@
 > **Source:** https://ionity.co.za/suite-dome/  
 > **Summary:** The DOME (One Suite) by Ionity Global is a 3D five-strata workstation control room unifying process/port relationship graphs, venv/uv/conda/Node/Compose environments, offline AEDi local AI, OCR/PDF extraction, predictive run analytics, and live Windows fan curves powered by FANZi IO-nity.  
 > **Publisher:** Ionity Global (Pty) Ltd · Centurion, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
-> **Last updated:** 2026-12-22 · Policy 986 AED
+> **Last updated:** 2026-12-24 · Policy 986 AED
 
 One suite
 

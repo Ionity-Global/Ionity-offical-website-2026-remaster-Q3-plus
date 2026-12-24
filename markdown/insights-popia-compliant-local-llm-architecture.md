@@ -3,7 +3,7 @@
 > **Source:** https://ionity.co.za/insights/popia-compliant-local-llm-architecture/  
 > **Summary:** A layered blueprint for running large language models in South Africa while keeping personal information inside a POPIA-aligned environment.  
 > **Publisher:** Ionity Global (Pty) Ltd · Centurion, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
-> **Last updated:** 2026-12-22 · Policy 986 AED
+> **Last updated:** 2026-12-24 · Policy 986 AED
 
 Engineering Brief · Sovereign AI
 

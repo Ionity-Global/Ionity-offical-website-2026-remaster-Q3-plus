@@ -3,7 +3,7 @@
 > **Source:** https://ionity.co.za/ai-centurion/  
 > **Summary:** Headquartered in Centurion (0157), Gauteng: Ionity Global (Pty) Ltd builds Native-AI agents, custom B2B software, WhatsApp KYC automation, POPIA local LLMs & ESP32 Edge IoT hardware.  
 > **Publisher:** Ionity Global (Pty) Ltd · Centurion, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
-> **Last updated:** 2026-12-22 · Policy 986 AED
+> **Last updated:** 2026-12-24 · Policy 986 AED
 
 As an **IT company in Centurion**, Ionity Global delivers custom software, AI automation, cloud infrastructure and edge IoT for businesses in Centurion (0157), Irene, Highveld and the wider Gauteng region.
 

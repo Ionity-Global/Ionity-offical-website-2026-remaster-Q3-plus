@@ -3,7 +3,7 @@
 > **Source:** https://ionity.co.za/ai-johannesburg/  
 > **Summary:** Enterprise AI engineering for Johannesburg, Sandton, Rosebank & Midrand: africa-south1 POPIA Sovereign LLMs, 24/7 WhatsApp FICA/KYC onboarding, custom MCP agents & industrial IoT.  
 > **Publisher:** Ionity Global (Pty) Ltd · Centurion, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
-> **Last updated:** 2026-12-22 · Policy 986 AED
+> **Last updated:** 2026-12-24 · Policy 986 AED
 
 Johannesburg · Sandton · Rosebank · Midrand · africa-south1 Residency
 

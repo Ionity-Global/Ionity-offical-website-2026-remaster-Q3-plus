@@ -3,7 +3,7 @@
 > **Source:** https://ionity.co.za/wiki/fine-tuning/  
 > **Summary:** Fine-tuning adapts a pre-trained language model to a specific style, format or narrow task by training it further on curated examples, changing the…  
 > **Publisher:** Ionity Global (Pty) Ltd · Centurion, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
-> **Last updated:** 2026-12-22 · Policy 986 AED
+> **Last updated:** 2026-12-24 · Policy 986 AED
 
 Engineering Glossary · DefinedTerm
 

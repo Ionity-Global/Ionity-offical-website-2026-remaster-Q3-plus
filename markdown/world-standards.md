@@ -3,7 +3,7 @@
 > **Source:** https://ionity.co.za/world-standards/  
 > **Summary:** International directory of AI legislation trackers, statutory instruments, privacy regulators (GDPR & POPIA), ISO/NIST frameworks, and WIPO intellectual-property treaties.  
 > **Publisher:** Ionity Global (Pty) Ltd · Centurion, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
-> **Last updated:** 2026-12-22 · Policy 986 AED
+> **Last updated:** 2026-12-24 · Policy 986 AED
 
 IONITY GLOBAL · EXECUTIVE WORLD STANDARDS INDEX
 

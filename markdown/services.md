@@ -3,7 +3,7 @@
 > **Source:** https://ionity.co.za/services/  
 > **Summary:** 21 enterprise engineering services in Pretoria, Centurion, Gauteng & worldwide: AI business automation, WhatsApp KYC chatbots, custom MCP servers, POPIA offline LLMs, ESP32 IoT hardware, B2B cloud software & forensic ROI audits.  
 > **Publisher:** Ionity Global (Pty) Ltd · Centurion, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
-> **Last updated:** 2026-12-22 · Policy 986 AED
+> **Last updated:** 2026-12-24 · Policy 986 AED
 
 Capabilities
 
@@ -49,6 +49,17 @@ Pillar 05 · Onboarding & Channels
 [### WhatsApp Business & Chat Automation WhatsApp Business 24/7 AI Agents Lead Routing](https://ionity.co.za/services/contact.html?service=whatsapp-channels)
 [### Omnichannel & Webhook Integrations Google Chat Webhooks Cloudflare + Firebase](https://ionity.co.za/services/contact.html?service=omnichannel)
 
+Pillar 06 · 3D Scanning & Spatial Mapping
+
+## 3D Scanning — Parts, Factories & Commercial Mapping
+
+[### 3D Scanning Parts & Metrology ±0.02 mm Scan-to-CAD GD&T QA](https://ionity.co.za/3dscan/#parts)
+[### Factory & Industrial LiDAR 360° LiDAR Plant Retrofits Digital Twins](https://ionity.co.za/3dscan/#factories)
+[### Commercial & Site Mapping Scan-to-BIM Revit / IFC Drone Aerial](https://ionity.co.za/3dscan/#commercial)
+
+[Explore 3D Scanning & Bookings](https://ionity.co.za/3dscan/)
+[Enquire / Contact for More](https://ionity.co.za/contact.html?service=3dscan)
+
 Deep-Dive Architecture Specifications
 
 ## Explore Dedicated Engineering Spokes.
@@ -63,6 +74,7 @@ Dedicated Capability & Regional Hubs
 
 Direct specification sheets, architecture matrices, and GDPR / POPIA / Industrial procurement hubs engineered for technical buyers across Africa, Europe, the UK, and North America.
 
+[3D Scanning — Parts Metrology, Factory LiDAR & Commercial Mapping →](https://ionity.co.za/3dscan/)
 [Custom MCP Servers, RAG & AI Agents →](https://ionity.co.za/services/native-ai-mcp-integration/)
 [Sovereign Air-Gapped & POPIA/GDPR Local LLMs →](https://ionity.co.za/services/sovereign-offline-ai/)
 [AIoT, KiCad PCB, ESP32-S3 & Hailo Firmware →](https://ionity.co.za/services/aiot-edge-hardware-firmware/)

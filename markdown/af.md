@@ -3,7 +3,7 @@
 > **Source:** https://ionity.co.za/af/  
 > **Summary:** Ionity Global in Centurion: KI-agente, pasgemaakte sagteware, MCP-bediensers, POPIA-plaaslike LLM’s en AEO-sigbaarheid vir Google en ChatGPT.  
 > **Publisher:** Ionity Global (Pty) Ltd · Centurion, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
-> **Last updated:** 2026-12-22 · Policy 986 AED
+> **Last updated:** 2026-12-24 · Policy 986 AED
 
 Ionity Global · Centurion, Suid-Afrika
 

@@ -3,7 +3,7 @@
 > **Source:** https://ionity.co.za/sally/  
 > **Summary:** Sally (Si-Ai) by Ionity Global (Pty) Ltd — sovereign WhatsApp AI client onboarding, document OCR verification, ECTA digital signing, Semantic Folder RAG, Multi-Framework AEDi Model Persistence, 14-Control POPIA/FICA Guardrails & Sunday Midnight 30d-WORM Coldline Vault in Johannesburg (africa-south1).  
 > **Publisher:** Ionity Global (Pty) Ltd · Centurion, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
-> **Last updated:** 2026-12-22 · Policy 986 AED
+> **Last updated:** 2026-12-24 · Policy 986 AED
 
 *
 

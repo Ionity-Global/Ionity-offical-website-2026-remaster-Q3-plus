@@ -3,7 +3,7 @@
 > **Source:** https://ionity.co.za/software-development-centurion/  
 > **Summary:** Software development company in Centurion: custom B2B software, AI automation, MCP servers, WhatsApp agents and cloud built by Ionity Global.  
 > **Publisher:** Ionity Global (Pty) Ltd · Centurion, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
-> **Last updated:** 2026-12-22 · Policy 986 AED
+> **Last updated:** 2026-12-24 · Policy 986 AED
 
 Software Development · Centurion
 

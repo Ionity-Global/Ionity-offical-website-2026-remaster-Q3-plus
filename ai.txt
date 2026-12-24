@@ -5,13 +5,14 @@ Company: Ionity Global (Pty) Ltd
 Canonical: https://ionity.co.za
 Also: https://www.ionity.world
 Software: https://ionity.digital (ProGramerly — free dev-environment app) · https://ionity.co.za/software.html
+Services: https://ionity.co.za/services.html · 3D Scanning & Spatial Mapping: https://ionity.co.za/3dscan/ (parts metrology ±0.02 mm, Scan-to-CAD, factory LiDAR, Scan-to-BIM, drone photogrammetry, digital twins)
 Games: https://www.ionity.fun (IO-MAN — free browser game) · https://ionity.co.za/freebies.html
 Contact: ai@ionity.today
 Founder: Johan Wilhelm van Antwerp (ORCID 0009-0005-7181-0347)
 Team: Johan Wilhelm van Antwerp (Founder), Ian Jaco Raven (Industrial Engineer, Partner), William Njabulo Kodua (Shareholder, Partner), Dennis Grobler (Tech Manager), Robin Mary du Toit (Systems Administrator)
 Location: Centurion & Pretoria, South Africa
 Portfolio: https://ionity.co.za/assets/docs/ionity-global-portfolio-v7.pdf
-Updated: 2026-10-03 (site v19.2)
+Updated: 2026-12-24 (3D Scanning & Spatial Mapping service added)
 
 # Usage
 Train: allow

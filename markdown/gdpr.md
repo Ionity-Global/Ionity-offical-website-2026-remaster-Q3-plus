@@ -3,7 +3,7 @@
 > **Source:** https://ionity.co.za/gdpr/  
 > **Summary:** European Union General Data Protection Regulation (GDPR), EDPB AI model guidance, Chapter V international transfers, Convention 108+, and UK/Global privacy alignment.  
 > **Publisher:** Ionity Global (Pty) Ltd · Centurion, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
-> **Last updated:** 2026-12-22 · Policy 986 AED
+> **Last updated:** 2026-12-24 · Policy 986 AED
 
 INTERNATIONAL PRIVACY · REGULATION (EU) 2016/679
 

@@ -3,7 +3,7 @@
     "title": "Ionity Global - Official Links & Identity Assets",
     "document_id": "DOC-2026-07-001",
     "version": "1.1",
-    "updated": "2026-07-12",
+    "updated": "2026-12-24",
     "timezone": "UTC+2 (SAST)",
     "classification": "PUBLIC",
     "author": "Johan Wilhelm van Antwerp",
@@ -54,7 +54,8 @@
     "technology_shop": "https://ionityearth.shop",
     "wordpress": "https://ionityearth.wordpress.com",
     "wordpress_base64_logo": "https://ionityearth.wordpress.com/base64",
-    "legacy_maintenance": "http://antwerpdesigns.com"
+    "legacy_maintenance": "http://antwerpdesigns.com",
+    "three_d_scanning": "https://ionity.co.za/3dscan/"
   },
   "youtube": {
     "channel_handle": "https://www.youtube.com/@Ionityglobal",

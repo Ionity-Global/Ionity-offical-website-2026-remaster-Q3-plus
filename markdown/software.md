@@ -3,7 +3,7 @@
 > **Source:** https://ionity.co.za/software/  
 > **Summary:** Production AI software built in Centurion & Pretoria: Sally 24/7 WhatsApp FICA/ECTA onboarding, SEOPilot free AI SEO & Competitor Meta Injector, TaxPilot SARS AI, ProGramerly free coding IDE & FANZi IO-nity.  
 > **Publisher:** Ionity Global (Pty) Ltd · Centurion, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
-> **Last updated:** 2026-12-22 · Policy 986 AED
+> **Last updated:** 2026-12-24 · Policy 986 AED
 
 Software · by Ionity
 
@@ -155,14 +155,14 @@ Ionity Notify · Executive Desktop Overlay, WhatsApp Bridge & Gmail Tasker
 
 ## Key-View 1.2.0. Your keys, at a glance.
 
-Open-source floating **KEYS orb** for Windows and Linux — grab it and throw it, it bounces. Smart detection shows API & AI keys, SSH keys, certificates, .env files, **localhost services** and CLI connectors, with a dropdown filter, WHERE details, a **persistent activity log** (status, description, uptime) and network online/offline status — with or without network access. 100% local; values are never shown.
+Open-source floating **KEYS orb** for Windows and Linux — grab it and throw it, it bounces. Smart detection shows API & AI keys, SSH keys, certificates, .env files, **localhost services** and CLI connectors, with a **0–100 Posture score** (A–F) and prioritised fixes, **Shadow-AI footprint discovery** (assistants, agent IDEs, local runtimes with models, provider keys), a dropdown filter, WHERE details, a persistent **activity log** (status, description, uptime), network online/offline status and an **MCP server** for AI agents plus Markdown audit reports. 100% local; values are never shown.
 
 Free · Open Source (MIT)
 
 Windows ·
 Linux
 
-v1.2.0 — Signal & Log
+v1.3.0 — Shadow AI & Posture
 MIT · Open Source Certificate
 
 [Download](https://github.com/Ionity-Global-Pty-Ltd/Key-View/releases/latest)

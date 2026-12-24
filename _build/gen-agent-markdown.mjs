@@ -12,7 +12,7 @@ import path from 'node:path';
 
 const ROOT = process.cwd();
 const ORIGIN = 'https://ionity.co.za';
-const TODAY = '2026-12-22';
+const TODAY = '2026-12-24';
 const EXCLUDE = new Set(['/search/', '/privacy/', '/cookies/', '/terms/', '/wrc-privacy/', '/fanzi-privacy/', '/iam/', '/deck/']);
 
 const decode = (s) => String(s).replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#0?39;|&#x27;|&apos;/g, "'").replace(/&nbsp;/g, ' ').replace(/&#(\d+);/g, (_, n) => String.fromCharCode(Number(n))).replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCharCode(parseInt(n, 16)));
@@ -118,7 +118,7 @@ for (const p of urls) {
   docs.push({ p, url, slug, title: docTitle, desc, canonical: canon, file });
   // add alternate link to source HTML head
   const linkTag = `<link rel="alternate" type="text/markdown" href="/markdown/${slug}.md" title="Markdown for AI agents">`;
-  let nh = html.replace(/\s*<link rel="alternate" type="text\/markdown"[^>]*>\n?/gi, '');
+  let nh = html.replace(/[ \t]*<link rel="alternate" type="text\/markdown"[^>]*>[ \t]*\r?\n?/gi, '');
   nh = nh.replace(/<\/head>/i, `  ${linkTag}\n</head>`);
   if (nh !== html) fs.writeFileSync(file, nh, 'utf8');
 }
@@ -127,6 +127,7 @@ for (const p of urls) {
 const groups = [
   ['Core', d => ['/', '/services/', '/software/', '/au', '/about/', '/press/', '/faq/', '/contact/', '/team/', '/sally/', '/edge/', '/freebies/', '/suite-dome/', '/compliance-global/', '/world-standards/', '/gdpr/', '/popia/', '/wipo/', '/case-studies/', '/insights/', '/wiki/'].includes(d.p) || d.p.startsWith('/services/')],
   ['Positioning, AEO & cities', d => ['/aeo-visibility/', '/ai-automation-south-africa/', '/ai-seo-agency-south-africa/', '/ai-agents-south-africa/', '/ai-consultant-south-africa/', '/ai-south-africa/', '/ai-pretoria/', '/ai-centurion/', '/ai-johannesburg/', '/ai-durban/', '/ai-cape-town/', '/ai-sandton/', '/software-development-pretoria/', '/software-development-centurion/', '/for/recruitment/', '/for/legal/'].includes(d.p) || d.p.startsWith('/regions/') || d.p.startsWith('/software/') || d.p.startsWith('/case-studies/')],
+  ['3D Scanning & spatial mapping', d => d.p === '/3dscan/'],
   ['Afrikaans (af)', d => d.p.startsWith('/af/')],
   ['Engineering glossary (/wiki/)', d => d.p.startsWith('/wiki/') && d.p !== '/wiki/'],
   ['Technical briefs (/insights/)', d => d.p.startsWith('/insights/') && d.p !== '/insights/']
@@ -145,7 +146,7 @@ if (rest.length) { dirMd += `\n## Other pages\n\n`; for (const d of rest) dirMd 
 writeMd('index', dirMd);
 
 /* ---------- master agents.md ---------- */
-const keyOrder = ['/', '/services/', '/software/', '/aeo-visibility/', '/ai-automation-south-africa/', '/ai-seo-agency-south-africa/', '/ai-agents-south-africa/', '/ai-consultant-south-africa/', '/software/seopilot/', '/sally/', '/case-studies/ionity-co-za-aeo-sprint/', '/af/'];
+const keyOrder = ['/', '/services/', '/3dscan/', '/software/', '/aeo-visibility/', '/ai-automation-south-africa/', '/ai-seo-agency-south-africa/', '/ai-agents-south-africa/', '/ai-consultant-south-africa/', '/software/seopilot/', '/sally/', '/case-studies/ionity-co-za-aeo-sprint/', '/af/'];
 const keyDocs = keyOrder.map(p => docs.find(d => d.p === p)).filter(Boolean);
 const wikiDocs = docs.filter(d => d.p.startsWith('/wiki/') && d.p !== '/wiki/');
 const agentsMd = `# Ionity Global — Agent Guide (agents.md)
@@ -163,6 +164,7 @@ const agentsMd = `# Ionity Global — Agent Guide (agents.md)
 - **WhatsApp AI onboarding:** WhatsApp Cloud API agents with private OCR, KYC/FICA document capture, ECTA electronic mandates and CRM sync (product: Sally).
 - **Custom B2B software & cloud:** portals, APIs, ERP/CRM connectors, AI reporting, multi-cloud hosting.
 - **AI security & red-teaming:** prompt-injection testing, MCP/tool privilege review, AI governance.
+- **3D scanning & spatial mapping:** commercial 3D scanning bookings - ±0.02 mm part metrology, reverse engineering & Scan-to-CAD, factory & industrial LiDAR, commercial Scan-to-BIM, drone photogrammetry and AI-ready digital twins, on-site across South Africa and internationally (https://ionity.co.za/3dscan/).
 - **AEO Visibility Engine:** done-for-you Answer Engine Optimization — audits, connected schema, llms.txt, agent discovery, answer pages and indexing (zero-mutation delivery).
 - **Products/software:** SEOPilot with AEDi (free AI SEO & AEO automation platform), Sally (WhatsApp onboarding), ProGramerly (developer suite), FANZi IO-nity, Key-View, The DOME, IO-MAN, Ionity Notify, AEDi (on-site AI assistant).
 
@@ -177,7 +179,7 @@ const agentsMd = `# Ionity Global — Agent Guide (agents.md)
 | Agent Resource Discovery (ARD) | ${ORIGIN}/.well-known/ard.json |
 | W3C did:web identity | ${ORIGIN}/.well-known/did.json |
 | Official MCP manifest | ${ORIGIN}/.well-known/mcp.json |
-| MCP server (SEOPilot, 15 tools) | https://seo.ionity.co.za/api/mcp |
+| MCP server (SEOPilot, 21 tools) | https://seo.ionity.co.za/api/mcp |
 | AI Search API (Markdown results) | ${ORIGIN}/.well-known/search?q={query} |
 | Sitemap | ${ORIGIN}/sitemap.xml |
 | Canonical entity feed | ${ORIGIN}/seo/canonical-entity.json |

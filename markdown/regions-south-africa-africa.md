@@ -3,7 +3,7 @@
 > **Source:** https://ionity.co.za/regions/south-africa-africa/  
 > **Summary:** Headquartered in Centurion (0157), Gauteng: POPIA Section 72 Johannesburg cloud residency, WhatsApp FICA/CIPC/ECTA AI onboarding, and LiFePO4 grid-resilient AIoT hardware.  
 > **Publisher:** Ionity Global (Pty) Ltd · Centurion, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
-> **Last updated:** 2026-12-22 · Policy 986 AED
+> **Last updated:** 2026-12-24 · Policy 986 AED
 
 Centurion, Gauteng (0157) · South Africa & Pan-African Enterprise Hub
 

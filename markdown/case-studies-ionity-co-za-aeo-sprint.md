@@ -3,7 +3,7 @@
 > **Source:** https://ionity.co.za/case-studies/ionity-co-za-aeo-sprint/  
 > **Summary:** How Ionity Global ran its AEO Visibility Sprint on ionity.co.za: hreflang repair, 21 new answer pages, connected schema and sitemap growth 51 to 75.  
 > **Publisher:** Ionity Global (Pty) Ltd · Centurion, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
-> **Last updated:** 2026-12-22 · Policy 986 AED
+> **Last updated:** 2026-12-24 · Policy 986 AED
 
 Case Study · Own Platform Sprint
 

@@ -3,7 +3,7 @@
 > **Source:** https://ionity.co.za/  
 > **Summary:** AI company in Centurion & Pretoria: WhatsApp AI chatbots, custom MCP servers, POPIA offline LLMs, B2B software and edge IoT for South Africa and beyond.  
 > **Publisher:** Ionity Global (Pty) Ltd · Centurion, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
-> **Last updated:** 2026-12-22 · Policy 986 AED
+> **Last updated:** 2026-12-24 · Policy 986 AED
 
 *
 Native-AI · Agents · Cloud Infrastructure · Software · Audit
@@ -87,6 +87,7 @@ End-to-end operational and industrial automation — intelligent workflows, docu
 
 - [Document & Workflow Automation](https://ionity.co.za/services.html#hardware-ai)Automated extraction, validation, approvals, and system-to-system pipelines.
 - [Operational & Industrial Automation](https://ionity.co.za/services.html#aiot)Real-time telemetry, autonomous monitoring, and low-latency control.
+- [3D Scanning — Parts, Factories & Commercial Mapping](https://ionity.co.za/3dscan/)±0.02 mm part metrology, reverse engineering, industrial LiDAR & BIM spatial twins.
 - [Custom Local AI Mainframes & Infrastructure](https://ionity.co.za/services.html#hardware)Scalable on-prem GPU servers, rugged compute, and hybrid cloud infrastructure.
 
 Pillar 03 · Software & cloud

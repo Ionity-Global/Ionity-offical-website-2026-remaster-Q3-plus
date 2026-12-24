@@ -3,7 +3,7 @@
 > **Source:** https://ionity.co.za/ai-pretoria/  
 > **Summary:** Looking for AI in Pretoria? Ionity Global (Centurion & Pretoria, Gauteng) builds practical business AI automation, 24/7 WhatsApp KYC chatbots, POPIA offline LLMs, custom B2B software & ESP32 IoT hardware.  
 > **Publisher:** Ionity Global (Pty) Ltd · Centurion, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
-> **Last updated:** 2026-12-22 · Policy 986 AED
+> **Last updated:** 2026-12-24 · Policy 986 AED
 
 Pretoria · Centurion · Menlyn · Hatfield · Midrand · Tshwane
 
