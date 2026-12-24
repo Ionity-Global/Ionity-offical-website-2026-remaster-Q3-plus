@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Iam — Offline Bible + AI · Free on Google Play · Ionity Global</title>
-<meta name="description" content="Iam — the Bible, offline, with Scribe: an AI that runs on your phone. 46 translations in 24 languages, tappable verse citations, notes and journal, 29,000 cross-references, photo-to-verse, voice navigation, sketch studio, memorise trainer, reading plans, atlas and timeline. Free for Android.">
+<meta name="description" content="Iam — the Bible, offline, with Scribe: an AI that runs on your phone. 46 translations in 24 languages, tappable verse citations, notes and journal, 29,000 cross-references, photo-to-verse, voice navigation, sketch studio, memorise trainer, reading plans, atlas and timeline. Official Android app by Ionity Global — free on Google Play.">
 <link rel="canonical" href="https://ionity.co.za/iam/">
-<meta name="theme-color" content="#07080D">
+<meta name="theme-color" content="#000000">
 <meta name="author" content="Johan Wilhelm van Antwerp — Ionity Global (Pty) Ltd">
 <meta name="generator" content="Ionity remaster build v19.2">
 <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
@@ -24,7 +24,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Ionity Global">
 <meta property="og:title" content="Iam — The Bible, offline. With Scribe.">
-<meta property="og:description" content="46 translations · 24 languages · an AI that lives on your phone · notes, cross-references, voice and photo-to-verse. Free on Google Play.">
+<meta property="og:description" content="46 translations · 24 languages · an AI that lives on your phone · notes, cross-references, voice and photo-to-verse. Official Android app — free on Google Play.">
 <meta property="og:url" content="https://ionity.co.za/iam/">
 <meta property="og:image" content="https://ionity.co.za/assets/img/iam/iam-social.png">
 <meta property="og:image:width" content="1200">
@@ -51,24 +51,73 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&family=Chakra+Petch:wght@500;600;700&display=swap">
 <link rel="stylesheet" href="../assets/css/ionity.css?v=192">
 <style>
+  /* ---- Iam local theme: warm gold on Ionity blue-black, serif display ---- */
   .iam-title { font-family:Georgia,"Iowan Old Style",serif; text-transform:none; letter-spacing:.06em; color:#fff; text-shadow:0 0 14px rgba(255,255,255,.5),0 0 44px rgba(0,111,211,.55); }
   .iam-gold { color:#E8B964; }
   .iam-icon { width:84px; height:84px; border-radius:20px; box-shadow:0 0 34px rgba(0,111,211,.5),0 14px 40px rgba(0,0,0,.55); display:block; margin-bottom:.6rem; }
-  .gp-badge { display:inline-flex; align-items:center; gap:.7rem; padding:.7rem 1.2rem .7rem 1rem; border-radius:12px; background:#000; color:#fff; border:1px solid rgba(255,255,255,.35); text-decoration:none; line-height:1.1; transition:transform .25s, border-color .25s, box-shadow .25s; }
-  .gp-badge:hover { transform:translateY(-2px); border-color:#E8B964; box-shadow:0 10px 30px -10px rgba(232,185,100,.55); }
-  .gp-badge svg { width:26px; height:26px; flex:none; }
-  .gp-badge small { display:block; font-size:.62rem; letter-spacing:.08em; text-transform:uppercase; opacity:.8; }
-  .gp-badge strong { display:block; font-size:1.15rem; font-weight:600; }
-  .shots { display:grid; gap:1rem; grid-template-columns:repeat(4, minmax(0,1fr)); }
-  .shots figure { margin:0; border-radius:22px; overflow:hidden; border:1px solid var(--line-strong, rgba(255,255,255,.18)); background:#05070c; box-shadow:0 22px 60px -30px rgba(0,111,211,.6); }
+
+  /* ---- official Google Play badge — the badge itself, not a re-drawn button ---- */
+  .gp-badge { display:inline-block; line-height:0; border-radius:10px; transition:transform .25s, filter .25s, box-shadow .25s; }
+  /* the badge art has ~6% transparent padding around the pill — crop it with a negative margin so the pill itself is the hit target */
+  .gp-badge img { display:block; width:auto; height:67px; margin:-4px -11px; border-radius:10px; }
+  .gp-badge.sm img { height:59px; margin:-4px -10px; }
+  .gp-badge:hover { transform:translateY(-2px); filter:brightness(1.08); box-shadow:0 12px 34px -10px rgba(232,185,100,.55); }
+  .gp-note { display:block; margin-top:.55rem; font-family:var(--f-mono); font-size:.6rem; letter-spacing:.16em; text-transform:uppercase; color:var(--ice); }
+  .gp-note a { color:var(--cyan); }
+
+  /* ---- verified listing line ---- */
+  .iam-verify { display:inline-flex; flex-wrap:wrap; align-items:center; gap:.45rem .8rem; margin-top:1rem; padding:.4rem .75rem; border:1px solid rgba(232,185,100,.35); border-radius:12px; background:rgba(232,185,100,.06); font-family:var(--f-mono); font-size:.6rem; letter-spacing:.12em; text-transform:uppercase; color:var(--ice); }
+  /* hero: a touch tighter so the whole offer (badge + verified chip) sits above the fold */
+  #top .product-hero h1 { margin:.55rem 0 .7rem; }
+  #top .product-hero .lead { margin-bottom:.6rem; }
+  #top .product-hero .meta-row { margin-top:.8rem; }
+  #top .product-hero .cta-row { margin-top:1.1rem; }
+  /* first fold on a laptop: keep the verified listing line clear of the fixed AEDi button */
+  @media (min-width:960px) {
+    #top .product-hero .lead { max-width:46ch; }
+    #top .product-hero .meta-row .pill { padding:.28rem .7rem; }
+    #top .iam-verify { margin-top:.85rem; padding:.32rem .7rem; }
+  }
+  /* small screens: the AEDi button sits bottom-left over the first fold — stack the CTA + verified chip on the right so nothing hides behind it */
+  @media (max-width:640px) {
+    .product-hero .cta-row { justify-content:flex-end; }
+    .iam-verify { display:flex; width:fit-content; margin-left:auto; justify-content:flex-end; text-align:right; }
+  }
+  .iam-verify a { display:inline-flex; align-items:center; gap:.4rem; color:var(--text); text-decoration:none; white-space:nowrap; }
+  .iam-verify a:hover { color:#fff; }
+  .iam-verify .vx { color:var(--good); }
+
+  /* ---- features: 12 tiles in a calm 3-col grid on wide screens ---- */
+  .feat-grid { display:grid; gap:1rem; grid-template-columns:repeat(auto-fit, minmax(230px, 1fr)); }
+  @media (min-width:1100px) { .feat-grid { grid-template-columns:repeat(3, minmax(0,1fr)); } }
+
+  /* ---- screens carousel: 8 shots, scroll-snap, arrows on desktop ---- */
+  .shots-wrap { position:relative; }
+  .shots { display:flex; gap:1rem; overflow-x:auto; scroll-snap-type:x mandatory; padding-bottom:.9rem; scrollbar-width:thin; scrollbar-color:rgba(232,185,100,.45) transparent; }
+  .shots figure { flex:0 0 clamp(200px, 25%, 290px); margin:0; border-radius:20px; overflow:hidden; border:1px solid rgba(255,255,255,.16); background:#05070c; box-shadow:0 22px 60px -30px rgba(0,111,211,.6); scroll-snap-align:start; }
   .shots img { width:100%; height:auto; display:block; }
-  @media (max-width: 860px) { .shots { grid-template-columns:repeat(2, minmax(0,1fr)); } }
+  .shots-nav { display:flex; align-items:center; gap:.6rem; margin-top:.4rem; }
+  .shots-btn { width:42px; height:42px; display:grid; place-items:center; border-radius:50%; border:1px solid rgba(255,255,255,.22); background:rgba(255,255,255,.03); color:var(--text); cursor:pointer; transition:border-color .25s, transform .25s, background .25s; }
+  .shots-btn:hover { border-color:var(--orange); background:rgba(255,149,0,.1); transform:translateY(-2px); }
+  .shots-btn:disabled { opacity:.35; cursor:default; transform:none; }
+  .shots-btn svg { width:18px; height:18px; }
+  .shots-hint { margin-left:auto; font-family:var(--f-mono); font-size:.6rem; letter-spacing:.18em; text-transform:uppercase; color:var(--ice); }
+  @media (max-width:640px) { .shots figure { flex-basis:76%; } }
+
+  /* ---- privacy box ---- */
   .privacy-box { border:1px solid rgba(232,185,100,.35); background:linear-gradient(180deg, rgba(232,185,100,.07), rgba(0,111,211,.05)); border-radius:var(--radius, 18px); padding:clamp(1.2rem,3vw,2rem); }
   .privacy-box ul { margin:.8rem 0 0; padding-left:1.1rem; }
-  .privacy-box li { margin:.35rem 0; }
+  .privacy-box li { margin:.4rem 0; }
+
+  /* ---- FAQ ---- */
+  .faq { display:grid; gap:.6rem; }
+  .faq details { border:1px solid var(--line); border-radius:12px; background:rgba(255,255,255,.02); padding:.9rem 1.1rem; }
+  .faq summary { cursor:pointer; font-weight:600; color:var(--text); }
+  .faq p { margin:.55rem 0 0; font-size:var(--step--1); }
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://ionity.co.za/"}, {"@type": "ListItem", "position": 2, "name": "Freebies", "item": "https://ionity.co.za/freebies.html"}, {"@type": "ListItem", "position": 3, "name": "Iam", "item": "https://ionity.co.za/iam/"}]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "MobileApplication", "name": "Iam — Offline Bible + AI", "alternateName": "Iam", "description": "The Bible, offline, with Scribe — an AI that runs on your phone. 46 translations in 24 languages, tappable verse citations, notes and journal, 29,000 cross-references, photo-to-verse OCR, voice navigation and dictation, sketch studio, memorise trainer, daily text, reading plans, atlas and timeline.", "applicationCategory": "ReferenceApplication", "operatingSystem": "Android", "url": "https://ionity.co.za/iam/", "installUrl": "https://play.google.com/store/apps/details?id=io.ionity.iam", "downloadUrl": "https://play.google.com/store/apps/details?id=io.ionity.iam", "image": "https://ionity.co.za/assets/img/iam/iam-feature.png", "screenshot": ["https://ionity.co.za/assets/img/iam/iam-screen-1.png", "https://ionity.co.za/assets/img/iam/iam-screen-2.png", "https://ionity.co.za/assets/img/iam/iam-screen-3.png", "https://ionity.co.za/assets/img/iam/iam-screen-4.png"], "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "ZAR"}, "author": {"@type": "Person", "name": "Johan Wilhelm van Antwerp"}, "publisher": {"@id": "https://ionity.co.za/#org"}, "privacyPolicy": "https://www.ionity.today/iam/privacy"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "MobileApplication", "name": "Iam — Offline Bible + AI", "alternateName": "Iam", "description": "The Bible, offline, with Scribe — an AI that runs on your phone. 46 translations in 24 languages, tappable verse citations, notes and journal, 29,000 cross-references, photo-to-verse OCR, voice navigation and dictation, sketch studio, memorise trainer, daily text, reading plans, atlas and timeline.", "applicationCategory": "ReferenceApplication", "operatingSystem": "Android", "url": "https://ionity.co.za/iam/", "sameAs": ["https://play.google.com/store/apps/details?id=io.ionity.iam", "https://www.ionity.today/iam/"], "installUrl": "https://play.google.com/store/apps/details?id=io.ionity.iam", "downloadUrl": "https://play.google.com/store/apps/details?id=io.ionity.iam", "image": "https://ionity.co.za/assets/img/iam/iam-feature.png", "screenshot": ["https://ionity.co.za/assets/img/iam/iam-screen-1.png", "https://ionity.co.za/assets/img/iam/iam-screen-2.png", "https://ionity.co.za/assets/img/iam/iam-screen-3.png", "https://ionity.co.za/assets/img/iam/iam-screen-4.png"], "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "ZAR"}, "aggregateRating": {"@type": "AggregateRating", "ratingValue": "4.9", "bestRating": "5", "ratingCount": "7"}, "author": {"@type": "Person", "name": "Johan Wilhelm van Antwerp"}, "publisher": {"@id": "https://ionity.co.za/#org"}, "privacyPolicy": "https://www.ionity.co.za/iam/privacy/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is Iam really free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Iam is free on Google Play with no ads, no paywall and no account needed."}}, {"@type": "Question", "name": "Does Iam work offline?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The translations, your notes and Scribe — the AI companion — all live on your phone, so it keeps working without signal. Scribe's model downloads once over HTTPS when you choose it."}}, {"@type": "Question", "name": "How does Iam work on the web?", "acceptedAnswer": {"@type": "Answer", "text": "ionity.co.za/iam/ and ionity.today/iam/ are the official web pages for the Android app. They show what is inside and link straight to Google Play, and a shared verse link (for example ionity.co.za/iam/?ref=JHN.3.16) opens Iam at that passage on an Android phone."}}, {"@type": "Question", "name": "What translations does Iam include?", "acceptedAnswer": {"@type": "Answer", "text": "46 translations in 24 languages, including English, Afrikaans and many more — switchable in a tap."}}, {"@type": "Question", "name": "Does Iam collect my data?", "acceptedAnswer": {"@type": "Answer", "text": "No. Reading, notes, highlights and Scribe conversations stay on your device. Google sign-in is optional and stays on the device; an anonymous Like is sent only when you tap it. No ads, analytics or tracking."}}]}</script>
 </head>
 <body>
 <canvas id="bg3d" aria-hidden="true"></canvas>
@@ -110,20 +159,23 @@
   <div class="product-hero">
     <div class="reveal">
       <img class="iam-icon" src="../assets/img/iam/iam-icon-512.png" alt="Iam app icon — a pillar of light rising from an open book" width="84" height="84" decoding="async">
-      <span class="kicker" style="color:var(--orange)">Freebies · Android app · by Ionity</span>
+      <span class="kicker" style="color:var(--orange)">Official Iam app · Freebies · Android</span>
       <h1><span class="iam-title">Iam</span> — the Bible, offline. <span class="warm-text">With Scribe.</span></h1>
-      <p class="lead">46 translations in 24 languages, an AI companion that runs entirely on your phone, and notes on every verse. No ads, no paywall, works without signal.</p>
+      <p class="lead">46 translations in 24 languages, an AI companion that runs on your phone, and notes on every verse. No ads, no paywall, works without signal.</p>
       <div class="meta-row">
         <span class="pill"><span class="dot"></span> 100% free</span>
-        <span class="pill">Android</span>
+        <span class="pill">Android 8+</span>
         <span class="pill">Offline · on-device AI</span>
       </div>
       <div class="cta-row">
-        <a class="gp-badge" href="https://play.google.com/store/apps/details?id=io.ionity.iam" target="_blank" rel="noopener" data-sfx="confirm" aria-label="Get Iam on Google Play">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#00D7FE" d="M3.6 1.8 13.3 12l-9.7 10.2c-.3-.2-.6-.6-.6-1.1V2.9c0-.5.3-.9.6-1.1z"/><path fill="#FFCE00" d="m16.6 15.3-3.3-3.3 3.3-3.3 3.9 2.2c1.1.6 1.1 1.6 0 2.2z"/><path fill="#FF3A44" d="M16.6 15.3 13.3 12l-9.7 10.2c.4.2.9.2 1.5-.1z"/><path fill="#00F076" d="M16.6 8.7 5.1 1.9c-.6-.3-1.1-.3-1.5-.1L13.3 12z"/></svg>
-          <span><small>Get it on</small><strong>Google Play</strong></span>
+        <a class="gp-badge" href="https://play.google.com/store/apps/details?id=io.ionity.iam" target="_blank" rel="noopener" data-sfx="confirm" aria-label="Get Iam on Google Play — official Android app">
+          <img src="../assets/img/iam/google-play-badge.png" alt="Get it on Google Play" width="180" height="70" fetchpriority="high" decoding="async">
         </a>
         <a class="btn btn-ghost" href="#features">What's inside <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+      <div class="iam-verify" aria-label="Official Google Play listing: Iam — Offline Bible + AI, io.ionity.iam, rated 4.9 from 7 reviews">
+        <a href="https://play.google.com/store/apps/details?id=io.ionity.iam" target="_blank" rel="noopener"><span class="vx" aria-hidden="true">✓</span> Official Google Play listing</a>
+        <span>★ 4.9 · 7 reviews</span>
       </div>
     </div>
     <a class="browser reveal d2" href="https://play.google.com/store/apps/details?id=io.ionity.iam" target="_blank" rel="noopener" aria-label="Iam on Google Play">
@@ -142,14 +194,16 @@
       <p class="lead mt-1">Iam is a free Android Bible built by Ionity Global in Centurion, South Africa. Every translation, every note and the Scribe AI live on the phone itself — so it keeps working on a plane, in a rural church, or wherever the signal drops.</p>
       <p class="mt-1">Ask Scribe a question and it answers with verse citations you can tap to open the passage. Share a verse and the link opens straight back into Iam on the reader's phone.</p>
       <div class="cta-row mt-2">
-        <a class="btn btn-warm" href="https://play.google.com/store/apps/details?id=io.ionity.iam" target="_blank" rel="noopener">Install free <svg class="ext-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
-        <a class="btn btn-ghost" href="https://www.ionity.today/iam/privacy" target="_blank" rel="noopener">Privacy policy <svg class="ext-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+        <a class="gp-badge sm" href="https://play.google.com/store/apps/details?id=io.ionity.iam" target="_blank" rel="noopener" aria-label="Get Iam on Google Play">
+          <img src="../assets/img/iam/google-play-badge.png" alt="Get it on Google Play" width="160" height="62" loading="lazy" decoding="async">
+        </a>
+        <a class="btn btn-ghost" href="privacy.html">Privacy policy <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
       </div>
     </div>
     <div>
       <figure class="browser" style="margin:0">
         <div class="browser-bar"><i></i><i></i><i></i><span class="url">Iam · Meet Scribe</span></div>
-        <img src="../assets/img/iam/iam-screen-2.png" alt="Iam screen: Meet Scribe. A small AI that lives on your phone. Every verse it cites is one tap away." width="1080" height="1920" loading="lazy" decoding="async" style="max-height:560px;object-fit:cover;object-position:center 40%">
+        <img src="../assets/img/iam/iam-screen-5.png" alt="Iam screen: Meet Scribe. A small AI that lives on your phone. Every verse it cites is one tap away." width="1080" height="1920" loading="lazy" decoding="async" style="max-height:560px;object-fit:cover;object-position:center 62%">
       </figure>
     </div>
   </div>
@@ -161,7 +215,7 @@
     <h2>Everything inside <span class="warm-text">Iam</span>.</h2>
     <p>All of it free. All of it on your device.</p>
   </div>
-  <div class="mini-grid reveal">
+  <div class="feat-grid reveal">
     <div class="mini"><span class="k">Read</span><h4>46 translations · 24 languages</h4><p>Fully offline — English, Afrikaans and many more, switchable in a tap.</p></div>
     <div class="mini"><span class="k">AI</span><h4>Scribe, on-device</h4><p>An AI companion that runs on your phone, with tappable verse citations.</p></div>
     <div class="mini"><span class="k">Write</span><h4>Notes · journal · highlights</h4><p>Notes on a verse or a page, a journal, highlights, tags and pins — backup in one file.</p></div>
@@ -173,7 +227,7 @@
     <div class="mini"><span class="k">Daily</span><h4>Daily text</h4><p>A scripture for each day with an optional local reminder.</p></div>
     <div class="mini"><span class="k">Plan</span><h4>Reading plans</h4><p>Pick a plan and keep your place, day by day.</p></div>
     <div class="mini"><span class="k">Explore</span><h4>Atlas &amp; timeline</h4><p>See where and when it happened — Bible places and history at a glance.</p></div>
-    <div class="mini"><span class="k">Share</span><h4>Links that open the verse</h4><p>Shared links like ionity.today/iam/?ref=JHN.3.16 open straight into Iam.</p></div>
+    <div class="mini"><span class="k">Share</span><h4>Links that open the verse</h4><p>Shared links like ionity.co.za/iam/?ref=JHN.3.16 open straight into Iam.</p></div>
   </div>
 </section>
 
@@ -181,12 +235,24 @@
   <div class="section-head reveal">
     <span class="kicker" style="color:var(--orange)">03 · Screens</span>
     <h2>Quiet, dark, <span class="warm-text">beautiful</span>.</h2>
+    <p>Real screens from the app, in reading order.</p>
   </div>
-  <div class="shots reveal">
-    <figure><img src="../assets/img/iam/iam-screen-1.png" alt="Iam: The Bible, offline. 46 translations in 24 languages." width="1080" height="1920" loading="lazy" decoding="async"></figure>
-    <figure><img src="../assets/img/iam/iam-screen-2.png" alt="Iam: Meet Scribe. A small AI that lives on your phone." width="1080" height="1920" loading="lazy" decoding="async"></figure>
-    <figure><img src="../assets/img/iam/iam-screen-3.png" alt="Iam: Your notes, everywhere. Highlights, tags, pins, backup in one file." width="1080" height="1920" loading="lazy" decoding="async"></figure>
-    <figure><img src="../assets/img/iam/iam-screen-4.png" alt="Iam: Private by design. Made in Centurion, South Africa." width="1080" height="1920" loading="lazy" decoding="async"></figure>
+  <div class="shots-wrap reveal">
+    <div class="shots" id="shots" tabindex="0" aria-label="Iam screenshots — scroll or use the arrows">
+      <figure><img src="../assets/img/iam/iam-screen-1.png" alt="Iam: Your Bible, offline — Daily Text, continue reading, Scribe, all on-device." width="1080" height="1920" loading="lazy" decoding="async"></figure>
+      <figure><img src="../assets/img/iam/iam-screen-2.png" alt="Iam reader: 46 translations in 24 languages. Swipe chapters, tap any verse." width="1080" height="1920" loading="lazy" decoding="async"></figure>
+      <figure><img src="../assets/img/iam/iam-screen-3.png" alt="Iam search: words, references, or how you feel." width="1080" height="1920" loading="lazy" decoding="async"></figure>
+      <figure><img src="../assets/img/iam/iam-screen-4.png" alt="Iam parallel view: compare any two translations side by side, verse-aligned." width="1080" height="1920" loading="lazy" decoding="async"></figure>
+      <figure><img src="../assets/img/iam/iam-screen-5.png" alt="Iam: Meet Scribe — an AI that runs on your phone and cites every verse." width="1080" height="1920" loading="lazy" decoding="async"></figure>
+      <figure><img src="../assets/img/iam/iam-screen-6.png" alt="Iam notes and journal: on a verse, a chapter, or just a thought." width="1080" height="1920" loading="lazy" decoding="async"></figure>
+      <figure><img src="../assets/img/iam/iam-screen-7.png" alt="Iam library: public-domain Bibles, ready offline." width="1080" height="1920" loading="lazy" decoding="async"></figure>
+      <figure><img src="../assets/img/iam/iam-screen-8.png" alt="Iam reading plans: topical plans generated for you." width="1080" height="1920" loading="lazy" decoding="async"></figure>
+    </div>
+    <div class="shots-nav">
+      <button class="shots-btn" id="shotsPrev" type="button" aria-label="Previous screenshots" disabled><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg></button>
+      <button class="shots-btn" id="shotsNext" type="button" aria-label="Next screenshots"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></button>
+      <span class="shots-hint">Swipe or scroll · 8 screens</span>
+    </div>
   </div>
 </section>
 
@@ -203,23 +269,37 @@
       <li>No ads, no analytics, no tracking. Uninstalling deletes your data.</li>
     </ul>
     <div class="cta-row mt-2">
-      <a class="btn btn-primary" href="https://www.ionity.today/iam/privacy" target="_blank" rel="noopener">Read the full privacy policy <svg class="ext-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+      <a class="btn btn-primary" href="privacy.html">Read the full privacy policy <svg class="ext-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
     </div>
+  </div>
+</section>
+
+<section class="wrap" id="faq" data-act="FAQ">
+  <div class="section-head reveal">
+    <span class="kicker" style="color:var(--orange)">05 · Questions</span>
+    <h2>Good to <span class="warm-text">know</span>.</h2>
+  </div>
+  <div class="faq reveal">
+    <details><summary>Is Iam really free?</summary><p>Yes. Iam is free on Google Play with no ads, no paywall and no account needed.</p></details>
+    <details><summary>Does Iam work offline?</summary><p>Yes. The translations, your notes and Scribe — the AI companion — all live on your phone, so it keeps working without signal. Scribe's model downloads once over HTTPS when you choose it.</p></details>
+    <details><summary>How does Iam work on the web?</summary><p>ionity.co.za/iam/ and ionity.today/iam/ are the official web pages for the Android app. They show what is inside and link straight to Google Play, and a shared verse link (for example <code>ionity.co.za/iam/?ref=JHN.3.16</code>) opens Iam at that passage on an Android phone.</p></details>
+    <details><summary>What translations does Iam include?</summary><p>46 translations in 24 languages, including English, Afrikaans and many more — switchable in a tap.</p></details>
+    <details><summary>Does Iam collect my data?</summary><p>No. Reading, notes, highlights and Scribe conversations stay on your device. Google sign-in is optional and stays on the device; an anonymous Like is sent only when you tap it. No ads, analytics or tracking. Read the <a href="privacy.html">full privacy policy</a>.</p></details>
   </div>
 </section>
 
 <section class="wrap" id="get" data-act="Get Iam">
   <div class="feature center reveal">
-    <span class="kicker" style="justify-content:center;color:var(--orange)">05 · Free download</span>
+    <span class="kicker" style="justify-content:center;color:var(--orange)">06 · Free download</span>
     <h2 class="mt-1"><span class="iam-title">Iam</span> — <span class="warm-text">free on Google Play</span>.</h2>
     <p class="lead mt-1" style="margin-inline:auto;max-width:50ch">No account needed, no ads. Questions or feedback? <a href="mailto:ai@ionity.today" style="color:var(--cyan)">ai@ionity.today</a> · +27 646 999 877.</p>
     <div class="cta-row" style="justify-content:center;margin-top:1.6rem">
-      <a class="gp-badge" href="https://play.google.com/store/apps/details?id=io.ionity.iam" target="_blank" rel="noopener" aria-label="Get Iam on Google Play">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#00D7FE" d="M3.6 1.8 13.3 12l-9.7 10.2c-.3-.2-.6-.6-.6-1.1V2.9c0-.5.3-.9.6-1.1z"/><path fill="#FFCE00" d="m16.6 15.3-3.3-3.3 3.3-3.3 3.9 2.2c1.1.6 1.1 1.6 0 2.2z"/><path fill="#FF3A44" d="M16.6 15.3 13.3 12l-9.7 10.2c.4.2.9.2 1.5-.1z"/><path fill="#00F076" d="M16.6 8.7 5.1 1.9c-.6-.3-1.1-.3-1.5-.1L13.3 12z"/></svg>
-        <span><small>Get it on</small><strong>Google Play</strong></span>
+      <a class="gp-badge" href="https://play.google.com/store/apps/details?id=io.ionity.iam" target="_blank" rel="noopener" aria-label="Get Iam on Google Play — official Android app">
+        <img src="../assets/img/iam/google-play-badge.png" alt="Get it on Google Play" width="180" height="70" loading="lazy" decoding="async">
       </a>
       <a class="btn btn-ghost" href="../freebies.html">More freebies <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
     </div>
+    <span class="gp-note">Official listing · <a href="https://play.google.com/store/apps/details?id=io.ionity.iam" target="_blank" rel="noopener">play.google.com/store/apps/details?id=io.ionity.iam</a></span>
   </div>
 </section>
 </main>
@@ -369,5 +449,45 @@
 <script defer src="../assets/js/backdrop.bundle.js?v=193"></script>
 <!-- DMCA badge helper (makes the protection badge verifiable) -->
 <script src="https://images.dmca.com/Badges/DMCABadgeHelper.min.js" async></script>
+
+<!-- Iam: screenshots carousel (scroll-snap, arrows, keyboard) -->
+<script>
+(function () {
+  var rail = document.getElementById('shots'), prev = document.getElementById('shotsPrev'), next = document.getElementById('shotsNext');
+  if (!rail || !prev || !next) return;
+  function step() {
+    var fig = rail.querySelector('figure');
+    return fig ? fig.getBoundingClientRect().width + 16 : 300;
+  }
+  function update() {
+    var max = rail.scrollWidth - rail.clientWidth - 2;
+    prev.disabled = rail.scrollLeft <= 2;
+    next.disabled = rail.scrollLeft >= max;
+  }
+  prev.addEventListener('click', function () { rail.scrollBy({ left: -step() * 2, behavior: 'smooth' }); });
+  next.addEventListener('click', function () { rail.scrollBy({ left: step() * 2, behavior: 'smooth' }); });
+  rail.addEventListener('scroll', update, { passive: true });
+  rail.addEventListener('keydown', function (e) {
+    if (e.key === 'ArrowRight') { next.click(); e.preventDefault(); }
+    if (e.key === 'ArrowLeft') { prev.click(); e.preventDefault(); }
+  });
+  window.addEventListener('resize', update);
+  update();
+})();
+</script>
+
+<!-- Iam: deep-link hand-off — ionity.co.za/iam/?ref=JHN.3.16 opens the Android app at the verse -->
+<script>
+(function () {
+  var q = new URLSearchParams(location.search);
+  var ref = q.get('ref');
+  if (!ref) return;
+  var isAndroid = /Android/i.test(navigator.userAgent);
+  if (isAndroid) {
+    var app = 'iam://read?ref=' + encodeURIComponent(ref) + (q.get('t') ? '&t=' + encodeURIComponent(q.get('t')) : '');
+    setTimeout(function () { location.href = app; }, 350);
+  }
+})();
+</script>
 </body>
 </html>
