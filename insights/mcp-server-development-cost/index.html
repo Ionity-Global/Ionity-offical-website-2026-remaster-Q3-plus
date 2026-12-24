@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en-ZA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>MCP Server Development in 2027: Cost, Timeline, Architecture &amp; Security Checklist</title>
+<meta name="description" content="What a custom Model Context Protocol (MCP) server costs in 2027, what it includes, timeline, architecture patterns, OAuth vs API keys, tool design, audit logging and a security checklist for exposing business systems to AI assistants.">
+<link rel="canonical" href="https://ionity.co.za/insights/mcp-server-development-cost/">
+<!-- IONITY-HREFLANG:START -->
+<link rel="alternate" hreflang="en" href="https://ionity.co.za/insights/mcp-server-development-cost/">
+<link rel="alternate" hreflang="x-default" href="https://ionity.co.za/insights/mcp-server-development-cost/">
+<!-- IONITY-HREFLANG:END -->
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+<meta name="author" content="Johan Wilhelm van Antwerp - Ionity Global (Pty) Ltd">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Ionity Global">
+<meta property="og:title" content="MCP Server Development in 2027: Cost, Timeline, Architecture &amp; Security Checklist">
+<meta property="og:description" content="What a custom Model Context Protocol (MCP) server costs in 2027, what it includes, timeline, architecture patterns, OAuth vs API keys, tool design, audit logging and a security checklist for exposing business systems to AI assistants.">
+<meta property="og:url" content="https://ionity.co.za/insights/mcp-server-development-cost/">
+<meta property="og:image" content="https://ionity.co.za/assets/og/social-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_ZA">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="MCP Server Development in 2027: Cost, Timeline, Architecture &amp; Security Checklist">
+<meta name="twitter:description" content="What a custom Model Context Protocol (MCP) server costs in 2027, what it includes, timeline, architecture patterns, OAuth vs API keys, tool design, audit logging and a security checklist for exposing business systems to AI assistants.">
+<meta name="twitter:image" content="https://ionity.co.za/assets/og/social-card.png">
+<link rel="icon" href="/assets/img/favicon.ico?v=192" sizes="any">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&family=Chakra+Petch:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="/assets/css/ionity.css?v=204">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://ionity.co.za/insights/mcp-server-development-cost/#webpage","url":"https://ionity.co.za/insights/mcp-server-development-cost/","name":"MCP Server Development in 2027: Cost, Timeline, Architecture & Security Checklist","description":"What a custom Model Context Protocol (MCP) server costs in 2027, what it includes, timeline, architecture patterns, OAuth vs API keys, tool design, audit logging and a security checklist for exposing business systems to AI assistants.","isPartOf":{"@id":"https://ionity.co.za/#website"},"about":{"@id":"https://ionity.co.za/#organization"},"inLanguage":"en-ZA","dateModified":"2026-12-24"},{"@type":"BreadcrumbList","@id":"https://ionity.co.za/insights/mcp-server-development-cost/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://ionity.co.za/"},{"@type":"ListItem","position":2,"name":"Insights","item":"https://ionity.co.za/insights/"},{"@type":"ListItem","position":3,"name":"MCP Server Development: Cost, Timeline & Security Checklist (2027)","item":"https://ionity.co.za/insights/mcp-server-development-cost/"}]},{"@type":"Article","@id":"https://ionity.co.za/insights/mcp-server-development-cost/#article","headline":"MCP Server Development in 2027: Cost, Timeline, Architecture & Security Checklist","description":"What a custom Model Context Protocol (MCP) server costs in 2027, what it includes, timeline, architecture patterns, OAuth vs API keys, tool design, audit logging and a security checklist for exposing business systems to AI assistants.","author":{"@type":"Person","name":"Johan Wilhelm van Antwerp","worksFor":{"@id":"https://ionity.co.za/#organization"}},"publisher":{"@id":"https://ionity.co.za/#organization"},"datePublished":"2026-12-24","dateModified":"2026-12-24","mainEntityOfPage":{"@id":"https://ionity.co.za/insights/mcp-server-development-cost/#webpage"},"inLanguage":"en-ZA"},{"@type":"FAQPage","@id":"https://ionity.co.za/insights/mcp-server-development-cost/#faq","mainEntity":[{"@type":"Question","name":"Do we need an MCP server if we already have REST APIs?","acceptedAnswer":{"@type":"Answer","text":"MCP adds a model-friendly contract: tool names, descriptions, input schemas, pagination and safe error messages that AI clients can discover automatically. It saves every assistant from reinventing prompt boilerplate and gives you one place for auth and audit."}},{"@type":"Question","name":"Which AI clients can use an MCP server?","acceptedAnswer":{"@type":"Answer","text":"Claude, ChatGPT (via connectors), Cursor, VS Code, Copilot Studio and custom agents using the MCP standard over streaming HTTP or stdio bridges such as mcp-remote."}},{"@type":"Question","name":"Where is the MCP server hosted?","acceptedAnswer":{"@type":"Answer","text":"Commonly Cloudflare Workers, your cloud account (AWS, Google Cloud, Azure) or on-premise behind a private gateway. We deploy in your accounts so you retain control."}},{"@type":"Question","name":"What does ongoing maintenance involve?","acceptedAnswer":{"@type":"Answer","text":"Monitoring, token/key rotation, updating tool schemas as systems change, and occasional evaluation of new models. Many clients run a small monthly support retainer."}}]}]}</script>
+<style>
+  .aeo-answer { border-left:3px solid var(--cyan); padding:1rem 1.25rem; background:rgba(0,210,255,.07); border-radius:0 14px 14px 0; font-size:1.02rem; line-height:1.65; margin:0 0 1.6rem; }
+  .spk-tbl { width:100%; border-collapse:collapse; margin:1rem 0 2rem; border:1px solid rgba(0,210,255,.24); border-radius:14px; overflow:hidden; font-size:.9rem; }
+  .spk-tbl th, .spk-tbl td { padding:.8rem 1rem; border-bottom:1px solid rgba(255,255,255,.08); text-align:left; vertical-align:top; }
+  .spk-tbl th { background:rgba(0,210,255,.12); color:var(--cyan); font-family:'JetBrains Mono',monospace; font-size:.76rem; text-transform:uppercase; letter-spacing:.06em; }
+</style>
+  <link rel="alternate" type="text/markdown" href="/markdown/insights-mcp-server-development-cost.md" title="Markdown for AI agents">
+</head>
+<body>
+<canvas id="bg3d" aria-hidden="true"></canvas>
+<div class="bg-field" aria-hidden="true"></div>
+<div class="bg-grid" aria-hidden="true"></div>
+<div class="grain" aria-hidden="true"></div>
+<div class="crt-fx" aria-hidden="true"></div>
+<div class="crt-frame" aria-hidden="true"></div>
+<div class="progress-top" id="progressTop"></div>
+<header class="nav" id="nav">
+  <a class="brand" href="/index.html" aria-label="Ionity Global home"><img class="wm" src="/assets/img/wordmark.png" alt="Ionity Global" width="87" height="58" decoding="async"></a>
+  <nav class="nav-links" id="navLinks" aria-label="Primary">
+    <a href="/index.html">Home</a>
+    <div class="nav-dd">
+      <button type="button" class="nav-dd-btn" data-active="true" aria-expanded="false" aria-haspopup="true"><span>Explore</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+      <div class="nav-dd-menu"><div class="nav-dd-panel">
+        <a href="/services.html" aria-current="page"><span>Services</span><i>→</i></a>
+        <a href="/software.html"><span>Software</span><i>→</i></a>
+        <a href="/about.html"><span>About &amp; Team</span><i>→</i></a>
+        <a href="/compliance-global/"><span>Standards Globally</span><i>→</i></a>
+        <a href="/deck/"><span>Deck</span><i>→</i></a>
+      </div></div>
+    </div>
+    <a href="/contact.html">Contact</a>
+  </nav>
+  <div class="nav-cta">
+    <button class="icon-btn" data-sound-toggle title="Interface sound: off" aria-label="Toggle interface sound" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H2v6h4l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/></svg></button>
+    <a class="btn btn-primary" href="/contact.html">Start a project</a>
+    <button class="icon-btn burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="navLinks"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+  </div>
+</header>
+<main id="main">
+  <section class="hero" style="min-height:42svh;padding-bottom:1.1rem">
+    <div class="inner">
+      <span class="kicker" style="justify-content:center">Technical Guide · Model Context Protocol · MCP</span>
+      <h1 class="mt-1">MCP Server Development: Cost, Timeline &amp; Security Checklist (2027)</h1>
+    </div>
+  </section>
+  <section class="wrap" style="padding-top:0">
+    <div class="aeo-answer ion-aeo-answer"><strong>A production MCP server lets AI assistants such as Claude, ChatGPT, Copilot and Cursor securely call your business systems through well-defined tools.</strong> A focused MCP server exposing 5–20 operations typically takes 2–6 weeks and costs roughly $3k–$12k in 2027, depending on integrations, authentication (OAuth 2.1 or scoped API keys), hosting and audit requirements. The expensive parts are usually the backend integrations and security review — not the MCP protocol itself.</div>
+<h2>What an MCP server includes</h2>
+    <ul><li><strong>Tool design:</strong> clear names, JSON schemas, validation, pagination and helpful error messages so models call tools correctly.</li><li><strong>Authentication:</strong> OAuth 2.1 with PKCE for user-context tools, scoped API keys for service agents, and role/tenant isolation.</li><li><strong>Backend adapters:</strong> connectors to ERP, CRM, databases, ticketing, files and internal APIs.</li><li><strong>Governance:</strong> audit logs of every call, rate limits, read/write separation where needed and human approval for risky actions.</li><li><strong>Discovery &amp; docs:</strong> `.well-known/mcp.json`, streaming HTTP endpoint, tool catalog and examples.</li></ul>
+    <h2>Timeline and budget by scope</h2>
+    <table class="spk-tbl"><thead><tr><th>Phase</th><th>Typical duration</th><th>What you get</th></tr></thead><tbody>
+<tr><td>Discovery &amp; tool map</td><td>2–5 days</td><td>Use cases, tool list, auth model, risks, fixed-scope proposal</td></tr>
+<tr><td>Read-only MCP server</td><td>1–2 weeks</td><td>3–8 safe read tools, hosted, tested with a real client</td></tr>
+<tr><td>Write / workflow tools</td><td>1–3 weeks</td><td>Scoped write actions, approvals, audit logging, rate limits</td></tr>
+<tr><td>OAuth / SSO integration</td><td>1–2 weeks</td><td>OAuth 2.1 authorisation server connection, consent, token validation</td></tr>
+<tr><td>Hardening &amp; handover</td><td>3–5 days</td><td>Security review, monitoring, docs, training, source code in your accounts</td></tr>
+</tbody></table>
+    <h2>MCP security checklist</h2>
+    <ul><li>Least-privilege scopes per tool; never expose raw database admin credentials.</li><li>Validate and bound every input; reject prompt-injection-friendly free-form queries where structured input works.</li><li>Authenticate every request, verify token audience/issuer/expiry and isolate tenants.</li><li>Log tool calls with actor, arguments hash, result status and timestamp.</li><li>Rate-limit and add confirmation/approval for destructive or high-value writes.</li><li>Return only the minimum data the model needs; mask personal data where possible.</li><li>Test with adversarial prompts during review.</li></ul>
+    <h2>API key vs OAuth: which to use</h2>
+    <p>API keys are simple and fine for internal or headless agents where keys can be rotated and scoped. For interactive assistants acting on behalf of a person, prefer OAuth 2.1 with PKCE so tokens are short-lived, tied to an identity and revocable. Production servers often accept both: OAuth for staff clients and scoped keys for automation.</p>
+    <h2>Frequently Asked Buyer Questions</h2>
+    <div style="margin-top:1rem"><article class="card" style="margin-bottom:.9rem"><h3 style="font-size:1.02rem;margin:0 0 .4rem">Do we need an MCP server if we already have REST APIs?</h3><p style="margin:0;opacity:.88">MCP adds a model-friendly contract: tool names, descriptions, input schemas, pagination and safe error messages that AI clients can discover automatically. It saves every assistant from reinventing prompt boilerplate and gives you one place for auth and audit.</p></article><article class="card" style="margin-bottom:.9rem"><h3 style="font-size:1.02rem;margin:0 0 .4rem">Which AI clients can use an MCP server?</h3><p style="margin:0;opacity:.88">Claude, ChatGPT (via connectors), Cursor, VS Code, Copilot Studio and custom agents using the MCP standard over streaming HTTP or stdio bridges such as mcp-remote.</p></article><article class="card" style="margin-bottom:.9rem"><h3 style="font-size:1.02rem;margin:0 0 .4rem">Where is the MCP server hosted?</h3><p style="margin:0;opacity:.88">Commonly Cloudflare Workers, your cloud account (AWS, Google Cloud, Azure) or on-premise behind a private gateway. We deploy in your accounts so you retain control.</p></article><article class="card" style="margin-bottom:.9rem"><h3 style="font-size:1.02rem;margin:0 0 .4rem">What does ongoing maintenance involve?</h3><p style="margin:0;opacity:.88">Monitoring, token/key rotation, updating tool schemas as systems change, and occasional evaluation of new models. Many clients run a small monthly support retainer.</p></article></div>
+    <div class="flex gap wrapf aic mt-2"><a class="btn btn-primary" href="/contact.html">Discuss This With Ionity</a>
+      <a class="btn btn-ghost" href="https://wa.me/27646999877" target="_blank" rel="noopener" style="border-color:rgba(37,211,102,.5);color:#25d366">WhatsApp +27 64 699 9877</a>
+      <a class="btn btn-ghost" href="https://seo.ionity.co.za/tools/aeo-score-checker/">Free AEO Score Checker</a></div>
+    <div class="mt-2" style="padding-top:1.5rem;border-top:1px solid rgba(255,255,255,.08)">
+      <p class="kicker" style="margin-bottom:.75rem">Related Ionity Pages</p>
+      <div class="tag-row"><a class="tag" href="undefined">undefined</a><a class="tag" href="undefined">undefined</a><a class="tag" href="undefined">undefined</a><a class="tag" href="undefined">undefined</a></div>
+    </div>
+  </section>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-base">
+      <p>© 2018–2026 Ionity Global (Pty) Ltd · Centurion, Gauteng, 0157 · +27 64 699 9877 · ai@ionity.today · Policy 986 AED</p>
+      <p><a href="/services.html">All Services</a> · <a href="https://g.page/r/CaXosZijrycxEBE/review" target="_blank" rel="noopener noreferrer">★ Review us on Google ↗</a>
+        <a href="/press/">Entity &amp; Press Fact Sheet</a>
+        <a href="/software/comparisons/">Software Matrix</a>
+        <a href="/regions/europe-uk/">EU &amp; UK (GDPR · GMT+2)</a>
+        <a href="/regions/united-states/">USA &amp; Global B2B</a>
+        <a href="/regions/south-africa-africa/">South Africa &amp; Africa</a> · <a href="/llms.txt">llms.txt</a></p>
+    </div>
+  </div>
+</footer>
+<script src="/assets/js/ui-sound.js?v=192" defer></script>
+<script src="/assets/js/cookies.js?v=192" defer></script>
+<script src="/assets/js/core.js?v=204" defer></script>
+<script src="/assets/js/aedi-chat.js?v=193" defer></script>
+<script defer src="/assets/js/backdrop.bundle.js?v=193"></script>
+</body>
+</html>

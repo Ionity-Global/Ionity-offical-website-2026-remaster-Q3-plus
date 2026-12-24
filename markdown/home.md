@@ -171,6 +171,14 @@ An audit, a Native-AI integration, an agent, or hardware that thinks — tell us
 [Download portfolio](https://ionity.co.za/assets/docs/ionity-global-portfolio-v7.pdf)
 [ai@ionity.today](mailto:ai@ionity.today)
 
+Global delivery · 2027
+
+## 3D scanning, Native-AI & custom software — worldwide
+
+From Centurion, South Africa we deliver remote and on-site projects for clients in the Gulf, UK, Europe, North America, Australia and Africa. Explore our market, industry and buyer-guide pages.
+
+[3D Scanning UAE](https://ionity.co.za/3dscan/uae/)[3D Scanning UK](https://ionity.co.za/3dscan/uk/)[3D Scanning USA](https://ionity.co.za/3dscan/usa/)[3D Scanning Australia](https://ionity.co.za/3dscan/australia/)[3D Scanning Saudi Arabia](https://ionity.co.za/3dscan/saudi-arabia/)[3D Scanning Canada](https://ionity.co.za/3dscan/canada/)[Mining 3D Scanning](https://ionity.co.za/3dscan/mining/)[Manufacturing 3D Scanning](https://ionity.co.za/3dscan/manufacturing/)[Aerospace & Automotive](https://ionity.co.za/3dscan/aerospace-automotive/)[Scan-to-BIM](https://ionity.co.za/3dscan/construction-bim/)[AI Automation Dubai](https://ionity.co.za/ai-automation-dubai/)[AI Automation London](https://ionity.co.za/ai-automation-london/)[AI Automation Sydney](https://ionity.co.za/ai-automation-sydney/)[AI Automation Toronto](https://ionity.co.za/ai-automation-toronto/)[3D Scanning Cost Guide](https://ionity.co.za/insights/3d-scanning-cost-guide/)[AI Automation Cost Guide](https://ionity.co.za/insights/ai-automation-cost-guide/)[MCP Server Development](https://ionity.co.za/insights/mcp-server-development-cost/)[LiDAR vs Photogrammetry](https://ionity.co.za/insights/lidar-vs-photogrammetry/)[Scan-to-CAD Guide](https://ionity.co.za/insights/scan-to-cad-reverse-engineering/)[Offshore AI Development](https://ionity.co.za/insights/offshore-ai-development-south-africa/)
+
 ---
 
 _Canonical HTML page: https://ionity.co.za/ · Agent guide: https://ionity.co.za/agents.md · Markdown directory: https://ionity.co.za/markdown/index.md_

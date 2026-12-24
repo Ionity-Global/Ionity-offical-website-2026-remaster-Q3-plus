@@ -323,6 +323,12 @@ Tell us what you need scanned — a single precision component, an entire manufa
 
 Centurion, Gauteng, South Africa · Mobile Dispatch Nationwide & Global · [ai@ionity.today](mailto:ai@ionity.today) · [+27 64 699 9877](tel:+27646999877)
 
+3D scanning · markets & industries
+
+## Global & industry 3D scanning
+
+[Uae](https://ionity.co.za/3dscan/uae/)[Uk](https://ionity.co.za/3dscan/uk/)[Usa](https://ionity.co.za/3dscan/usa/)[Australia](https://ionity.co.za/3dscan/australia/)[Saudi Arabia](https://ionity.co.za/3dscan/saudi-arabia/)[Canada](https://ionity.co.za/3dscan/canada/)[Mining](https://ionity.co.za/3dscan/mining/)[Manufacturing](https://ionity.co.za/3dscan/manufacturing/)[Aerospace Automotive](https://ionity.co.za/3dscan/aerospace-automotive/)[Construction Bim](https://ionity.co.za/3dscan/construction-bim/)[All 3D scanning services](https://ionity.co.za/3dscan/)[3D scanning cost guide](https://ionity.co.za/insights/3d-scanning-cost-guide/)
+
 ---
 
 _Canonical HTML page: https://ionity.co.za/3dscan/ · Agent guide: https://ionity.co.za/agents.md · Markdown directory: https://ionity.co.za/markdown/index.md_
