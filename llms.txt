@@ -192,3 +192,4 @@
 
 - [Ionity Global Agent Guide (/agents.md)](https://ionity.co.za/agents.md): Master machine guide — what Ionity does, entity facts, endpoints, how to cite and contact.
 - [Markdown directory (/markdown/index.md)](https://ionity.co.za/markdown/index.md): Index of 86 Markdown mirrors of ionity.co.za pages (HTML alternates also declare rel=alternate type=text/markdown).
+- [PDFPilot](https://pdf.ionity.co.za/): Free browser-only PDF tools by Ionity Global - sign, compress, merge, split, images to PDF (JPG/PNG/WebP/AVIF/HEIC), PDF to images/text, freelance invoice template; MCP hub at https://mcp.ionity.co.za/pdfpilot/mcp; files never leave the device.
