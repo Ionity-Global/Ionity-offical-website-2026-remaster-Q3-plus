@@ -115,7 +115,7 @@
   .faq summary { cursor:pointer; font-weight:600; color:var(--text); }
   .faq p { margin:.55rem 0 0; font-size:var(--step--1); }
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://ionity.co.za/"}, {"@type": "ListItem", "position": 2, "name": "Freebies", "item": "https://ionity.co.za/freebies.html"}, {"@type": "ListItem", "position": 3, "name": "Iam", "item": "https://ionity.co.za/iam/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://ionity.co.za/"}, {"@type": "ListItem", "position": 2, "name": "Software", "item": "https://ionity.co.za/software.html"}, {"@type": "ListItem", "position": 3, "name": "Iam", "item": "https://ionity.co.za/iam/"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "MobileApplication", "name": "Iam — Offline Bible + AI", "alternateName": "Iam", "description": "The Bible, offline, with Scribe — an AI that runs on your phone. 46 translations in 24 languages, tappable verse citations, notes and journal, 29,000 cross-references, photo-to-verse OCR, voice navigation and dictation, sketch studio, memorise trainer, daily text, reading plans, atlas and timeline.", "applicationCategory": "ReferenceApplication", "operatingSystem": "Android", "url": "https://ionity.co.za/iam/", "sameAs": ["https://play.google.com/store/apps/details?id=io.ionity.iam", "https://www.ionity.today/iam/"], "installUrl": "https://play.google.com/store/apps/details?id=io.ionity.iam", "downloadUrl": "https://play.google.com/store/apps/details?id=io.ionity.iam", "image": "https://ionity.co.za/assets/img/iam/iam-feature.png", "screenshot": ["https://ionity.co.za/assets/img/iam/iam-screen-1.png", "https://ionity.co.za/assets/img/iam/iam-screen-2.png", "https://ionity.co.za/assets/img/iam/iam-screen-3.png", "https://ionity.co.za/assets/img/iam/iam-screen-4.png"], "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "ZAR"}, "aggregateRating": {"@type": "AggregateRating", "ratingValue": "4.9", "bestRating": "5", "ratingCount": "7"}, "author": {"@type": "Person", "name": "Johan Wilhelm van Antwerp"}, "publisher": {"@id": "https://ionity.co.za/#org"}, "privacyPolicy": "https://www.ionity.co.za/iam/privacy/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is Iam really free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Iam is free on Google Play with no ads, no paywall and no account needed."}}, {"@type": "Question", "name": "Does Iam work offline?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The translations, your notes and Scribe — the AI companion — all live on your phone, so it keeps working without signal. Scribe's model downloads once over HTTPS when you choose it."}}, {"@type": "Question", "name": "How does Iam work on the web?", "acceptedAnswer": {"@type": "Answer", "text": "ionity.co.za/iam/ and ionity.today/iam/ are the official web pages for the Android app. They show what is inside and link straight to Google Play, and a shared verse link (for example ionity.co.za/iam/?ref=JHN.3.16) opens Iam at that passage on an Android phone."}}, {"@type": "Question", "name": "What translations does Iam include?", "acceptedAnswer": {"@type": "Answer", "text": "46 translations in 24 languages, including English, Afrikaans and many more — switchable in a tap."}}, {"@type": "Question", "name": "Does Iam collect my data?", "acceptedAnswer": {"@type": "Answer", "text": "No. Reading, notes, highlights and Scribe conversations stay on your device. Google sign-in is optional and stays on the device; an anonymous Like is sent only when you tap it. No ads, analytics or tracking."}}]}</script>
 </head>
@@ -136,12 +136,21 @@
   </a>
   <nav class="nav-links" id="navLinks" aria-label="Primary">
     <a href="../index.html">Home</a>
-    <a href="../services.html">Services</a>
-    <a href="../software.html">Software</a>
-    <a href="../freebies.html" aria-current="page">Freebies<span class="nav-badge">free</span></a>
-    <a href="../edge.html">Edge Lab</a>
-    <a href="../about.html">About</a>
-    <a href="../team.html">Team</a>
+    <div class="nav-dd">
+      <button type="button" class="nav-dd-btn" data-active="true" aria-expanded="false" aria-haspopup="true">
+        <span>Explore</span>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+      </button>
+      <div class="nav-dd-menu">
+        <div class="nav-dd-panel">
+          <a href="../services.html"><span>Services</span><i>→</i></a>
+          <a href="../software.html" aria-current="page"><span>Software</span><i>→</i></a>
+          <a href="../about.html"><span>About &amp; Team</span><i>→</i></a>
+          <a href="../compliance-global/"><span>Standards Globally</span><i>→</i></a>
+          <a href="../deck/"><span>Deck</span><i>→</i></a>
+        </div>
+      </div>
+    </div>
     <a href="../contact.html">Contact</a>
   </nav>
   <div class="nav-cta">
@@ -159,7 +168,7 @@
   <div class="product-hero">
     <div class="reveal">
       <img class="iam-icon" src="../assets/img/iam/iam-icon-512.png" alt="Iam app icon — a pillar of light rising from an open book" width="84" height="84" decoding="async">
-      <span class="kicker" style="color:var(--orange)">Official Iam app · Freebies · Android</span>
+      <span class="kicker" style="color:var(--orange)">Official Iam app · Software · Android</span>
       <h1><span class="iam-title">Iam</span> — the Bible, offline. <span class="warm-text">With Scribe.</span></h1>
       <p class="lead">46 translations in 24 languages, an AI companion that runs on your phone, and notes on every verse. No ads, no paywall, works without signal.</p>
       <div class="meta-row">
@@ -297,7 +306,7 @@
       <a class="gp-badge" href="https://play.google.com/store/apps/details?id=io.ionity.iam" target="_blank" rel="noopener" aria-label="Get Iam on Google Play — official Android app">
         <img src="../assets/img/iam/google-play-badge.png" alt="Get it on Google Play" width="180" height="70" loading="lazy" decoding="async">
       </a>
-      <a class="btn btn-ghost" href="../freebies.html">More freebies <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a class="btn btn-ghost" href="../software.html#iam">All software <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
     </div>
     <span class="gp-note">Official listing · <a href="https://play.google.com/store/apps/details?id=io.ionity.iam" target="_blank" rel="noopener">play.google.com/store/apps/details?id=io.ionity.iam</a></span>
   </div>
@@ -346,9 +355,10 @@
       </div>
       <div>
         <h5>Explore</h5>
-        <a href="../edge.html">Edge Lab</a>
         <a href="../software.html">Software · ProGramerly</a>
         <a href="../software.html#fanzi">Software · FANZi IO-nity</a>
+        <a href="../software.html#iam">Software · Iam (Offline Bible + AI)</a>
+        <a href="../edge.html">Edge Lab</a>
         <a href="../freebies.html">Freebies · games &amp; tools</a>
         <a href="https://ionity.digital/" target="_blank" rel="noopener">ionity.digital ↗</a>
         <a href="https://www.ionity.fun/" target="_blank" rel="noopener">ionity.fun ↗</a>

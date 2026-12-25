@@ -7,7 +7,7 @@
 
 Freebies · by Ionity
 
-Tools and software from Ionity — no sign-up, no paywall. Explore **Iam**, **ProGramerly**, and **FANZi IO-nity 4.7.0** for Windows, macOS, Linux, and Android.
+Tools and software from Ionity - no sign-up, no paywall. Explore **ProGramerly** and **FANZi IO-nity 4.7.0** for Windows, macOS and Linux - and the full [software suite](https://ionity.co.za/software.html), including **Iam** for Android.
 
 100% free
 Windows · macOS · Linux · Android
@@ -26,7 +26,6 @@ No account
 
 Everything below costs nothing. Use it, share it, tell us what to build next.
 
-[App Android · Google Play ### Iam — Offline Bible + AI 46 translations in 24 languages, offline — with Scribe, an AI that runs on your phone. Notes, cross-references, voice and photo-to-verse. Get Iam](https://ionity.co.za/freebies/iam/)
 [Software ionity.digital ### ProGramerly A full dev environment on Windows, macOS or Linux in one run — with offline AEDi. Get the app](https://ionity.co.za/freebies/software.html)
 [Software Windows · macOS · Linux · v4.7.0 ### FANZi IO-nity AI thermal intelligence, AEDi Autopilot, a pump guard for liquid cooling, RGB Studio that shares with Windows Dynamic Lighting and other lighting apps, the Cooling Fingerprint, the Self-Doctor and system health — offline AEDi. Windows installer and portable, macOS .dmg, Linux AppImage / .deb — free. Download 4.7.0](https://ionity.co.za/freebies/software.html#fanzi)
 

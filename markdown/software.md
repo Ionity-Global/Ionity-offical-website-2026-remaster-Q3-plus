@@ -175,6 +175,29 @@ Free & open source under the MIT License — Windows (.zip) and Linux (.deb / .t
 
 Key-View by Ionity Global — key-view.ionity.co.za
 
+
+10 · Iam - Offline Bible + AI
+
+## Iam. The Bible, offline. With Scribe.
+
+A free Android Bible built in Centurion, South Africa. **46 translations in 24 languages**, notes on every verse, 29,000 cross-references, photo-to-verse, voice navigation and **Scribe** - an AI companion that runs entirely on your phone. No ads, no paywall, works without signal.
+
+Free · Google Play
+Android 8+
+Offline · on-device AI
+v1.2.1 · 4.9 ★ (7 reviews)
+
+[Get it on Google Play](https://play.google.com/store/apps/details?id=io.ionity.iam)
+[About Iam](https://ionity.co.za/iam/)
+[Privacy policy](https://ionity.co.za/iam/privacy.html)
+
+Official Google Play listing · package `io.ionity.iam` · Ionity Global (Pty) Ltd · Policy 986 AED.
+
+[ionity.co.za/iam/ - The Bible, offline. With Scribe.](https://ionity.co.za/iam/)
+
+Iam - Offline Bible + AI - ionity.co.za/iam/
+
 ---
 
 _Canonical HTML page: https://ionity.co.za/software/ · Agent guide: https://ionity.co.za/agents.md · Markdown directory: https://ionity.co.za/markdown/index.md_
+
