@@ -27,7 +27,7 @@
 <meta name="twitter:image" content="https://ionity.co.za/assets/og/social-card.png">
 <link rel="icon" href="/assets/img/favicon.ico?v=192" sizes="any">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&family=Chakra+Petch:wght@500;600;700&display=swap">
-<link rel="stylesheet" href="/assets/css/ionity.css?v=204">
+<link rel="stylesheet" href="/assets/css/ionity.css?v=205">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://ionity.co.za/3dscan/uae/#webpage","url":"https://ionity.co.za/3dscan/uae/","name":"3D Scanning Services UAE — Dubai, Abu Dhabi Part Metrology, LiDAR & Scan-to-BIM | Ionity Global","description":"On-site and courier 3D scanning for UAE and Gulf clients: ±0.02 mm part metrology, Scan-to-CAD reverse engineering, factory and industrial LiDAR, commercial Scan-to-BIM and digital twins in Dubai, Abu Dhabi, Sharjah and across the GCC.","isPartOf":{"@id":"https://ionity.co.za/#website"},"about":{"@id":"https://ionity.co.za/#organization"},"inLanguage":"en-ZA","dateModified":"2026-12-24"},{"@type":"BreadcrumbList","@id":"https://ionity.co.za/3dscan/uae/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://ionity.co.za/"},{"@type":"ListItem","position":2,"name":"3D Scanning","item":"https://ionity.co.za/3dscan/"},{"@type":"ListItem","position":3,"name":"United Arab Emirates","item":"https://ionity.co.za/3dscan/uae/"}]},{"@type":"Service","@id":"https://ionity.co.za/3dscan/uae/#service","name":"3D Scanning Services — United Arab Emirates","description":"On-site and courier 3D scanning for UAE and Gulf clients: ±0.02 mm part metrology, Scan-to-CAD reverse engineering, factory and industrial LiDAR, commercial Scan-to-BIM and digital twins in Dubai, Abu Dhabi, Sharjah and across the GCC.","provider":{"@id":"https://ionity.co.za/#organization"},"areaServed":["United Arab Emirates","Worldwide"],"serviceType":"3D Scanning Services — United Arab Emirates","url":"https://ionity.co.za/3dscan/uae/"},{"@type":"FAQPage","@id":"https://ionity.co.za/3dscan/uae/#faq","mainEntity":[{"@type":"Question","name":"Do you travel on-site for 3D scanning in Dubai, Abu Dhabi and across the UAE?","acceptedAnswer":{"@type":"Answer","text":"Yes. Our mobile crews deploy to sites across Dubai, Abu Dhabi, Sharjah, Ajman and Ras Al Khaimah, and to Saudi Arabia, Qatar, Kuwait, Oman and Bahrain for larger programmes. Send drawings and photos for a fixed-price on-site quote with mobilisation plan."}},{"@type":"Question","name":"Can we send parts to you instead of an on-site visit?","acceptedAnswer":{"@type":"Answer","text":"Yes. Small and medium mechanical parts, moulds, impellers, gears and legacy spares can be couriered to our South African metrology lab. We scan, model in CAD (STEP/IGES/X_T) and ship the parts back or forward to your machinist. We advise on customs paperwork and packaging before dispatch."}},{"@type":"Question","name":"What accuracy do you achieve for parts vs plants and buildings?","acceptedAnswer":{"@type":"Answer","text":"Precision parts: ±0.02 mm using blue-laser and structured-light metrology. Factories, piping and structural steel: typically ±1.5 mm to ±5 mm global accuracy with terrestrial LiDAR and SLAM. Buildings for Scan-to-BIM: 2–5 mm local accuracy with ±5–10 mm global registration depending on size."}},{"@type":"Question","name":"How do you protect confidential plant and project data?","acceptedAnswer":{"@type":"Answer","text":"Project data is handled under NDA, stored in access-controlled cloud storage and delivered through secure transfer links. We can work on your encrypted storage or provide the final point clouds and models via a secure handover and then delete working copies on request."}}]}]}</script>
 <style>
   .aeo-answer { border-left:3px solid var(--cyan); padding:1rem 1.25rem; background:rgba(0,210,255,.07); border-radius:0 14px 14px 0; font-size:1.02rem; line-height:1.65; margin:0 0 1.6rem; }
@@ -38,10 +38,6 @@
   <link rel="alternate" type="text/markdown" href="/markdown/3dscan-uae.md" title="Markdown for AI agents">
 </head>
 <body>
-<canvas id="bg3d" aria-hidden="true"></canvas>
-<div class="bg-field" aria-hidden="true"></div>
-<div class="bg-grid" aria-hidden="true"></div>
-<div class="grain" aria-hidden="true"></div>
 <div class="crt-fx" aria-hidden="true"></div>
 <div class="crt-frame" aria-hidden="true"></div>
 <div class="progress-top" id="progressTop"></div>
@@ -129,6 +125,6 @@
 <script src="/assets/js/cookies.js?v=192" defer></script>
 <script src="/assets/js/core.js?v=204" defer></script>
 <script src="/assets/js/aedi-chat.js?v=193" defer></script>
-<script defer src="/assets/js/backdrop.bundle.js?v=193"></script>
+  <script src="/assets/js/aether-matrix.js?v=3" defer></script>
 </body>
 </html>

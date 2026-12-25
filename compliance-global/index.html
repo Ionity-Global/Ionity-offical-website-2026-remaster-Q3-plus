@@ -22,7 +22,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&family=Chakra+Petch:wght@500;600;700&display=swap">
-<link rel="stylesheet" href="/assets/css/ionity.css?v=204">
+<link rel="stylesheet" href="/assets/css/ionity.css?v=205">
 
 <style>
 .hub-hero{padding:calc(var(--nav-h, 84px) + var(--crt-bezel, 26px) + 1.8rem) 0 1.6rem;text-align:center;position:relative;z-index:2}
@@ -88,12 +88,13 @@
 .hub-toolbar{
   display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.75rem;
   padding:.85rem 1.1rem;margin:0 0 1.25rem;border-radius:16px;
-  background:rgba(7,14,34,.86);border:1px solid rgba(0,210,255,.26);
-  backdrop-filter:blur(14px);
+  background:rgba(7,14,34,.56);border:1px solid rgba(0,210,255,.34);
+  -webkit-backdrop-filter:blur(16px) saturate(135%);backdrop-filter:blur(16px) saturate(135%);
 }
 .hub-search{
   flex:1 1 250px;display:flex;align-items:center;gap:.6rem;
-  background:rgba(3,8,22,.88);border:1px solid rgba(0,210,255,.32);
+  background:rgba(3,8,22,.58);border:1px solid rgba(0,210,255,.36);
+  -webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);
   border-radius:10px;padding:.52rem .85rem;
 }
 .hub-search input{all:unset;width:100%;color:#fff;font-size:.9rem}
@@ -102,7 +103,8 @@
 .fbtn,.toggle-all-btn{
   all:unset;cursor:pointer;padding:.44rem .78rem;border-radius:8px;
   font-family:var(--f-mono);font-size:.69rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;
-  color:#b9d7fa;background:rgba(0,198,255,.08);border:1px solid rgba(0,198,255,.24);transition:.18s;
+  color:#b9d7fa;background:rgba(0,198,255,.16);border:1px solid rgba(0,198,255,.36);
+  -webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);transition:.18s;
 }
 .fbtn:hover,.fbtn.active{
   color:#fff;background:linear-gradient(135deg,#ff6a00,#ff8e2b);
@@ -117,7 +119,8 @@
 .seg-list{display:flex;flex-direction:column;gap:.85rem}
 .seg-drop{
   border-radius:18px;
-  background:linear-gradient(165deg,rgba(9,17,42,.88),rgba(5,10,24,.94));
+  background:linear-gradient(165deg,rgba(9,17,42,.64),rgba(5,10,24,.74));
+  -webkit-backdrop-filter:blur(16px) saturate(130%);backdrop-filter:blur(16px) saturate(130%);
   border:1px solid rgba(0,210,255,.24);
   box-shadow:0 16px 40px -18px rgba(0,0,0,.8),inset 0 1px 0 rgba(255,255,255,.06);
   overflow:hidden;
@@ -277,10 +280,6 @@
   <link rel="alternate" type="text/markdown" href="/markdown/compliance-global.md" title="Markdown for AI agents">
 </head>
 <body>
-<canvas id="bg3d" aria-hidden="true"></canvas>
-<div class="bg-field" aria-hidden="true"></div>
-<div class="bg-grid" aria-hidden="true"></div>
-<div class="grain" aria-hidden="true"></div>
 <div class="crt-fx" aria-hidden="true"></div>
 <div class="crt-frame" aria-hidden="true"></div>
 <div class="progress-top" id="progressTop"></div>
@@ -1092,7 +1091,6 @@
 <script src="/assets/js/aedi-chat.js?v=194" defer></script>
 <script>window.IonityGlitch=window.IonityGlitch||{};window.IonityGlitch.config={zIndex:3000};</script>
 <script src="/assets/js/glitch.js?v=192" defer></script>
-<script defer src="/assets/js/backdrop.bundle.js?v=193"></script>
 <script>
 (()=>{
   // 1. Carousel arrows, drag-scroll, and indicator dots per dropdown segment
@@ -1204,5 +1202,6 @@
 })();
 </script>
 
+  <script src="/assets/js/aether-matrix.js?v=3" defer></script>
 </body>
 </html>

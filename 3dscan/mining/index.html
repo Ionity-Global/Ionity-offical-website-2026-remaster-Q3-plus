@@ -27,7 +27,7 @@
 <meta name="twitter:image" content="https://ionity.co.za/assets/og/social-card.png">
 <link rel="icon" href="/assets/img/favicon.ico?v=192" sizes="any">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&family=Chakra+Petch:wght@500;600;700&display=swap">
-<link rel="stylesheet" href="/assets/css/ionity.css?v=204">
+<link rel="stylesheet" href="/assets/css/ionity.css?v=205">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://ionity.co.za/3dscan/mining/#webpage","url":"https://ionity.co.za/3dscan/mining/","name":"3D Laser Scanning for Mining — Stockpile Volumes, Plant & Underground As-Builts | Ionity Global","description":"3D laser scanning for mines and quarries: stockpile and ROM volumetrics, crusher, conveyor and plant as-builts, silo and chute wear scans, underground and tunnel capture, and digital twins for mine planning and shutdowns.","isPartOf":{"@id":"https://ionity.co.za/#website"},"about":{"@id":"https://ionity.co.za/#organization"},"inLanguage":"en-ZA","dateModified":"2026-12-24"},{"@type":"BreadcrumbList","@id":"https://ionity.co.za/3dscan/mining/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://ionity.co.za/"},{"@type":"ListItem","position":2,"name":"3D Scanning","item":"https://ionity.co.za/3dscan/"},{"@type":"ListItem","position":3,"name":"3D Scanning for Mining & Quarries","item":"https://ionity.co.za/3dscan/mining/"}]},{"@type":"Service","@id":"https://ionity.co.za/3dscan/mining/#service","name":"3D Scanning for Mining & Quarries","description":"3D laser scanning for mines and quarries: stockpile and ROM volumetrics, crusher, conveyor and plant as-builts, silo and chute wear scans, underground and tunnel capture, and digital twins for mine planning and shutdowns.","provider":{"@id":"https://ionity.co.za/#organization"},"areaServed":["Worldwide"],"serviceType":"3D Scanning for Mining & Quarries","url":"https://ionity.co.za/3dscan/mining/"},{"@type":"FAQPage","@id":"https://ionity.co.za/3dscan/mining/#faq","mainEntity":[{"@type":"Question","name":"Do you travel to mine sites across South Africa, Australia, Africa and the Middle East?","acceptedAnswer":{"@type":"Answer","text":"Yes. We quote site capture including mobilisation, site-specific inductions, PPE, permits and HSE documentation. For multi-site programmes we prioritise the highest-value scans (crusher, stockpiles, critical wear points) first."}},{"@type":"Question","name":"How accurate are stockpile volume measurements?","acceptedAnswer":{"@type":"Answer","text":"Terrestrial LiDAR typically gives volumes within about 1–2% of survey-grade ground truth depending on pile shape and base definition. UAV photogrammetry covers very large stockpiles quickly and can be checked against control points."}},{"@type":"Question","name":"Can scanning happen while the plant is running?","acceptedAnswer":{"@type":"Answer","text":"Often yes for non-contact scanning from safe positions, with clear task-risk assessment and isolation boundaries agreed with your supervisors. Hot, dusty or high-risk zones are scheduled during planned shutdowns where required."}},{"@type":"Question","name":"What files do mine planners and engineers receive?","acceptedAnswer":{"@type":"Answer","text":"Registered point clouds in E57, LAS/LAZ or RCP; surfaces and meshes in STL/OBJ/DXF; CAD in DWG, DXF, STEP or IGES where modelled; and reports with volumes, heat maps and clash results."}}]}]}</script>
 <style>
   .aeo-answer { border-left:3px solid var(--cyan); padding:1rem 1.25rem; background:rgba(0,210,255,.07); border-radius:0 14px 14px 0; font-size:1.02rem; line-height:1.65; margin:0 0 1.6rem; }
@@ -38,10 +38,6 @@
   <link rel="alternate" type="text/markdown" href="/markdown/3dscan-mining.md" title="Markdown for AI agents">
 </head>
 <body>
-<canvas id="bg3d" aria-hidden="true"></canvas>
-<div class="bg-field" aria-hidden="true"></div>
-<div class="bg-grid" aria-hidden="true"></div>
-<div class="grain" aria-hidden="true"></div>
 <div class="crt-fx" aria-hidden="true"></div>
 <div class="crt-frame" aria-hidden="true"></div>
 <div class="progress-top" id="progressTop"></div>
@@ -123,6 +119,6 @@
 <script src="/assets/js/cookies.js?v=192" defer></script>
 <script src="/assets/js/core.js?v=204" defer></script>
 <script src="/assets/js/aedi-chat.js?v=193" defer></script>
-<script defer src="/assets/js/backdrop.bundle.js?v=193"></script>
+  <script src="/assets/js/aether-matrix.js?v=3" defer></script>
 </body>
 </html>

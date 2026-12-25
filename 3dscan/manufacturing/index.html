@@ -27,7 +27,7 @@
 <meta name="twitter:image" content="https://ionity.co.za/assets/og/social-card.png">
 <link rel="icon" href="/assets/img/favicon.ico?v=192" sizes="any">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&family=Chakra+Petch:wght@500;600;700&display=swap">
-<link rel="stylesheet" href="/assets/css/ionity.css?v=204">
+<link rel="stylesheet" href="/assets/css/ionity.css?v=205">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://ionity.co.za/3dscan/manufacturing/#webpage","url":"https://ionity.co.za/3dscan/manufacturing/","name":"3D Scanning for Manufacturing & Reverse Engineering — ±0.02 mm Metrology & Scan-to-CAD | Ionity Global","description":"Industrial 3D scanning for manufacturers: ±0.02 mm part metrology, GD&T inspection, reverse engineering of legacy and broken parts, Scan-to-CAD models in STEP/IGES/X_T, moulds, tooling and first-article verification.","isPartOf":{"@id":"https://ionity.co.za/#website"},"about":{"@id":"https://ionity.co.za/#organization"},"inLanguage":"en-ZA","dateModified":"2026-12-24"},{"@type":"BreadcrumbList","@id":"https://ionity.co.za/3dscan/manufacturing/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://ionity.co.za/"},{"@type":"ListItem","position":2,"name":"3D Scanning","item":"https://ionity.co.za/3dscan/"},{"@type":"ListItem","position":3,"name":"3D Scanning for Manufacturing & Reverse Engineering","item":"https://ionity.co.za/3dscan/manufacturing/"}]},{"@type":"Service","@id":"https://ionity.co.za/3dscan/manufacturing/#service","name":"3D Scanning for Manufacturing & Reverse Engineering","description":"Industrial 3D scanning for manufacturers: ±0.02 mm part metrology, GD&T inspection, reverse engineering of legacy and broken parts, Scan-to-CAD models in STEP/IGES/X_T, moulds, tooling and first-article verification.","provider":{"@id":"https://ionity.co.za/#organization"},"areaServed":["Worldwide"],"serviceType":"3D Scanning for Manufacturing & Reverse Engineering","url":"https://ionity.co.za/3dscan/manufacturing/"},{"@type":"FAQPage","@id":"https://ionity.co.za/3dscan/manufacturing/#faq","mainEntity":[{"@type":"Question","name":"How accurate is reverse engineering from a 3D scan?","acceptedAnswer":{"@type":"Answer","text":"Capture accuracy with blue-laser metrology is up to ±0.02 mm; final CAD accuracy depends on part complexity, feature size and how you specify tolerances. Critical fits, threads and bearing seats are modelled to your drawing requirements and checked with measurements."}},{"@type":"Question","name":"What formats do you deliver for CNC machining?","acceptedAnswer":{"@type":"Answer","text":"Native parametric solids in STEP, IGES, X_T, SolidWorks and Fusion 360, plus drawings and STL/3MF meshes for prototyping or printing. We can match your machinist’s preferred format."}},{"@type":"Question","name":"Can you scan rubber, plastics, glass or shiny metal parts?","acceptedAnswer":{"@type":"Answer","text":"Yes. Non-contact laser and structured-light scanning handles difficult surfaces; matte coatings are used only where needed and are removable. Very thin, transparent or flexible parts are assessed before quoting."}},{"@type":"Question","name":"Do you sign NDAs and handle confidential parts?","acceptedAnswer":{"@type":"Answer","text":"Yes. NDAs are standard on request. Parts are tracked on arrival, scanned in a controlled work area and shipped back insured; design files are transferred via secure links."}}]}]}</script>
 <style>
   .aeo-answer { border-left:3px solid var(--cyan); padding:1rem 1.25rem; background:rgba(0,210,255,.07); border-radius:0 14px 14px 0; font-size:1.02rem; line-height:1.65; margin:0 0 1.6rem; }
@@ -38,10 +38,6 @@
   <link rel="alternate" type="text/markdown" href="/markdown/3dscan-manufacturing.md" title="Markdown for AI agents">
 </head>
 <body>
-<canvas id="bg3d" aria-hidden="true"></canvas>
-<div class="bg-field" aria-hidden="true"></div>
-<div class="bg-grid" aria-hidden="true"></div>
-<div class="grain" aria-hidden="true"></div>
 <div class="crt-fx" aria-hidden="true"></div>
 <div class="crt-frame" aria-hidden="true"></div>
 <div class="progress-top" id="progressTop"></div>
@@ -123,6 +119,6 @@
 <script src="/assets/js/cookies.js?v=192" defer></script>
 <script src="/assets/js/core.js?v=204" defer></script>
 <script src="/assets/js/aedi-chat.js?v=193" defer></script>
-<script defer src="/assets/js/backdrop.bundle.js?v=193"></script>
+  <script src="/assets/js/aether-matrix.js?v=3" defer></script>
 </body>
 </html>

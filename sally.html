@@ -51,7 +51,7 @@
 <link rel="dns-prefetch" href="https://storage.googleapis.com">
 <link rel="preconnect" href="https://storage.googleapis.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&family=Chakra+Petch:wght@500;600;700&display=swap">
-<link rel="stylesheet" href="assets/css/ionity.css?v=204">
+<link rel="stylesheet" href="assets/css/ionity.css?v=205">
 <style>
   .sally-grid { display:grid; gap:1.15rem; grid-template-columns:repeat(3, minmax(0,1fr)); margin-top:1.5rem; }
   @media (max-width: 960px) { .sally-grid { grid-template-columns:repeat(2, minmax(0,1fr)); } }
@@ -71,10 +71,6 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Sally (Si-Ai · AEDi)","alternateName":"Sally WhatsApp AI Client Onboarding Platform","softwareVersion":"2026.12","applicationCategory":"BusinessApplication","operatingSystem":"Web, WhatsApp Cloud API, Cloud Run, Cloudflare Workers","url":"https://sally.ionity.co.za/","sameAs":["https://ionity.co.za/sally/","https://ionity.co.za/software.html#sally","https://www.ionity.co.za/terms-sally"],"image":"https://ionity.co.za/assets/img/sally/sally-hero-1200x630.png","description":"Sovereign South African WhatsApp AI client onboarding assistant powered by AEDi (Antwerp Ecosystems Designs Ionity). Automates FICA/CIPC/SARS/Bank OCR verification, 2-page ECTA electronic signatures, SHA-256 Semantic Folder RAG, Multi-Framework AI Model Persistence, 14 POPIA/FICA guardrails, SharePoint & Google Drive log retention, and weekly Sunday Midnight 30-day WORM Coldline backups in Johannesburg (africa-south1).","publisher":{"@id":"https://ionity.co.za/#organization"},"author":{"@id":"https://ionity.co.za/#founder"},"featureList":["AEDi (Antwerp Ecosystems Designs Ionity) Multimodal Orchestration","24/7 WhatsApp Zero-Typing Interactive Flows, Lists, Reply Buttons & Voice-Note-to-Form","Private Johannesburg Verification VM (10.218.0.3, Zero Public IP)","Official 2-Page IONITY Global ECTA Electronic Signature & Affidavit Guidance","SHA-256 Per-Client Semantic Folder RAG (.sally.md) + Non-Client Self-RAG","Multi-Framework Model Persistence (.safetensors, .onnx, .gguf, .pt, .pth, .pb, .h5, .joblib)","14 Live-Probed POPIA, FICA, ECTA & Safety Guardrails + Custom Rule Builder","Weekly Sunday 00:00 SAST Coldline Vault with 30-Day WORM Retention Lock","5-7 Year Statutory Log Retention with Microsoft SharePoint & Google Drive .ZIP Sync"]}</script>
 </head>
 <body>
-<canvas id="bg3d" aria-hidden="true"></canvas>
-<div class="bg-field" aria-hidden="true"></div>
-<div class="bg-grid" aria-hidden="true"></div>
-<div class="grain" aria-hidden="true"></div>
 <div class="crt-fx" aria-hidden="true"></div>
 <div class="crt-frame" aria-hidden="true"></div>
 <div class="progress-top" id="progressTop"></div>
@@ -391,8 +387,8 @@
 <script>window.IonityGlitch=window.IonityGlitch||{};window.IonityGlitch.config={zIndex:3000};</script>
 <script src="assets/js/glitch.js?v=192" defer></script>
 <!-- Three.js WebGL backdrop (self-hosted bundle; degrades to CSS via html.no3d) -->
-<script defer src="assets/js/backdrop.bundle.js?v=193"></script>
 <!-- DMCA badge helper (makes the protection badge verifiable) -->
 <script src="https://images.dmca.com/Badges/DMCABadgeHelper.min.js" async></script>
+  <script src="assets/js/aether-matrix.js?v=3" defer></script>
 </body>
 </html>

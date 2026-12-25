@@ -1,4 +1,4 @@
-/* ============================================================================
+/* =====================================================================
    IONITY GLOBAL — Design System  ·  ionity.css
    www.ionity.today · Policy 986 AED
    Native-AI · AIoT · Cloud · Edge · Audit & Forensics
@@ -928,7 +928,7 @@ main > section { scroll-margin-top: calc(var(--nav-h) + var(--crt-bezel)); }
   .reveal { opacity:1; transform:none; }
 }
 
-/* ==========================================================================
+/* ===================================================================
    2026 UPLIFT — 3D backdrop layering · film grain · sheets · glitch · fixes
    (integrated from the parallel design pass; paths made relative for the
    github.io project subpath; pcb/clouds use .jpg)
@@ -1169,7 +1169,7 @@ html.crt-boot .crt-fx { animation: crtBoot 1s steps(1,end) 1 forwards; }
 }
 
 /* ============================ no3d FALLBACK ============================ */
-/* ===========================================================================
+/* ====================================================================
    Static fallback backdrop for when the WebGL scene is suppressed.
    backdrop.js adds `html.no3d` whenever it declines to start (reduced-motion,
    low-core, small screen, no WebGL, or CDN/import failure). This recreates the
@@ -1253,7 +1253,7 @@ body.glitching {
 .policy td code { font-family:var(--f-mono); font-size:.78em; color:var(--cyan); }
 @media (max-width:620px){ .policy table { display:block; overflow-x:auto; } }
 
-/* ==========================================================================
+/* ===================================================================
    v19.2 REFINEMENT LAYER · 2026-10-03
    Fine-tune + smoothing pass over the v73 remaster. Additive only — every rule
    below layers on top of the system above; nothing above was removed.
@@ -1823,7 +1823,7 @@ section.wrap.svc-group .card:hover .svc-card-bg {
 }
 
 
-/* ==========================================================================
+/* ===================================================================
    IONITY ENTERPRISE GLOSSY GLASS & 3D MOUSE-FOLLOW DEPTH (SSO-grade finish)
    ========================================================================== */
 .ion-tilt-block {
@@ -1914,7 +1914,7 @@ section.wrap.svc-group .card:hover .svc-card-bg {
   transform: translateY(-2px);
 }
 
-/* ==========================================================================
+/* ===================================================================
    TOP-NAV UNIFIED "EXPLORE" DROPDOWN (HOME · EXPLORE ▾ · CONTACT)
    ========================================================================== */
 .nav-dd {
@@ -2110,3 +2110,16 @@ section.wrap.svc-group .card:hover .svc-card-bg {
 .nav-links a.nav-splitz:hover{color:#fff;border-color:#00D2FF;box-shadow:0 0 18px rgba(0,210,255,.35)}
 .nav-links a.nav-splitz::before{content:"";width:6px;height:6px;border-radius:50%;background:#FF9500;box-shadow:0 0 8px #FF9500}
 @media (max-width:760px){.nav-links a.nav-splitz{margin:.25rem 0;justify-content:center}}
+
+/* ===== AETHER MATRIX v3 — chromatic halftone wave backdrop (new backdrop only) ===== */
+canvas#aether-matrix{
+  position:fixed; inset:0; width:100%; height:100%; display:block;
+  z-index:-1 !important; pointer-events:none;
+  mix-blend-mode:screen;
+}
+html.no-aether-matrix body{
+  background:
+    radial-gradient(70vw 55vw at 50% 118%, rgba(0,210,255,.18), transparent 62%),
+    radial-gradient(60vw 60vw at 14% -10%, rgba(0,121,227,.14), transparent 60%),
+    var(--bg, #07080D);
+}

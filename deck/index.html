@@ -28,7 +28,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&family=Chakra+Petch:wght@500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/css/ionity.css?v=204">
+<link rel="stylesheet" href="/assets/css/ionity.css?v=205">
 <style>
 @property --a{syntax:"<angle>";inherits:false;initial-value:0deg}
 :root{
@@ -244,7 +244,9 @@
   box-shadow:0 24px 70px -16px rgba(0,40,160,.9);
 }
 .viewer-inner{
-  border-radius:18px;background:rgba(4,10,36,.95);padding:18px 20px 20px;
+  border-radius:18px;background:rgba(4,10,36,.72);
+  -webkit-backdrop-filter:blur(18px) saturate(135%);backdrop-filter:blur(18px) saturate(135%);
+  padding:18px 20px 20px;
 }
 .viewer-bar{
   display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;
@@ -259,7 +261,8 @@
 .vtab{
   all:unset;cursor:pointer;padding:7px 14px;border-radius:999px;
   font:600 11.5px/1 "JetBrains Mono",monospace;letter-spacing:.08em;text-transform:uppercase;
-  color:#b9d8ff;background:rgba(0,198,255,.08);border:1px solid rgba(0,198,255,.28);transition:.18s;
+  color:#b9d8ff;background:rgba(0,198,255,.14);border:1px solid rgba(0,198,255,.34);
+  -webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);transition:.18s;
 }
 .vtab:hover,.vtab.active{color:#fff;background:linear-gradient(135deg,#0a3cff,#00c6ff);border-color:#9fd8ff;box-shadow:0 0 18px rgba(0,198,255,.5)}
 .viewer-frame{
@@ -285,10 +288,6 @@
 </style>
 </head>
 <body>
-<canvas id="bg3d" aria-hidden="true"></canvas>
-<div class="bg-field" aria-hidden="true"></div>
-<div class="bg-grid" aria-hidden="true"></div>
-<div class="grain" aria-hidden="true"></div>
 <div class="crt-fx" aria-hidden="true"></div>
 <div class="crt-frame" aria-hidden="true"></div>
 <div class="progress-top" id="progressTop"></div>
@@ -596,7 +595,6 @@
 <script src="/assets/js/aedi-chat.js?v=194" defer></script>
 <script>window.IonityGlitch=window.IonityGlitch||{};window.IonityGlitch.config={zIndex:3000};</script>
 <script src="/assets/js/glitch.js?v=192" defer></script>
-<script defer src="/assets/js/backdrop.bundle.js?v=193"></script>
 <script>
 (()=>{
 const reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
@@ -741,5 +739,6 @@ size();
 if(!reduce)frame();
 })();
 </script>
+  <script src="/assets/js/aether-matrix.js?v=3" defer></script>
 </body>
 </html>
