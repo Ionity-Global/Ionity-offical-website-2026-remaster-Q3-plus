@@ -199,5 +199,26 @@ Iam - Offline Bible + AI - ionity.co.za/iam/
 
 ---
 
+11 - Format - Ionity Partition Master
+
+## Format. One disk. One partition. Done.
+
+A free Windows partition manager from Ionity Global. Wipe a drive to one clean partition, format **NTFS, exFAT or FAT32** with your own cluster size, and safely eject USB disks. Ships with **Neumathway**, a local guide that answers questions and recommends the right file system.
+
+Free · Open source
+Windows 10 / 11
+PowerShell · bash · exe
+v2.0.0
+
+[Open format.ionity.co.za](https://format.ionity.co.za/)
+[GitHub repository](https://github.com/Ionity-Global-Pty-Ltd/ionity-partition-master)
+
+Free to use | Policy 986 AED | Ionity Global (Pty) Ltd | format.ionity.co.za
+
+[format.ionity.co.za - One disk. One partition. Done.](https://format.ionity.co.za/)
+
+Format - Ionity Partition Master - format.ionity.co.za
+
+---
 _Canonical HTML page: https://ionity.co.za/software/ · Agent guide: https://ionity.co.za/agents.md · Markdown directory: https://ionity.co.za/markdown/index.md_
 
