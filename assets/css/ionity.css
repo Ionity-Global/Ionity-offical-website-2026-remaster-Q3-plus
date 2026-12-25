@@ -2104,3 +2104,9 @@ section.wrap.svc-group .card:hover .svc-card-bg {
     display: none;
   }
 }
+
+/* IONITY OFFICIAL — SPLITZ protocol tab (text.ionity.co.za) */
+.nav-links a.nav-splitz{display:inline-flex;align-items:center;gap:.4rem;padding:.4rem .75rem;border:1px solid rgba(0,210,255,.35);border-radius:999px;color:#9FE7FF;font-weight:600;letter-spacing:.08em;font-size:.82rem;background:rgba(0,210,255,.07);transition:.2s}
+.nav-links a.nav-splitz:hover{color:#fff;border-color:#00D2FF;box-shadow:0 0 18px rgba(0,210,255,.35)}
+.nav-links a.nav-splitz::before{content:"";width:6px;height:6px;border-radius:50%;background:#FF9500;box-shadow:0 0 8px #FF9500}
+@media (max-width:760px){.nav-links a.nav-splitz{margin:.25rem 0;justify-content:center}}
