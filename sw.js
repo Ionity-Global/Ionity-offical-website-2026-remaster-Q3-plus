@@ -1,4 +1,4 @@
-/* ============================================================================
+﻿/* ============================================================================
    IONITY — service worker. Makes the site an installable PWA that works offline.
    • App-shell precache on install (pages + key icons).
    • HTML = network-first (fresh content online; cached/offline fallback when not).
@@ -6,7 +6,7 @@
      is a new URL, so updates are picked up automatically).
    • Cross-origin (fonts, CDNs, the Gemini API) passes straight through.
    ========================================================================== */
-const VERSION = 'ionity-v19.8';
+const VERSION = 'ionity-v19.9';
 const SHELL = [
   '/', '/index.html', '/services.html', '/software.html', '/freebies.html', '/edge.html', '/about.html',
   '/team.html', '/faq.html', '/contact.html', '/privacy.html', '/cookies.html', '/terms.html', '/404.html',

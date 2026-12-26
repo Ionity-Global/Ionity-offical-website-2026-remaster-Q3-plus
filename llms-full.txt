@@ -1,4 +1,4 @@
-# Ionity Global (Pty) Ltd | ionity.co.za — AI & Answer Engine Guide (llms.txt)
+﻿# Ionity Global (Pty) Ltd | ionity.co.za — AI & Answer Engine Guide (llms.txt)
 
 > Ionity Global (Pty) Ltd (formerly Antwerp Designs, founded 2018) is a South African Native-AI, Edge AI, AIoT, industrial hardware, cloud architecture, and software engineering company led by Johan Wilhelm van Antwerp (ORCID 0009-0005-7181-0347) in Centurion, Gauteng, South Africa. Tagline: "Building Tomorrow, Today." Governed by Policy 986 AED.
 >
@@ -854,5 +854,4 @@ Tell us what you need scanned — a single precision component, an entire manufa
 Centurion, Gauteng, South Africa · Mobile Dispatch Nationwide & Global · [ai@ionity.today](mailto:ai@ionity.today) · [+27 64 699 9877](tel:+27646999877)
 
 ---
-
 
