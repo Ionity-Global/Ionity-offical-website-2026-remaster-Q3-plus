@@ -283,7 +283,7 @@
   'use strict';
   if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
 
-  const SELECTOR = '.card, .anatomy-card, .feature, .hud, .team-card, .free-card, .browser';
+  const SELECTOR = '.pill, .card, .anatomy-card, .feature, .hud, .team-card, .free-card, .browser';
 
   function initGlossy3D() {
     const els = Array.from(document.querySelectorAll(SELECTOR)).filter(
@@ -299,12 +299,15 @@
         gloss.setAttribute('aria-hidden', 'true');
         el.appendChild(gloss);
       }
+      const isPill = el.classList.contains('pill');
       const isLarge = el.classList.contains('feature') || el.classList.contains('wide');
       return {
         el,
-        maxDeg: isLarge ? 3.4 : 5.6,
-        rx: 0, ry: 0,
-        trx: 0, try_: 0,
+        isPill,
+        maxDeg: isPill ? 12.5 : (isLarge ? 3.4 : 5.6),
+        maxShift: isPill ? 7.5 : 0,
+        rx: 0, ry: 0, sx: 0, sy: 0,
+        trx: 0, try_: 0, tsx: 0, tsy: 0,
         gx: 50, gy: 18,
         tgx: 50, tgy: 18,
         visible: true
@@ -358,32 +361,42 @@
 
           it.try_ = nx * it.maxDeg * falloff;
           it.trx = -ny * it.maxDeg * falloff;
+          it.tsx = it.maxShift ? nx * it.maxShift * falloff : 0;
+          it.tsy = it.maxShift ? ny * it.maxShift * falloff : 0;
 
-          // Specular light position (% across card)
+          // Specular light & glowing edge position (% across element)
           it.tgx = Math.max(-15, Math.min(115, ((mouseX - rect.left) / rect.width) * 100));
           it.tgy = Math.max(-15, Math.min(115, ((mouseY - rect.top) / rect.height) * 100));
         } else {
           it.trx = 0;
           it.try_ = 0;
+          it.tsx = 0;
+          it.tsy = 0;
           it.tgx = 50;
           it.tgy = 18;
         }
 
-        it.rx += (it.trx - it.rx) * 0.09;
-        it.ry += (it.try_ - it.ry) * 0.09;
-        it.gx += (it.tgx - it.gx) * 0.11;
-        it.gy += (it.tgy - it.gy) * 0.11;
+        it.rx += (it.trx - it.rx) * 0.11;
+        it.ry += (it.try_ - it.ry) * 0.11;
+        it.sx += (it.tsx - it.sx) * 0.11;
+        it.sy += (it.tsy - it.sy) * 0.11;
+        it.gx += (it.tgx - it.gx) * 0.14;
+        it.gy += (it.tgy - it.gy) * 0.14;
 
         if (
           Math.abs(it.trx - it.rx) > 0.015 ||
           Math.abs(it.try_ - it.ry) > 0.015 ||
+          Math.abs(it.tsx - it.sx) > 0.05 ||
+          Math.abs(it.tsy - it.sy) > 0.05 ||
           Math.abs(it.tgx - it.gx) > 0.15 ||
           Math.abs(it.tgy - it.gy) > 0.15
         ) {
           moving = true;
         }
 
-        it.el.style.transform = `perspective(1100px) rotateX(${it.rx.toFixed(2)}deg) rotateY(${it.ry.toFixed(2)}deg)`;
+        it.el.style.transform = it.maxShift
+          ? `perspective(900px) translate3d(${it.sx.toFixed(1)}px, ${it.sy.toFixed(1)}px, 0) rotateX(${it.rx.toFixed(2)}deg) rotateY(${it.ry.toFixed(2)}deg)`
+          : `perspective(1100px) rotateX(${it.rx.toFixed(2)}deg) rotateY(${it.ry.toFixed(2)}deg)`;
         it.el.style.setProperty('--gx', `${it.gx.toFixed(1)}%`);
         it.el.style.setProperty('--gy', `${it.gy.toFixed(1)}%`);
       }

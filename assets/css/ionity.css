@@ -280,13 +280,48 @@ section { padding-block:clamp(4rem,9vw,8rem); position:relative; }
 
 /* --------------------------------------------------------------- BADGES ---- */
 .pill {
-  display:inline-flex; align-items:center; gap:.5rem; padding:.4rem .9rem; border-radius:999px;
-  border:1px solid rgba(0,210,255,.24); background:rgba(0,210,255,.05);
-  font-family:var(--f-mono); font-size:.66rem; letter-spacing:.12em; text-transform:uppercase; color:var(--ice);
-  box-shadow:0 0 22px rgba(0,210,255,.22), inset 0 0 14px rgba(0,210,255,.07);
+  --gx: 50%;
+  --gy: 20%;
+  position: relative;
+  display: inline-flex; align-items: center; gap: .55rem; padding: .52rem 1.15rem; border-radius: 999px;
+  border: 1px solid rgba(0, 210, 255, .48);
+  background: linear-gradient(145deg, rgba(8, 22, 50, .70), rgba(4, 12, 28, .82));
+  -webkit-backdrop-filter: blur(12px) saturate(150%); backdrop-filter: blur(12px) saturate(150%);
+  font-family: var(--f-mono); font-size: .68rem; font-weight: 500; letter-spacing: .13em; text-transform: uppercase; color: #F2F9FF;
+  box-shadow:
+    0 12px 30px rgba(0, 0, 0, .52),
+    0 0 28px rgba(0, 210, 255, .30),
+    inset 0 1px 0 rgba(255, 255, 255, .30),
+    inset 0 -1px 0 rgba(0, 210, 255, .24);
+  text-shadow: 0 1px 4px rgba(0, 0, 0, .75), 0 0 12px rgba(0, 210, 255, .35);
+  overflow: hidden;
+  transform-style: preserve-3d;
+  will-change: transform;
 }
-.pill .dot { width:7px; height:7px; border-radius:50%; background:var(--good); box-shadow:0 0 10px var(--good); animation:pulse 2s infinite; }
-@keyframes pulse { 50% { opacity:.35; } }
+/* Cursor-tracking luminous neon edge rim around the pill */
+.pill::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  padding: 1.5px;
+  pointer-events: none;
+  z-index: 2;
+  background: radial-gradient(
+    240px circle at var(--gx) var(--gy),
+    rgba(255, 255, 255, .98) 0%,
+    rgba(0, 232, 255, .95) 26%,
+    rgba(0, 121, 227, .65) 52%,
+    rgba(255, 149, 0, .38) 76%,
+    transparent 100%
+  );
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+}
+.pill > .ion-gloss-layer { z-index: 1; }
+.pill .dot { position: relative; z-index: 3; width: 8px; height: 8px; border-radius: 50%; background: var(--good); box-shadow: 0 0 12px var(--good), 0 0 22px rgba(43, 229, 160, .65); animation: pulse 2s infinite; flex: none; }
+@keyframes pulse { 50% { opacity: .45; } }
 
 /* --------------------------------------------------------------- CARDS ----- */
 .card {
@@ -2217,12 +2252,17 @@ canvas#aether-matrix {
 
 @media (hover: none), (pointer: coarse), (max-width: 900px) {
   /* Sheer translucent Ionity-blue glass on mobile — lets the blue AETHER Matrix shine cleanly through with zero GPU blur lag */
-  .ion-tilt-block {
+  .ion-tilt-block:not(.pill) {
     transform-style: flat;
     will-change: auto;
     backdrop-filter: none !important;
     -webkit-backdrop-filter: none !important;
     background: linear-gradient(155deg, rgba(7, 19, 44, 0.52), rgba(4, 11, 27, 0.62)) !important;
+  }
+  .pill {
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+    background: linear-gradient(145deg, rgba(8, 22, 50, .78), rgba(4, 12, 28, .88)) !important;
   }
   .pillar-list li,
   .hud .metric,
