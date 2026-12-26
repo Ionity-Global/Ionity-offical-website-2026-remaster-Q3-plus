@@ -1,13 +1,13 @@
-# AI Automation Company in South Africa
+﻿# AI Automation Company in South Africa
 
 > **Source:** https://ionity.co.za/ai-automation-south-africa/  
 > **Summary:** AI automation agency in South Africa: WhatsApp AI agents, KYC document capture, ERP/CRM integrations and AI reporting built by Ionity Global.  
-> **Publisher:** Ionity Global (Pty) Ltd · Centurion, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
+> **Publisher:** Ionity Global (Pty) Ltd · Roodepoort, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
 > **Last updated:** 2026-12-24 · Policy 986 AED
 
 AI Automation · South Africa & Global
 
-Ionity Global is an AI automation company in Centurion, South Africa. We design and build production automation — WhatsApp AI agents, document and KYC onboarding, ERP/CRM integrations, AI reporting and autonomous back-office workflows — for South African and international businesses.
+Ionity Global is an AI automation company in Roodepoort, South Africa. We design and build production automation — WhatsApp AI agents, document and KYC onboarding, ERP/CRM integrations, AI reporting and autonomous back-office workflows — for South African and international businesses.
 
 ## What we automate
 
@@ -28,7 +28,7 @@ Ionity Global is an AI automation company in Centurion, South Africa. We design 
 
 ## Why Ionity Global
 
-Ionity Global (Pty) Ltd is headquartered in Centurion, Gauteng and works across South Africa, the UK, Europe and the United States. We are engineers first: custom software, MCP servers, RAG and edge AIoT are built in-house — not resold SaaS. Every solution is designed to be machine-readable, auditable and measurable. Explore our [services](https://ionity.co.za/services/) or the [AI SEO agency](https://ionity.co.za/ai-seo-agency-south-africa/) offer.
+Ionity Global (Pty) Ltd is headquartered in Roodepoort, Gauteng and works across South Africa, the UK, Europe and the United States. We are engineers first: custom software, MCP servers, RAG and edge AIoT are built in-house — not resold SaaS. Every solution is designed to be machine-readable, auditable and measurable. Explore our [services](https://ionity.co.za/services/) or the [AI SEO agency](https://ionity.co.za/ai-seo-agency-south-africa/) offer.
 
 ## Frequently Asked Buyer Questions
 

@@ -1,8 +1,8 @@
-# Zero-Trust Model Context Protocol (MCP) Architecture
+﻿# Zero-Trust Model Context Protocol (MCP) Architecture
 
 > **Source:** https://ionity.co.za/wiki/model-context-protocol-zero-trust/  
 > **Summary:** Model Context Protocol (MCP) is an open JSON-RPC 2.0 standard that connects AI agents to enterprise databases, files and APIs through typed tools. A…  
-> **Publisher:** Ionity Global (Pty) Ltd · Centurion, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
+> **Publisher:** Ionity Global (Pty) Ltd · Roodepoort, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
 > **Last updated:** 2026-12-24 · Policy 986 AED
 
 Engineering Glossary · DefinedTerm

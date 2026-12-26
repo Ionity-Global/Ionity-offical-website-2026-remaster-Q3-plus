@@ -1,15 +1,15 @@
-# Hands-On Engineering Insights.
+﻿# Hands-On Engineering Insights.
 
 > **Source:** https://ionity.co.za/insights/  
 > **Summary:** Technical guides by Ionity Global (Pty) Ltd on POPIA/GDPR air-gapped LLMs, custom MCP servers, ESP32-S3 Edge AIoT hardware, AI red-teaming, and Agentic SEO.  
-> **Publisher:** Ionity Global (Pty) Ltd · Centurion, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
+> **Publisher:** Ionity Global (Pty) Ltd · Roodepoort, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
 > **Last updated:** 2026-12-24 · Policy 986 AED
 
-Technical Briefings · Centurion & Global
+Technical Briefings · Roodepoort & Global
 
 Practical patterns across Sovereign AI, custom MCP servers, embedded edge hardware, and zero-mutation Agentic SEO.
 
-Hands-on architecture notes from **Ionity Global (Pty) Ltd** (Centurion, South Africa) covering Sovereign Offline AI, Model Context Protocol (MCP) engineering, ESP32-S3/Hailo Edge AIoT, AI security red-teaming, and 2027+ Agentic SEO.
+Hands-on architecture notes from **Ionity Global (Pty) Ltd** (Roodepoort, South Africa) covering Sovereign Offline AI, Model Context Protocol (MCP) engineering, ESP32-S3/Hailo Edge AIoT, AI security red-teaming, and 2027+ Agentic SEO.
 
 Engineering Brief · 01
 

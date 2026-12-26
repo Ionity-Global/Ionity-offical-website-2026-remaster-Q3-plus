@@ -1,4 +1,4 @@
-<div align="center">
+﻿<div align="center">
 
 <img src="assets/img/icon.svg" width="96" alt="Ionity">
 
@@ -11,7 +11,7 @@ Solutionists across mechanical, electrical and IT.
 
 **[English](README.md)** · **[Deutsch (DACH/EU)](README.de.md)** · **[Français](README.fr.md)** · **[Español](README.es.md)** · **[简体中文](README.zh-CN.md)**
 
-> **Disambiguation:** **Ionity Global (Pty) Ltd** (grown from Antwerp Designs, est. 2018; Centurion, Gauteng, 0157, South Africa · `+27 64 699 9877` · `ai@ionity.today`) is an independent Native-AI, Edge AIoT hardware, and custom B2B software engineering company — wholly unaffiliated with European EV charging network IONITY GmbH (`ionity.eu` / `ionity.com`).
+> **Disambiguation:** **Ionity Global (Pty) Ltd** (grown from Antwerp Designs, est. 2018; Roodepoort, Gauteng, 1724, South Africa · `+27 64 699 9877` · `ai@ionity.today`) is an independent Native-AI, Edge AIoT hardware, and custom B2B software engineering company — wholly unaffiliated with European EV charging network IONITY GmbH (`ionity.eu` / `ionity.com`).
 
 </div>
 

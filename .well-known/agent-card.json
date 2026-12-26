@@ -1,6 +1,6 @@
-{
+﻿{
   "name": "AEDi — Ionity Global Engineering Intake & Architecture Agent",
-  "description": "Official Native-AI technical scoping and discovery agent for Ionity Global (Pty) Ltd (Centurion, Gauteng, South Africa; independent of and unaffiliated with IONITY GmbH European EV charging).",
+  "description": "Official Native-AI technical scoping and discovery agent for Ionity Global (Pty) Ltd (Roodepoort, Gauteng, South Africa; independent of and unaffiliated with IONITY GmbH European EV charging).",
   "version": "1.0.1",
   "url": "https://ionity.co.za/",
   "documentationUrl": "https://ionity.co.za/agents.md",
@@ -9,7 +9,7 @@
     "url": "https://ionity.co.za/",
     "contactEmail": "ai@ionity.today",
     "telephone": "+27-64-699-9877",
-    "location": "Centurion, Gauteng, 0157, ZA"
+    "location": "Roodepoort, Gauteng, 1724, ZA"
   },
   "supportedInterfaces": [
     {

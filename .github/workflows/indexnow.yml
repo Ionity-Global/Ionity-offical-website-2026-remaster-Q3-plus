@@ -37,7 +37,8 @@ jobs:
             echo "Validated $f"
           done
           grep -q "+27 64 699 9877" seo/entity-graph.jsonld
-          grep -q "0157" seo/entity-graph.jsonld
+          grep -q "Roodepoort" seo/entity-graph.jsonld
+          grep -q "1724" seo/entity-graph.jsonld
 
       - name: Submit all Sitemap URLs to IndexNow Mesh
         run: |

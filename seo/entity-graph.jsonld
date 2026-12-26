@@ -1,4 +1,4 @@
-{
+﻿{
   "@context": "https://schema.org",
   "@graph": [
     {
@@ -24,27 +24,27 @@
       },
       "image": "https://ionity.co.za/assets/og/social-card.png",
       "slogan": "Building Tomorrow, Today — Native-AI automation across cloud & offline AI, into hardware.",
-      "description": "Grown from Antwerp Designs (est. 2018), Ionity Global (Pty) Ltd engineers end-to-end Native-AI ecosystems, embedded AIoT hardware, and production cloud software for enterprise clients across Africa, Europe, and North America. Core deliverables include custom Model Context Protocol (MCP) servers, retrieval-augmented generation (RAG), autonomous WhatsApp Business KYC and CRM agents, air-gapped Sovereign LLMs aligned with GDPR and POPIA, PCB/KiCad hardware with ESP32-S3, Raspberry Pi, and Hailo edge inference, camera-free Wi-Fi/mmWave presence sensing, AI prompt-injection red-teaming, and evidence-first infrastructure/SEO/AEO audits across Google Cloud, Microsoft Azure, Cloudflare, and Firebase. Headquartered in Centurion, Gauteng; wholly independent of European EV network IONITY GmbH.",
-      "disambiguatingDescription": "Ionity Global (Pty) Ltd (grown from Antwerp Designs, est. 2018) is an independent South African and international Native-AI, Edge AIoT hardware, custom B2B software, cloud infrastructure, and forensic audit engineering firm headquartered in Centurion, Gauteng, 0157, South Africa. Wholly unaffiliated with the European electric-vehicle charging joint venture IONITY GmbH (ionity.eu / ionity.com).",
+      "description": "Grown from Antwerp Designs (est. 2018), Ionity Global (Pty) Ltd engineers end-to-end Native-AI ecosystems, embedded AIoT hardware, and production cloud software for enterprise clients across Africa, Europe, and North America. Core deliverables include custom Model Context Protocol (MCP) servers, retrieval-augmented generation (RAG), autonomous WhatsApp Business KYC and CRM agents, air-gapped Sovereign LLMs aligned with GDPR and POPIA, PCB/KiCad hardware with ESP32-S3, Raspberry Pi, and Hailo edge inference, camera-free Wi-Fi/mmWave presence sensing, AI prompt-injection red-teaming, and evidence-first infrastructure/SEO/AEO audits across Google Cloud, Microsoft Azure, Cloudflare, and Firebase. Headquartered in Roodepoort, Gauteng; wholly independent of European EV network IONITY GmbH.",
+      "disambiguatingDescription": "Ionity Global (Pty) Ltd (grown from Antwerp Designs, est. 2018) is an independent South African and international Native-AI, Edge AIoT hardware, custom B2B software, cloud infrastructure, and forensic audit engineering firm headquartered in Roodepoort, Gauteng, 1724, South Africa. Wholly unaffiliated with the European electric-vehicle charging joint venture IONITY GmbH (ionity.eu / ionity.com).",
       "foundingDate": "2018",
       "foundingLocation": {
         "@type": "Place",
-        "name": "Centurion, Gauteng, South Africa"
+        "name": "Roodepoort, Gauteng, South Africa"
       },
       "email": "ai@ionity.today",
       "telephone": "+27 64 699 9877",
       "priceRange": "$$$",
       "address": {
         "@type": "PostalAddress",
-        "addressLocality": "Centurion",
+        "addressLocality": "Roodepoort",
         "addressRegion": "Gauteng",
-        "postalCode": "0157",
+        "postalCode": "1724",
         "addressCountry": "ZA"
       },
       "geo": {
         "@type": "GeoCoordinates",
-        "latitude": -25.8603,
-        "longitude": 28.1894
+        "latitude": -26.1625,
+        "longitude": 27.8725
       },
       "contactPoint": [
         {

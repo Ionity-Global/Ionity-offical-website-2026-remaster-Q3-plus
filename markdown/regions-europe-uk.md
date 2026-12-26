@@ -1,8 +1,8 @@
-# Sovereign Offline AI, Zero-Trust MCP & Industrial AIoT for European & UK Enterprises
+﻿# Sovereign Offline AI, Zero-Trust MCP & Industrial AIoT for European & UK Enterprises
 
 > **Source:** https://ionity.co.za/regions/europe-uk/  
 > **Summary:** GDPR Articles 22 & 28, EU AI Act aligned Sovereign Offline LLMs, custom MCP servers, and ESP32-S3/Hailo Edge AIoT delivered in GMT+2 zero-jetlag alignment with Europe & the UK.  
-> **Publisher:** Ionity Global (Pty) Ltd · Centurion, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
+> **Publisher:** Ionity Global (Pty) Ltd · Roodepoort, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
 > **Last updated:** 2026-12-24 · Policy 986 AED
 
 European Union · DACH · Benelux · United Kingdom · Nordics (GMT+2)
@@ -23,7 +23,7 @@ European Union · DACH · Benelux · United Kingdom · Nordics (GMT+2)
 
 ### How does GMT+2 delivery align with DACH, Benelux, and UK engineering teams?
 
-Centurion, South Africa operates on SAST (UTC+2) year-round — matching Central European Summer Time (CEST) to the exact minute and sitting just 1 hour ahead of CET/BST in winter, enabling synchronous daily sprints without overnight handoff delays.
+Roodepoort, South Africa operates on SAST (UTC+2) year-round — matching Central European Summer Time (CEST) to the exact minute and sitting just 1 hour ahead of CET/BST in winter, enabling synchronous daily sprints without overnight handoff delays.
 
 ### Is Ionity Global (Pty) Ltd related to Munich-based IONITY GmbH?
 

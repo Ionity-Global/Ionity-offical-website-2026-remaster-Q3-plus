@@ -1,4 +1,4 @@
-/* ============================================================================
+﻿/* ============================================================================
    IONITY remaster — shared layout (head / nav / footer / cookie / scripts)
    Pure static output for GitHub Pages. One source of truth → consistent
    footers, links, meta and JSON-LD on every page.
@@ -16,7 +16,7 @@ export const SITE = {
   phoneHref: '+27646999877',
   whatsapp: '+27 64 699 9877',
   waHref: '27646999877',                 // WhatsApp (wa.me) — digits only, no +
-  location: 'Centurion, South Africa',
+  location: 'Roodepoort, South Africa',
   policy: 'Policy 986 AED',
   founder: 'Johan Wilhelm van Antwerp',
   linkedin: 'https://www.linkedin.com/in/ionity',
@@ -24,17 +24,17 @@ export const SITE = {
   github: 'https://github.com/Ionity-Global',
   world: 'https://www.ionity.world',                       // third domain — Advanced Services & AI Intelligence
   orcid: 'https://orcid.org/0009-0005-7181-0347',          // founder ORCID — strong entity signal
-  geo: { region: 'ZA-GP', place: 'Centurion, Gauteng, South Africa', lat: '-25.8603', lon: '28.1894' },
+  geo: { region: 'ZA-GP', place: 'Roodepoort, Gauteng, South Africa', lat: '-26.1625', lon: '27.8725' },
 };
 
 // Single source of truth for the team — used by the Organization JSON-LD (employee
 // graph) AND the /team.html cards, so the entity and the page never drift.
 export const TEAM = [
-  ['johan',   'Johan Wilhelm van Antwerp', 'Founder',                          'Centurion, South Africa'],
-  ['ian',     'Ian Jaco Raven',            'Industrial Engineer · Partner',    'Centurion, South Africa'],
+  ['johan',   'Johan Wilhelm van Antwerp', 'Founder',                          'Roodepoort, South Africa'],
+  ['ian',     'Ian Jaco Raven',            'Industrial Engineer · Partner',    'Roodepoort, South Africa'],
   ['william', 'William Njabulo Kodua',     'Shareholder · Partner',            'Pretoria, South Africa'],
   ['dennis',  'Dennis Grobler',            'Tech Manager',                     'Pretoria, South Africa'],
-  ['robin',   'Robin Mary du Toit',        'Systems Administrator',            'Centurion, South Africa'],
+  ['robin',   'Robin Mary du Toit',        'Systems Administrator',            'Roodepoort, South Africa'],
 ];
 
 export const NAV = [
@@ -97,7 +97,7 @@ export function head(page) {
 <link rel="me" href="${SITE.linkedin}">
 <link rel="me" href="${SITE.orcid}">
 <meta name="dmca-site-verification" content="S0hYZnZSRHl0dksxMFdTdkh0K3A1Zz090">
-<meta name="keywords" content="Ionity, Ionity Global, Ionity South Africa, Ionity AI, AEDi, Native-AI, AIoT, IoT, edge computing hardware, cloud hosting, software development, custom MCP, AI dashboards, digital twins, website audit, digital forensics, Level of Effort, RuView, Wi-Fi sensing, automation, autonomous AI, mechanical engineering, electrotechnics, toolmaking, fabrication, rapid prototyping, product design, real-time sensing, edge nodes, FMCG, robotics, medical, aerospace, industrial, energy, household automation, security, B2B, B2G, B2C, Antwerp Designs, ${SITE.founder}, Solutionist, Tech-PUG, Design Engineer, Centurion">
+<meta name="keywords" content="Ionity, Ionity Global, Ionity South Africa, Ionity AI, AEDi, Native-AI, AIoT, IoT, edge computing hardware, cloud hosting, software development, custom MCP, AI dashboards, digital twins, website audit, digital forensics, Level of Effort, RuView, Wi-Fi sensing, automation, autonomous AI, mechanical engineering, electrotechnics, toolmaking, fabrication, rapid prototyping, product design, real-time sensing, edge nodes, FMCG, robotics, medical, aerospace, industrial, energy, household automation, security, B2B, B2G, B2C, Antwerp Designs, ${SITE.founder}, Solutionist, Tech-PUG, Design Engineer, Roodepoort">
 <!-- Open Graph -->
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="${SITE.name}">

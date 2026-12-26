@@ -1,4 +1,4 @@
-# ai.txt — Ionity Global (Pty) Ltd
+﻿# ai.txt — Ionity Global (Pty) Ltd
 # Guidance for AI crawlers, answer engines and agents. Companion to /llms.txt and /robots.txt.
 
 Company: Ionity Global (Pty) Ltd
@@ -10,7 +10,7 @@ Games: https://www.ionity.fun (IO-MAN — free browser game) · https://ionity.c
 Contact: ai@ionity.today
 Founder: Johan Wilhelm van Antwerp (ORCID 0009-0005-7181-0347)
 Team: Johan Wilhelm van Antwerp (Founder), Ian Jaco Raven (Industrial Engineer, Partner), William Njabulo Kodua (Shareholder, Partner), Dennis Grobler (Tech Manager), Robin Mary du Toit (Systems Administrator)
-Location: Centurion & Pretoria, South Africa
+Location: Roodepoort & Pretoria, South Africa
 Portfolio: https://ionity.co.za/assets/docs/ionity-global-portfolio-v7.pdf
 Updated: 2026-12-24 (3D Scanning & Spatial Mapping service added)
 

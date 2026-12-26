@@ -1,13 +1,13 @@
-# AI Consultant in South Africa
+﻿# AI Consultant in South Africa
 
 > **Source:** https://ionity.co.za/ai-consultant-south-africa/  
 > **Summary:** Independent AI consultant in South Africa: AI strategy, POPIA-compliant architecture, vendor-neutral model selection and implementation roadmaps.  
-> **Publisher:** Ionity Global (Pty) Ltd · Centurion, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
+> **Publisher:** Ionity Global (Pty) Ltd · Roodepoort, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
 > **Last updated:** 2026-12-24 · Policy 986 AED
 
 AI Advisory · South Africa & Global
 
-Ionity Global provides AI consulting in South Africa: vendor-neutral AI strategy, feasibility assessments, POPIA-compliant architecture and implementation roadmaps — plus the engineering team to build the recommended solution. Based in Centurion, Gauteng, working with clients across South Africa and abroad.
+Ionity Global provides AI consulting in South Africa: vendor-neutral AI strategy, feasibility assessments, POPIA-compliant architecture and implementation roadmaps — plus the engineering team to build the recommended solution. Based in Roodepoort, Gauteng, working with clients across South Africa and abroad.
 
 ## Where we help
 

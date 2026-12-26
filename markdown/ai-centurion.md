@@ -1,15 +1,15 @@
-# AI, Custom Software & Edge IoT Engineering Headquartered in Centurion
+﻿# AI, Custom Software & Edge IoT Engineering Headquartered in Centurion
 
 > **Source:** https://ionity.co.za/ai-centurion/  
-> **Summary:** Headquartered in Centurion (0157), Gauteng: Ionity Global (Pty) Ltd builds Native-AI agents, custom B2B software, WhatsApp KYC automation, POPIA local LLMs & ESP32 Edge IoT hardware.  
-> **Publisher:** Ionity Global (Pty) Ltd · Centurion, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
+> **Summary:** Headquartered in Roodepoort (1724), Gauteng: Ionity Global (Pty) Ltd builds Native-AI agents, custom B2B software, WhatsApp KYC automation, POPIA local LLMs & ESP32 Edge IoT hardware.  
+> **Publisher:** Ionity Global (Pty) Ltd · Roodepoort, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
 > **Last updated:** 2026-12-24 · Policy 986 AED
 
-As an **IT company in Centurion**, Ionity Global delivers custom software, AI automation, cloud infrastructure and edge IoT for businesses in Centurion (0157), Irene, Highveld and the wider Gauteng region.
+As an **IT company in Centurion**, Ionity Global delivers custom software, AI automation, cloud infrastructure and edge IoT for businesses in Roodepoort (1724), Irene, Highveld and the wider Gauteng region.
 
-Centurion (0157) Headquarters · Irene · Highveld · Midrand Corridor
+Roodepoort (1724) Headquarters · Irene · Highveld · Midrand Corridor
 
-Founded in 2018 as Antwerp Designs and headquartered in **Centurion, Gauteng, 0157** (`+27 64 699 9877` · `ai@ionity.today`), **Ionity Global (Pty) Ltd** delivers full-stack custom B2B software, Native-AI workflow agents, POPIA-compliant offline LLMs, WhatsApp FICA/ECTA onboarding, and rapid PCB/ESP32-S3 hardware prototyping right on the N1 Pretoria–Johannesburg technology corridor.
+Founded in 2018 as Antwerp Designs and headquartered in **Roodepoort, Gauteng, 1724** (`+27 64 699 9877` · `ai@ionity.today`), **Ionity Global (Pty) Ltd** delivers full-stack custom B2B software, Native-AI workflow agents, POPIA-compliant offline LLMs, WhatsApp FICA/ECTA onboarding, and rapid PCB/ESP32-S3 hardware prototyping right on the N1 Pretoria–Johannesburg technology corridor.
 
 ## Centurion Engineering Capabilities
 

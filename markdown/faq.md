@@ -1,8 +1,8 @@
-# Frequently asked questions
+﻿# Frequently asked questions
 
 > **Source:** https://ionity.co.za/faq/  
 > **Summary:** Answers about Ionity Global — what we are, how we differ from the IONITY EV network, our services, the Edge Micro-Audit, AEDi, and how to reach us.  
-> **Publisher:** Ionity Global (Pty) Ltd · Centurion, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
+> **Publisher:** Ionity Global (Pty) Ltd · Roodepoort, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
 > **Last updated:** 2026-12-24 · Policy 986 AED
 
 Questions
@@ -46,7 +46,7 @@ Yes. Our Sovereign & Offline AI service deploys local language models and on-pre
 
 ### Where is Ionity Global based and how do I get in touch?
 
-Ionity Global is based in Centurion, South Africa. Reach us at ai@ionity.today or +27 646 999 877, or start a project on the Contact page.
+Ionity Global is based in Roodepoort, South Africa. Reach us at ai@ionity.today or +27 646 999 877, or start a project on the Contact page.
 
 [Start a project](https://ionity.co.za/faq/contact.html)[Open the Edge Lab](https://ionity.co.za/faq/edge.html)
 

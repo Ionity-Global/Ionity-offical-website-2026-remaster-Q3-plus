@@ -1,13 +1,13 @@
-# KI-outomatisering, sagteware en KI-soeksigbaarheid
+﻿# KI-outomatisering, sagteware en KI-soeksigbaarheid
 
 > **Source:** https://ionity.co.za/af/  
-> **Summary:** Ionity Global in Centurion: KI-agente, pasgemaakte sagteware, MCP-bediensers, POPIA-plaaslike LLM’s en AEO-sigbaarheid vir Google en ChatGPT.  
-> **Publisher:** Ionity Global (Pty) Ltd · Centurion, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
+> **Summary:** Ionity Global in Roodepoort: KI-agente, pasgemaakte sagteware, MCP-bediensers, POPIA-plaaslike LLM’s en AEO-sigbaarheid vir Google en ChatGPT.  
+> **Publisher:** Ionity Global (Pty) Ltd · Roodepoort, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
 > **Last updated:** 2026-12-24 · Policy 986 AED
 
-Ionity Global · Centurion, Suid-Afrika
+Ionity Global · Roodepoort, Suid-Afrika
 
-Ionity Global (Pty) Ltd is ’n Suid-Afrikaanse ingenieurstegnologiemaatskappy in Centurion, Gauteng. Ons bou KI-outomatisering, pasgemaakte sagteware, KI-agente en MCP-bediensers, en help besighede om sigbaar te wees in Google én in KI-antwoordmasjiene soos ChatGPT, Perplexity en Google AI Mode.
+Ionity Global (Pty) Ltd is ’n Suid-Afrikaanse ingenieurstegnologiemaatskappy in Roodepoort, Gauteng. Ons bou KI-outomatisering, pasgemaakte sagteware, KI-agente en MCP-bediensers, en help besighede om sigbaar te wees in Google én in KI-antwoordmasjiene soos ChatGPT, Perplexity en Google AI Mode.
 
 ## Wat ons bou
 
@@ -29,7 +29,7 @@ Lees meer oor ons [dienste](https://ionity.co.za/services.html), of bespreek jou
 
 ### Wat doen Ionity Global?
 
-Ionity Global bou KI-outomatisering (soos WhatsApp-onboardingagente), pasgemaakte B2B-sagteware, KI-agente met MCP-bediensers, POPIA-vriendelike plaaslike LLM’s en randtoestel-hardeware. Ons hoofkantoor is in Centurion, Gauteng, en ons werk regoor Suid-Afrika en internasionaal.
+Ionity Global bou KI-outomatisering (soos WhatsApp-onboardingagente), pasgemaakte B2B-sagteware, KI-agente met MCP-bediensers, POPIA-vriendelike plaaslike LLM’s en randtoestel-hardeware. Ons hoofkantoor is in Roodepoort, Gauteng, en ons werk regoor Suid-Afrika en internasionaal.
 
 ### Wat is AEO-sigbaarheid?
 

@@ -1,8 +1,8 @@
-# AI Automation
+﻿# AI Automation
 
 > **Source:** https://ionity.co.za/wiki/ai-automation/  
 > **Summary:** AI automation uses artificial intelligence — language models, document understanding, classification and agents — inside business workflows so software…  
-> **Publisher:** Ionity Global (Pty) Ltd · Centurion, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
+> **Publisher:** Ionity Global (Pty) Ltd · Roodepoort, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
 > **Last updated:** 2026-12-24 · Policy 986 AED
 
 Engineering Glossary · DefinedTerm

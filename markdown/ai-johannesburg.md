@@ -1,13 +1,13 @@
-# Enterprise AI Automation, Sovereign LLMs & Custom Software for Johannesburg
+﻿# Enterprise AI Automation, Sovereign LLMs & Custom Software for Johannesburg
 
 > **Source:** https://ionity.co.za/ai-johannesburg/  
 > **Summary:** Enterprise AI engineering for Johannesburg, Sandton, Rosebank & Midrand: africa-south1 POPIA Sovereign LLMs, 24/7 WhatsApp FICA/KYC onboarding, custom MCP agents & industrial IoT.  
-> **Publisher:** Ionity Global (Pty) Ltd · Centurion, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
+> **Publisher:** Ionity Global (Pty) Ltd · Roodepoort, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
 > **Last updated:** 2026-12-24 · Policy 986 AED
 
 Johannesburg · Sandton · Rosebank · Midrand · africa-south1 Residency
 
-Serving financial, legal, logistics, mining, and B2B enterprises across **Johannesburg, Sandton, Rosebank, and Midrand** from our Centurion Gauteng headquarters (`+27 64 699 9877`), **Ionity Global (Pty) Ltd** engineers **POPIA Section 72 Johannesburg (`africa-south1`)** AI workflows, automated WhatsApp FICA/KYC client onboarding, prompt-injection security red-teaming, and industrial AIoT telemetry.
+Serving financial, legal, logistics, mining, and B2B enterprises across **Johannesburg, Sandton, Rosebank, and Midrand** from our Roodepoort Gauteng headquarters (`+27 64 699 9877`), **Ionity Global (Pty) Ltd** engineers **POPIA Section 72 Johannesburg (`africa-south1`)** AI workflows, automated WhatsApp FICA/KYC client onboarding, prompt-injection security red-teaming, and industrial AIoT telemetry.
 
 ## Johannesburg Enterprise AI & Compliance Stack
 

@@ -1,8 +1,8 @@
-# Ionity Software Suite — Technical Capabilities, Residency & Alternatives Matrix
+﻿# Ionity Software Suite — Technical Capabilities, Residency & Alternatives Matrix
 
 > **Source:** https://ionity.co.za/software/comparisons/  
 > **Summary:** Structured feature, privacy, and architecture comparison matrix for SEOPilot with AEDi, ProGramerly, Sally WhatsApp Onboarding, The DOME, FANZi, and Edge Lab.  
-> **Publisher:** Ionity Global (Pty) Ltd · Centurion, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
+> **Publisher:** Ionity Global (Pty) Ltd · Roodepoort, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
 > **Last updated:** 2026-12-24 · Policy 986 AED
 
 Software Comparison Matrix · G2 · Capterra · AlternativeTo · SaaSHub Reference

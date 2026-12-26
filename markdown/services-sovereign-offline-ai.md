@@ -1,11 +1,11 @@
-# Sovereign & Air-Gapped Local AI Built for POPIA & GDPR.
+﻿# Sovereign & Air-Gapped Local AI Built for POPIA & GDPR.
 
 > **Source:** https://ionity.co.za/services/sovereign-offline-ai/  
 > **Summary:** Deploy air-gapped on-premise local LLMs and africa-south1 Sovereign AI infrastructure with Ionity Global for full POPIA Section 72 & GDPR compliance.  
-> **Publisher:** Ionity Global (Pty) Ltd · Centurion, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
+> **Publisher:** Ionity Global (Pty) Ltd · Roodepoort, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
 > **Last updated:** 2026-12-24 · Policy 986 AED
 
-Ionity Global Engineering Practice · Centurion & Global
+Ionity Global Engineering Practice · Roodepoort & Global
 
 Ionity Global (Pty) Ltd designs and deploys private, air-gapped local AI mainframes and Johannesburg (africa-south1) Sovereign AI vaults so sensitive financial, legal, medical, and identity data never crosses unauthorized foreign borders.
 

@@ -1,8 +1,8 @@
-# Custom MCP server development: what to expect
+﻿# Custom MCP server development: what to expect
 
 > **Source:** https://ionity.co.za/insights/custom-mcp-server-development-guide/  
 > **Summary:** A custom Model Context Protocol (MCP) server exposes approved tools, data and workflows to AI assistants and agents through a typed JSON-RPC interface.…  
-> **Publisher:** Ionity Global (Pty) Ltd · Centurion, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
+> **Publisher:** Ionity Global (Pty) Ltd · Roodepoort, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
 > **Last updated:** 2026-12-24 · Policy 986 AED
 
 Insight · MCP engineering

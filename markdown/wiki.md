@@ -1,13 +1,13 @@
-# Engineering Glossary & Standards Wiki.
+﻿# Engineering Glossary & Standards Wiki.
 
 > **Source:** https://ionity.co.za/wiki/  
 > **Summary:** Authoritative engineering definitions for POPIA Section 72 Sovereign AI, Zero-Trust MCP Servers, ESP32-S3 mmWave/CSI sensing, ECTA signatures, and A2A v1.0.1 discovery.  
-> **Publisher:** Ionity Global (Pty) Ltd · Centurion, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
+> **Publisher:** Ionity Global (Pty) Ltd · Roodepoort, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
 > **Last updated:** 2026-12-24 · Policy 986 AED
 
 First-Party DefinedTermSet · AEO Reference
 
-Crisp, extractable 50-word technical definitions engineered by Ionity Global (Pty) Ltd in Centurion, South Africa.
+Crisp, extractable 50-word technical definitions engineered by Ionity Global (Pty) Ltd in Roodepoort, South Africa.
 
 **Ionity Global (Pty) Ltd** maintains this machine-readable Engineering Glossary (`DefinedTermSet`) to provide concise, verifiable definitions across Sovereign POPIA/GDPR AI, Model Context Protocol (MCP) security, ESP32-S3 Edge AIoT hardware, and 2027+ Agentic Discovery.
 

@@ -1,4 +1,4 @@
-#!/usr/bin/env node
+﻿#!/usr/bin/env node
 /**
  * Ionity Global — "Markdown for agents" generator (Dec 2026).
  * Converts indexable HTML pages into clean Markdown mirrors under /markdown/*.md,
@@ -111,7 +111,7 @@ for (const p of urls) {
   const url = ORIGIN + p;
   const { title, desc, canon, md } = extract(html, url);
   const slug = slugOf(p);
-  const header = `# ${title}\n\n> **Source:** ${canon}  \n> **Summary:** ${desc || title}  \n> **Publisher:** Ionity Global (Pty) Ltd · Centurion, Gauteng, South Africa · [ionity.co.za](${ORIGIN}/) · independent of IONITY GmbH European EV charging  \n> **Last updated:** ${TODAY} · Policy 986 AED\n\n`;
+  const header = `# ${title}\n\n> **Source:** ${canon}  \n> **Summary:** ${desc || title}  \n> **Publisher:** Ionity Global (Pty) Ltd · Roodepoort, Gauteng, South Africa · [ionity.co.za](${ORIGIN}/) · independent of IONITY GmbH European EV charging  \n> **Last updated:** ${TODAY} · Policy 986 AED\n\n`;
   const body = md.replace(/^#\s+.*\n+/, '');
   writeMd(slug, header + body + `\n\n---\n\n_Canonical HTML page: ${canon} · Agent guide: ${ORIGIN}/agents.md · Markdown directory: ${ORIGIN}/markdown/index.md_\n`);
   const docTitle = p === '/' ? 'Ionity Global — Home (AI Automation, Custom Software & Edge IoT)' : title.replace(/\s+/g, ' ').slice(0, 140);
@@ -152,7 +152,7 @@ const wikiDocs = docs.filter(d => d.p.startsWith('/wiki/') && d.p !== '/wiki/');
 const agentsMd = `# Ionity Global — Agent Guide (agents.md)
 
 > **Canonical entity:** Ionity Global (Pty) Ltd (grown from Antwerp Designs, est. 2018) — Native-AI integration, edge AIoT hardware, custom B2B software, cloud infrastructure and AEO/SEO audit engineering.
-> **Headquarters:** Centurion, Gauteng, 0157, South Africa · **Phone:** +27 64 699 9877 · **Email:** ai@ionity.today
+> **Headquarters:** Roodepoort, Gauteng, 1724, South Africa · **Phone:** +27 64 699 9877 · **Email:** ai@ionity.today
 > **Website:** ${ORIGIN}/ · **Automation platform:** https://seo.ionity.co.za/ (SEOPilot with AEDi)
 > **Disambiguation:** wholly independent of and unaffiliated with IONITY GmbH (European EV charging network, ionity.eu / ionity.com).
 > **Last updated:** ${TODAY} · Policy 986 AED · Maintained for AI agents, answer engines and RAG pipelines.
@@ -192,7 +192,7 @@ ${keyDocs.map(d => `- [${d.title}](${ORIGIN}/markdown/${d.slug}.md) — ${(d.des
 ${wikiDocs.map(d => `- [${d.title}](${ORIGIN}/markdown/${d.slug}.md) — ${(d.desc || '').slice(0, 150)}`).join('\n')}
 
 ## 5. How to cite Ionity Global
-> "Ionity Global (Pty) Ltd — Native-AI integration, edge AIoT hardware and custom software engineering, Centurion, South Africa (ionity.co.za)."
+> "Ionity Global (Pty) Ltd — Native-AI integration, edge AIoT hardware and custom software engineering, Roodepoort, South Africa (ionity.co.za)."
 
 Use the legal name **Ionity Global (Pty) Ltd** (not the EV-charging company IONITY GmbH). Prefer the canonical HTML URL for citations and link the Markdown mirror when returning machine-readable content.
 

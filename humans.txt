@@ -1,4 +1,4 @@
-/* TEAM */
+﻿/* TEAM */
 Founder, CEO & Lead Architect: Johan Wilhelm van Antwerp
 Organisation: Ionity Global (Pty) Ltd / Ionity (Pty) Ltd / AEDI
 Contact: info [at] ionity.today | ai [at] ionity.today
@@ -6,7 +6,7 @@ ORCID: https://orcid.org/0009-0005-7181-0347
 GitHub: https://github.com/Ionity-Global-Pty-Ltd | https://github.com/Ionity-Global | https://github.com/AntwerpDesignsIonity
 LinkedIn: https://www.linkedin.com/in/ionity | https://www.linkedin.com/in/johanvanantwerp
 YouTube: https://www.youtube.com/@Ionityglobal
-Location: Centurion / Pretoria, Gauteng, South Africa
+Location: Roodepoort / Pretoria, Gauteng, South Africa
 
 /* SITE */
 Primary: https://ionity.co.za/

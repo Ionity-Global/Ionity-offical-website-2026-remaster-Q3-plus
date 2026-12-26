@@ -1,11 +1,11 @@
-# Automated WhatsApp Business AI Agents, KYC Onboarding & CRM Workflows.
+﻿# Automated WhatsApp Business AI Agents, KYC Onboarding & CRM Workflows.
 
 > **Source:** https://ionity.co.za/services/whatsapp-ai-onboarding-automation/  
 > **Summary:** Custom WhatsApp Cloud API AI agents, FICA/CIPC/SARS OCR verification, ECTA digital mandate signing, and omnichannel CRM automation by Ionity Global.  
-> **Publisher:** Ionity Global (Pty) Ltd · Centurion, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
+> **Publisher:** Ionity Global (Pty) Ltd · Roodepoort, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
 > **Last updated:** 2026-12-24 · Policy 986 AED
 
-Ionity Global Engineering Practice · Centurion & Global
+Ionity Global Engineering Practice · Roodepoort & Global
 
 Ionity Global (Pty) Ltd builds sovereign WhatsApp Cloud API onboarding and operations agents that verify KYC/FICA documents via private OCR, pre-fill ECTA-compliant electronic mandates, and sync structured cases directly into enterprise CRMs.
 

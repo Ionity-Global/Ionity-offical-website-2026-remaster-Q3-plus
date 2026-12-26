@@ -1,11 +1,11 @@
-# Evidence-First Infrastructure, Security, Performance & SEO/AEO Audits.
+﻿# Evidence-First Infrastructure, Security, Performance & SEO/AEO Audits.
 
 > **Source:** https://ionity.co.za/services/technical-seo-aeo-forensic-audits/  
 > **Summary:** Evidence-first technical SEO, Answer Engine Optimization (AEO/GEO), 2027 Agent2Agent discovery, Core Web Vitals, and forensic IT audits by Ionity Global.  
-> **Publisher:** Ionity Global (Pty) Ltd · Centurion, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
+> **Publisher:** Ionity Global (Pty) Ltd · Roodepoort, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
 > **Last updated:** 2026-12-24 · Policy 986 AED
 
-Ionity Global Engineering Practice · Centurion & Global
+Ionity Global Engineering Practice · Roodepoort & Global
 
 Ionity Global (Pty) Ltd runs forensic infrastructure, security header, Core Web Vitals, and Answer Engine Optimization (AEO/GEO) audits — paired with our free zero-mutation SEOPilot platform (seo.ionity.co.za) so upgrades never risk breaking production code.
 

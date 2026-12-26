@@ -1,8 +1,8 @@
-# South Africa POPIA & ECTA
+﻿# South Africa POPIA & ECTA
 
 > **Source:** https://ionity.co.za/popia/  
 > **Summary:** Official South African data-protection, automated decision-making (Section 71), transborder cloud governance (Section 72), ECTA electronic signing, and CIPC statutory references.  
-> **Publisher:** Ionity Global (Pty) Ltd · Centurion, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
+> **Publisher:** Ionity Global (Pty) Ltd · Roodepoort, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
 > **Last updated:** 2026-12-24 · Policy 986 AED
 
 SOUTH AFRICA · ACT 4 OF 2013 & INFORMATION REGULATOR

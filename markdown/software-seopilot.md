@@ -1,8 +1,8 @@
-# SEOPilot with AEDi — Zero-Mutation SEO, AEO & Search Console Autopilot
+﻿# SEOPilot with AEDi — Zero-Mutation SEO, AEO & Search Console Autopilot
 
 > **Source:** https://ionity.co.za/software/seopilot/  
 > **Summary:** Free AI SEO & AEO platform by Ionity Global: zero-breakage metadata and schema injection, Search Console & GA4 sync, llms.txt, agent discovery and 60 directories.  
-> **Publisher:** Ionity Global (Pty) Ltd · Centurion, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
+> **Publisher:** Ionity Global (Pty) Ltd · Roodepoort, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
 > **Last updated:** 2026-12-24 · Policy 986 AED
 
 Software Suite · SEOPilot with AEDi

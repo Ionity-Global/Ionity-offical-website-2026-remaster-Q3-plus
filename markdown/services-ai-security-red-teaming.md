@@ -1,11 +1,11 @@
-# AI Security Audits, Agent/MCP Red-Teaming & Cyber Defence.
+﻿# AI Security Audits, Agent/MCP Red-Teaming & Cyber Defence.
 
 > **Source:** https://ionity.co.za/services/ai-security-red-teaming/  
 > **Summary:** Preemptive AI security red-teaming, indirect prompt-injection testing, MCP tool-abuse audits, and zero-trust guardrails engineered by Ionity Global.  
-> **Publisher:** Ionity Global (Pty) Ltd · Centurion, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
+> **Publisher:** Ionity Global (Pty) Ltd · Roodepoort, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
 > **Last updated:** 2026-12-24 · Policy 986 AED
 
-Ionity Global Engineering Practice · Centurion & Global
+Ionity Global Engineering Practice · Roodepoort & Global
 
 Ionity Global (Pty) Ltd conducts adversarial AI red-teaming and preemptive cyber defence audits against production LLM chatbots, RAG pipelines, and MCP tool servers — uncovering indirect prompt injection, PII leakage, and unauthorized tool execution before attackers do.
 

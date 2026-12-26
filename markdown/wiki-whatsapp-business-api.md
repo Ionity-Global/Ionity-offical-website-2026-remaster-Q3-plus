@@ -1,8 +1,8 @@
-# WhatsApp Business API
+﻿# WhatsApp Business API
 
 > **Source:** https://ionity.co.za/wiki/whatsapp-business-api/  
 > **Summary:** The WhatsApp Business API (now delivered through the WhatsApp Cloud API) lets a business send and receive WhatsApp messages programmatically via…  
-> **Publisher:** Ionity Global (Pty) Ltd · Centurion, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
+> **Publisher:** Ionity Global (Pty) Ltd · Roodepoort, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
 > **Last updated:** 2026-12-24 · Policy 986 AED
 
 Engineering Glossary · DefinedTerm

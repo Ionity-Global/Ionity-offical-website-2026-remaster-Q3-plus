@@ -1,13 +1,13 @@
-# Software Development Company in Pretoria
+﻿# Software Development Company in Pretoria
 
 > **Source:** https://ionity.co.za/software-development-pretoria/  
 > **Summary:** Software development company in Pretoria: custom B2B software, AI automation, MCP servers, WhatsApp agents and cloud built by Ionity Global.  
-> **Publisher:** Ionity Global (Pty) Ltd · Centurion, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
+> **Publisher:** Ionity Global (Pty) Ltd · Roodepoort, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
 > **Last updated:** 2026-12-24 · Policy 986 AED
 
 Software Development · Pretoria
 
-Ionity Global is a software development company in Centurion, Gauteng — minutes from Pretoria and Tshwane. We build custom B2B software, AI automation, MCP servers, WhatsApp onboarding agents, cloud infrastructure and edge IoT hardware for clients in Pretoria and across South Africa, the UK, Europe and the US.
+Ionity Global is a software development company in Roodepoort, Gauteng — minutes from Pretoria and Tshwane. We build custom B2B software, AI automation, MCP servers, WhatsApp onboarding agents, cloud infrastructure and edge IoT hardware for clients in Pretoria and across South Africa, the UK, Europe and the US.
 
 ## What we build for Pretoria businesses
 
@@ -19,9 +19,9 @@ Ionity Global is a software development company in Centurion, Gauteng — minute
 | **Cloud & hosting** | Google Cloud, Azure, Cloudflare and Firebase — including `africa-south1` |
 | **Edge & IoT** | ESP32-S3 sensing, mmWave/Wi-Fi CSI, PCB design and industrial monitoring |
 
-## Why a Centurion-built team works for Pretoria
+## Why a Roodepoort-built team works for Pretoria
 
-Ionity Global is minutes from Pretoria in neighbouring Centurion — same Gauteng time zone, same-day meetings when needed, and a single team that covers engineering disciplines from software to embedded hardware. Every engagement includes written scope, milestone delivery and source-code hand-over on completion.
+Ionity Global is minutes from Pretoria in neighbouring Roodepoort — same Gauteng time zone, same-day meetings when needed, and a single team that covers engineering disciplines from software to embedded hardware. Every engagement includes written scope, milestone delivery and source-code hand-over on completion.
 
 See our [full service catalogue](https://ionity.co.za/services/), our [AI automation offer](https://ionity.co.za/ai-automation-south-africa/), or run a free visibility check at [SEOPilot](https://seo.ionity.co.za/aeo-visibility/).
 
@@ -37,7 +37,7 @@ Every project is scoped in writing. Small workflow automations or websites are q
 
 ### Do you work with clients outside South Africa?
 
-Yes. Ionity Global is based in Centurion, Gauteng (GMT+2) and delivers for clients across South Africa, Africa, the UK, Europe and the United States.
+Yes. Ionity Global is based in Roodepoort, Gauteng (GMT+2) and delivers for clients across South Africa, Africa, the UK, Europe and the United States.
 
 [Start a Project With Ionity](https://ionity.co.za/contact.html)
 [WhatsApp +27 64 699 9877](https://wa.me/27646999877)

@@ -1,8 +1,8 @@
-# Business AI & Cloud. One integrated stack.
+﻿# Business AI & Cloud. One integrated stack.
 
 > **Source:** https://ionity.co.za/services/  
-> **Summary:** 21 enterprise engineering services in Pretoria, Centurion, Gauteng & worldwide: AI business automation, WhatsApp KYC chatbots, custom MCP servers, POPIA offline LLMs, ESP32 IoT hardware, B2B cloud software & forensic ROI audits.  
-> **Publisher:** Ionity Global (Pty) Ltd · Centurion, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
+> **Summary:** 21 enterprise engineering services in Pretoria, Roodepoort, Gauteng & worldwide: AI business automation, WhatsApp KYC chatbots, custom MCP servers, POPIA offline LLMs, ESP32 IoT hardware, B2B cloud software & forensic ROI audits.  
+> **Publisher:** Ionity Global (Pty) Ltd · Roodepoort, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
 > **Last updated:** 2026-12-24 · Policy 986 AED
 
 Capabilities
@@ -85,7 +85,7 @@ Direct specification sheets, architecture matrices, and GDPR / POPIA / Industria
 
 [EU, DACH, Benelux & UK (GDPR · GMT+2) →](https://ionity.co.za/regions/europe-uk/)
 [United States & Industrial AIoT →](https://ionity.co.za/regions/united-states/)
-[South Africa (Centurion 0157) & Africa →](https://ionity.co.za/regions/south-africa-africa/)
+[South Africa (Roodepoort 1724) & Africa →](https://ionity.co.za/regions/south-africa-africa/)
 [Software & Offline AI Comparison Matrix →](https://ionity.co.za/software/comparisons/)
 [Official Entity & Directory Fact Sheet →](https://ionity.co.za/press/)
 

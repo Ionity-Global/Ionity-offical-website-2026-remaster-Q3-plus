@@ -1,8 +1,8 @@
-# The team behind Ionity Global
+﻿# The team behind Ionity Global
 
 > **Source:** https://ionity.co.za/team/  
-> **Summary:** Meet the people behind Ionity Global (Pty) Ltd — solutionists across AI, IoT, engineering and operations in Centurion & Pretoria, South Africa. Download the business portfolio.  
-> **Publisher:** Ionity Global (Pty) Ltd · Centurion, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
+> **Summary:** Meet the people behind Ionity Global (Pty) Ltd — solutionists across AI, IoT, engineering and operations in Roodepoort & Pretoria, South Africa. Download the business portfolio.  
+> **Publisher:** Ionity Global (Pty) Ltd · Roodepoort, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
 > **Last updated:** 2026-12-24 · Policy 986 AED
 
 Our people
@@ -19,7 +19,7 @@ We aim to develop the unseen into the norm — innovative solutions across the b
 
 Founder
 
-Centurion, South Africa
+Roodepoort, South Africa
 
 [Portfolio (PDF) ↓](https://ionity.co.za/team/assets/docs/portfolio-johan-wilhelm-van-antwerp.pdf)
 
@@ -27,7 +27,7 @@ Centurion, South Africa
 
 Industrial Engineer · Partner
 
-Centurion, South Africa
+Roodepoort, South Africa
 
 ### William Njabulo Kodua
 
@@ -45,7 +45,7 @@ Pretoria, South Africa
 
 Systems Administrator
 
-Centurion, South Africa
+Roodepoort, South Africa
 
 Company profile
 
@@ -56,7 +56,7 @@ Who we are, what we build, and how we deliver — the complete Ionity Global (Pt
 [Download portfolio · PDF](https://ionity.co.za/team/assets/docs/ionity-global-portfolio-v7.pdf)
 [Start a project](https://ionity.co.za/team/contact.html)
 
-PDF · Ionity Global Portfolio V7 · Centurion & Pretoria, South Africa
+PDF · Ionity Global Portfolio V7 · Roodepoort & Pretoria, South Africa
 
 ---
 

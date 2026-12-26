@@ -1,8 +1,8 @@
-# POPIA Section 72 AI Data Residency
+﻿# POPIA Section 72 AI Data Residency
 
 > **Source:** https://ionity.co.za/wiki/popia-section-72-ai-data-residency/  
 > **Summary:** POPIA Section 72 restricts South African responsible parties from transferring personal information to a third party in another country unless the…  
-> **Publisher:** Ionity Global (Pty) Ltd · Centurion, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
+> **Publisher:** Ionity Global (Pty) Ltd · Roodepoort, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
 > **Last updated:** 2026-12-24 · Policy 986 AED
 
 Engineering Glossary · DefinedTerm

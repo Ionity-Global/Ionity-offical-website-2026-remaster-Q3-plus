@@ -1,4 +1,4 @@
-/* ============================================================================
+﻿/* ============================================================================
    IONITY remaster — supporting pages
    ========================================================================== */
 export function buildPages(ctx) {
@@ -32,7 +32,7 @@ export function buildPages(ctx) {
     ['What services does Ionity Global offer?', 'Native-AI and MCP, AIoT and Edge, Cloud and digital twins, Audit and forensics, Hardware and firmware, custom B2B systems, edge-computing hardware, cloud hosting, and full-stack software and web development.'],
     ['What is the Edge Micro-Audit?', 'A live, 100% on-device diagnostic of your hardware and network, measured entirely in your browser — nothing is transmitted. It is a real taste of how Ionity audits infrastructure, evidence-first.'],
     ['What is AEDi?', "AEDi (Automated Ecosystems Designs Intelligence) is Ionity's own Native-AI assistant, embedded on this website. It answers questions and routes you to the right page, and it is built with Claude and our own AI fabric."],
-    ['Where is Ionity Global based and how do I get in touch?', 'Ionity Global is based in Centurion, South Africa. Reach us at ai@ionity.today or +27 64 699 9877, or start a project on the Contact page.'],
+    ['Where is Ionity Global based and how do I get in touch?', 'Ionity Global is based in Roodepoort, South Africa. Reach us at ai@ionity.today or +27 64 699 9877, or start a project on the Contact page.'],
   ];
   const faqJsonld = {
     '@context': 'https://schema.org', '@type': 'FAQPage',
@@ -313,7 +313,7 @@ ${SERVICES.map(serviceDetail).join('')}
         ...(id==='johan' ? { '@id': SITE.origin + '/#founder', sameAs:[SITE.linkedin, SITE.gravatar, SITE.orcid] } : {}) })) },
   };
   write('team.html', page(
-    { path:'team.html', title:'Team — Ionity Global', desc:'Meet the people behind Ionity Global (Pty) Ltd — solutionists across AI, IoT, engineering and operations in Centurion & Pretoria, South Africa. Download the business portfolio.', jsonld: [crumbLd('Team','team.html'), teamJsonld] },
+    { path:'team.html', title:'Team — Ionity Global', desc:'Meet the people behind Ionity Global (Pty) Ltd — solutionists across AI, IoT, engineering and operations in Roodepoort & Pretoria, South Africa. Download the business portfolio.', jsonld: [crumbLd('Team','team.html'), teamJsonld] },
     `
 <section class="hero" style="min-height:46svh" data-act="Team">
   <div class="inner"><span class="kicker" style="justify-content:center">Our people</span>
@@ -347,7 +347,7 @@ ${SERVICES.map(serviceDetail).join('')}
       <a class="btn btn-primary" href="assets/docs/ionity-global-portfolio-v7.pdf" target="_blank" rel="noopener" data-sfx="coin">Download portfolio · PDF ${ICON.arrow}</a>
       <a class="btn btn-ghost" href="contact.html">Start a project</a>
     </div>
-    <p class="note mt-2">PDF · Ionity Global Portfolio V7 · Centurion &amp; Pretoria, South Africa</p>
+    <p class="note mt-2">PDF · Ionity Global Portfolio V7 · Roodepoort &amp; Pretoria, South Africa</p>
   </div>
 </section>
 `));

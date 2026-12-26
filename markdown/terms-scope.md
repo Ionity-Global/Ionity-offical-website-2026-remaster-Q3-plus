@@ -1,8 +1,8 @@
-# Scope — Terms & Conditions
+﻿# Scope — Terms & Conditions
 
 > **Source:** https://www.ionity.co.za/terms-scope/  
 > **Summary:** Terms & Conditions for Scope — Forensic Software Analysis by Ionity Global (Pty) Ltd: authorised use, Scope Drive, privacy and POPIA, third-party software, desktop client and liability.  
-> **Publisher:** Ionity Global (Pty) Ltd · Centurion, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
+> **Publisher:** Ionity Global (Pty) Ltd · Roodepoort, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
 > **Last updated:** 2026-12-24 · Policy 986 AED
 
 Scope · Legal
@@ -141,7 +141,7 @@ To the maximum extent permitted by law, Ionity is not liable for indirect, incid
 ## 16. Contact
 
 **Ionity Global (Pty) Ltd / Ionity (Pty) Ltd**
-Centurion, Gauteng, South Africa
+Roodepoort, Gauteng, South Africa
 Email: [ai@ionity.today](mailto:ai@ionity.today) · Web: [www.ionity.co.za](https://www.ionity.co.za/) · Service: [scope.ionity.co.za](https://scope.ionity.co.za/)
 
 These Terms were last updated on 22 December 2026. © 2018–2026 Antwerp Designs | Ionity (Pty) Ltd — All Rights Reserved — TM · Policy 986 AED · Licence AED 900.

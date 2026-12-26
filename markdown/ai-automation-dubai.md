@@ -2,7 +2,7 @@
 
 > **Source:** https://ionity.co.za/ai-automation-dubai/  
 > **Summary:** Ionity Global builds Native-AI automation for Dubai and Gulf businesses: custom MCP servers, AI agents, WhatsApp onboarding with KYC/OCR, RAG assistants, ERP integrations — delivered remotely.  
-> **Publisher:** Ionity Global (Pty) Ltd · Centurion, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
+> **Publisher:** Ionity Global (Pty) Ltd · Roodepoort, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
 > **Last updated:** 2026-12-24 · Policy 986 AED
 
 Native-AI · MCP · Dubai, UAE &amp; the Gulf

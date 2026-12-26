@@ -1,8 +1,8 @@
-# AI Company in Sandton
+﻿# AI Company in Sandton
 
 > **Source:** https://ionity.co.za/ai-sandton/  
 > **Summary:** AI company serving Sandton: AI automation, WhatsApp AI agents, custom MCP servers, POPIA-compliant local LLMs and custom software built by Ionity Global.  
-> **Publisher:** Ionity Global (Pty) Ltd · Centurion, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
+> **Publisher:** Ionity Global (Pty) Ltd · Roodepoort, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
 > **Last updated:** 2026-12-24 · Policy 986 AED
 
 AI Company · Sandton
@@ -23,7 +23,7 @@ Ionity Global is a South African AI and software engineering company serving San
 
 Sandton firms face enterprise expectations: POPIA and board governance, serious security and measurable results. We deliver AI agents on zero-trust MCP foundations, local or in-region LLMs and documented before/after evidence.
 
-We are headquartered in Centurion, Gauteng (GMT+2) and deliver remotely across South Africa and abroad. Explore the [service catalogue](https://ionity.co.za/services/), the [AI automation offer](https://ionity.co.za/ai-automation-south-africa/) or get a [free AEO visibility score](https://ionity.co.za/aeo-visibility/).
+We are headquartered in Roodepoort, Gauteng (GMT+2) and deliver remotely across South Africa and abroad. Explore the [service catalogue](https://ionity.co.za/services/), the [AI automation offer](https://ionity.co.za/ai-automation-south-africa/) or get a [free AEO visibility score](https://ionity.co.za/aeo-visibility/).
 
 ## Frequently Asked Buyer Questions
 

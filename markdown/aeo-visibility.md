@@ -1,8 +1,8 @@
-# Be the answer — in Google, ChatGPT and AI Mode
+﻿# Be the answer — in Google, ChatGPT and AI Mode
 
 > **Source:** https://ionity.co.za/aeo-visibility/  
 > **Summary:** We make your business readable and citable by Google, Bing, ChatGPT, Perplexity and Google AI Mode — zero risk to your website. Free AEO score.  
-> **Publisher:** Ionity Global (Pty) Ltd · Centurion, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
+> **Publisher:** Ionity Global (Pty) Ltd · Roodepoort, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
 > **Last updated:** 2026-12-24 · Policy 986 AED
 
 AEO Visibility Engine · South Africa & Global

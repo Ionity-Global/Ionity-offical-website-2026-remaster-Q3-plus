@@ -1,13 +1,13 @@
-# POPIA-Native AI, Grid-Resilient Edge Hardware & WhatsApp Client Onboarding Built in Centurion
+﻿# POPIA-Native AI, Grid-Resilient Edge Hardware & WhatsApp Client Onboarding Built in Roodepoort
 
 > **Source:** https://ionity.co.za/regions/south-africa-africa/  
-> **Summary:** Headquartered in Centurion (0157), Gauteng: POPIA Section 72 Johannesburg cloud residency, WhatsApp FICA/CIPC/ECTA AI onboarding, and LiFePO4 grid-resilient AIoT hardware.  
-> **Publisher:** Ionity Global (Pty) Ltd · Centurion, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
+> **Summary:** Headquartered in Roodepoort (1724), Gauteng: POPIA Section 72 Johannesburg cloud residency, WhatsApp FICA/CIPC/ECTA AI onboarding, and LiFePO4 grid-resilient AIoT hardware.  
+> **Publisher:** Ionity Global (Pty) Ltd · Roodepoort, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
 > **Last updated:** 2026-12-24 · Policy 986 AED
 
-Centurion, Gauteng (0157) · South Africa & Pan-African Enterprise Hub
+Roodepoort, Gauteng (1724) · South Africa & Pan-African Enterprise Hub
 
-Headquartered in **Centurion, Gauteng, 0157, South Africa** (`+27 64 699 9877` · `ai@ionity.today`), **Ionity Global (Pty) Ltd** (grown from Antwerp Designs, est. 2018) engineers sovereign `africa-south1` (Johannesburg) AI platforms, **POPIA Section 72 & ECTA Act 25 of 2002** compliant WhatsApp FICA/CIPC/SARS client onboarding, and **LiFePO4 solar/battery-resilient industrial IoT telemetry** across South Africa and SADC corridors.
+Headquartered in **Roodepoort, Gauteng, 1724, South Africa** (`+27 64 699 9877` · `ai@ionity.today`), **Ionity Global (Pty) Ltd** (grown from Antwerp Designs, est. 2018) engineers sovereign `africa-south1` (Johannesburg) AI platforms, **POPIA Section 72 & ECTA Act 25 of 2002** compliant WhatsApp FICA/CIPC/SARS client onboarding, and **LiFePO4 solar/battery-resilient industrial IoT telemetry** across South Africa and SADC corridors.
 
 ## South African & Pan-African Sovereign Engineering
 
@@ -29,7 +29,7 @@ Global Hubs & Architecture Spokes
 [United States & Industrial AIoT →](https://ionity.co.za/regions/united-states/)
 [South Africa & Africa →](https://ionity.co.za/regions/south-africa-africa/)
 [AI Pretoria →](https://ionity.co.za/ai-pretoria/)
-[AI Centurion →](https://ionity.co.za/ai-centurion/)
+[AI Roodepoort →](https://ionity.co.za/ai-centurion/)
 [AI Johannesburg →](https://ionity.co.za/ai-johannesburg/)
 [AI South Africa →](https://ionity.co.za/ai-south-africa/)
 [Software Comparison Matrix →](https://ionity.co.za/software/comparisons/)

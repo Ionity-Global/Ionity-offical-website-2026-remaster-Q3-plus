@@ -1,4 +1,4 @@
-#!/usr/bin/env node
+﻿#!/usr/bin/env node
 /**
  * Ionity Global — keyword-gap & localisation spoke generator (Dec 2026).
  * Generates: /ai-automation-south-africa/, /ai-seo-agency-south-africa/,
@@ -123,7 +123,7 @@ function emit(rel, title, desc, lang, ogType, graph, content, altLinks) {
   const rel = 'ai-automation-south-africa', url = `${ORIGIN}/${rel}/`;
   const title = 'AI Automation Company South Africa | Ionity Global';
   const desc = 'AI automation agency in South Africa: WhatsApp AI agents, KYC document capture, ERP/CRM integrations and AI reporting built by Ionity Global.';
-  const answer = 'Ionity Global is an AI automation company in Centurion, South Africa. We design and build production automation — WhatsApp AI agents, document and KYC onboarding, ERP/CRM integrations, AI reporting and autonomous back-office workflows — for South African and international businesses.';
+  const answer = 'Ionity Global is an AI automation company in Roodepoort, South Africa. We design and build production automation — WhatsApp AI agents, document and KYC onboarding, ERP/CRM integrations, AI reporting and autonomous back-office workflows — for South African and international businesses.';
   const faqs = [
     { q: 'What can an AI automation agency automate for a South African business?', a: 'Typical projects include WhatsApp client onboarding and support agents, invoice and document processing with private OCR, CRM and ERP data sync, automated executive reporting and alerts, quote generators and internal knowledge assistants grounded in company documents.' },
     { q: 'How much does AI automation cost in South Africa?', a: 'Ionity Global scopes every project in writing after a short discovery. Smaller workflow automations start as fixed-scope builds; larger agent platforms are quoted per phase. We also deliver a free AEO visibility score and paid AI advisory sessions for teams that are still deciding.' },
@@ -163,7 +163,7 @@ function emit(rel, title, desc, lang, ogType, graph, content, altLinks) {
       <li><strong>Launch &amp; improve:</strong> monitor, tune and add the next workflow once the first is paying for itself.</li>
     </ol>
     <h2>Why Ionity Global</h2>
-    <p>Ionity Global (Pty) Ltd is headquartered in Centurion, Gauteng and works across South Africa, the UK, Europe and the United States. We are engineers first: custom software, MCP servers, RAG and edge AIoT are built in-house — not resold SaaS. Every solution is designed to be machine-readable, auditable and measurable. Explore our <a href="/services/">services</a> or the <a href="/ai-seo-agency-south-africa/">AI SEO agency</a> offer.</p>`;
+    <p>Ionity Global (Pty) Ltd is headquartered in Roodepoort, Gauteng and works across South Africa, the UK, Europe and the United States. We are engineers first: custom software, MCP servers, RAG and edge AIoT are built in-house — not resold SaaS. Every solution is designed to be machine-readable, auditable and measurable. Explore our <a href="/services/">services</a> or the <a href="/ai-seo-agency-south-africa/">AI SEO agency</a> offer.</p>`;
   emit(rel, title, desc, 'en-ZA', 'website', graph, main({ kicker: 'AI Automation · South Africa & Global', h1: 'AI Automation Company in <span class="grad-text">South Africa</span>', answer, sectionsHtml: sections, faqs, ctaHtml: CTA_EN, related }), [{ lang: 'en', href: url }, { lang: 'x-default', href: url }]);
 }
 
@@ -172,7 +172,7 @@ function emit(rel, title, desc, lang, ogType, graph, content, altLinks) {
   const rel = 'ai-seo-agency-south-africa', url = `${ORIGIN}/${rel}/`;
   const title = 'AI SEO Agency South Africa — Google & ChatGPT | Ionity';
   const desc = 'AI SEO and AEO agency in South Africa. Rank on Google and get cited by ChatGPT, Perplexity, Copilot and Google AI Mode — zero-mutation delivery.';
-  const answer = 'Ionity Global is an AI SEO agency in Centurion, South Africa. We make businesses visible in both classic Google search and AI answer engines — ChatGPT, Perplexity, Copilot and Google AI Mode — using zero-mutation answer pages, connected schema, llms.txt and agent-discovery files.';
+  const answer = 'Ionity Global is an AI SEO agency in Roodepoort, South Africa. We make businesses visible in both classic Google search and AI answer engines — ChatGPT, Perplexity, Copilot and Google AI Mode — using zero-mutation answer pages, connected schema, llms.txt and agent-discovery files.';
   const faqs = [
     { q: 'What is an AI SEO agency?', a: 'An AI SEO agency combines classic technical SEO with Answer Engine Optimization (AEO) and Generative Engine Optimization (GEO): structured entity data, llms.txt, answer-first pages, indexing automation and AI visibility tracking so a business is found in Google and cited by AI assistants.' },
     { q: 'How is AI SEO different from traditional SEO?', a: 'Traditional SEO competes for positions in search results. AI SEO also makes your facts machine-readable so assistants such as ChatGPT, Perplexity and Google AI Mode can quote your business accurately in direct answers.' },
@@ -212,7 +212,7 @@ function emit(rel, title, desc, lang, ogType, graph, content, altLinks) {
   emit(rel, title, desc, 'en-ZA', 'website', graph, main({ kicker: 'AI SEO · AEO · GEO · South Africa', h1: 'AI SEO Agency in <span class="grad-text">South Africa</span>', answer, sectionsHtml: sections, faqs, ctaHtml: CTA_EN, related }), [{ lang: 'en', href: url }, { lang: 'x-default', href: url }]);
 }
 
-/* ============================================================ 3 & 4. Software development Pretoria / Centurion ============================================================ */
+/* ============================================================ 3 & 4. Software development Pretoria / Roodepoort ============================================================ */
 function softwareCity({ rel, city, regionLine, extra }) {
   const url = `${ORIGIN}/${rel}/`;
   const title = `Software Development Company ${city} | Ionity Global`;
@@ -221,7 +221,7 @@ function softwareCity({ rel, city, regionLine, extra }) {
   const faqs = [
     { q: `What does a software development company in ${city} do?`, a: `A software development company in ${city} designs, builds and maintains custom software for local and international businesses — web applications, APIs, integrations, automation and mobile-friendly portals. Ionity Global specialises in AI-native systems, so automation and intelligence are part of the first build rather than an add-on.` },
     { q: `How much does custom software cost in ${city}?`, a: `Every project is scoped in writing. Small workflow automations or websites are quoted at a fixed price; larger platforms are delivered in phases with milestones. Contact Ionity Global for a free 30-minute discovery call.` },
-    { q: 'Do you work with clients outside South Africa?', a: 'Yes. Ionity Global is based in Centurion, Gauteng (GMT+2) and delivers for clients across South Africa, Africa, the UK, Europe and the United States.' }
+    { q: 'Do you work with clients outside South Africa?', a: 'Yes. Ionity Global is based in Roodepoort, Gauteng (GMT+2) and delivers for clients across South Africa, Africa, the UK, Europe and the United States.' }
   ];
   const related = [
     { href: '/services/custom-b2b-software-cloud/', label: 'Custom B2B Software & Cloud ↗' },
@@ -247,13 +247,13 @@ function softwareCity({ rel, city, regionLine, extra }) {
         <tr><td><strong>Edge &amp; IoT</strong></td><td>ESP32-S3 sensing, mmWave/Wi-Fi CSI, PCB design and industrial monitoring</td></tr>
       </tbody>
     </table>
-    <h2>Why a Centurion-built team works for ${city}</h2>
-    <p>${city === 'Pretoria' ? 'Ionity Global is minutes from Pretoria in neighbouring Centurion — same Gauteng time zone, same-day meetings when needed, and a single team that covers engineering disciplines from software to embedded hardware.' : 'Ionity Global is headquartered in Centurion, Gauteng. We combine software engineering, AI, cloud and embedded hardware under one roof, so complicated projects do not get split across five suppliers.'} Every engagement includes written scope, milestone delivery and source-code hand-over on completion.</p>
+    <h2>Why a Roodepoort-built team works for ${city}</h2>
+    <p>${city === 'Pretoria' ? 'Ionity Global is minutes from Pretoria in neighbouring Roodepoort — same Gauteng time zone, same-day meetings when needed, and a single team that covers engineering disciplines from software to embedded hardware.' : 'Ionity Global is headquartered in Roodepoort, Gauteng. We combine software engineering, AI, cloud and embedded hardware under one roof, so complicated projects do not get split across five suppliers.'} Every engagement includes written scope, milestone delivery and source-code hand-over on completion.</p>
     <p>See our <a href="/services/">full service catalogue</a>, our <a href="/ai-automation-south-africa/">AI automation offer</a>, or run a free visibility check at <a href="${SEO}/aeo-visibility/">SEOPilot</a>.</p>`;
   emit(rel, title, desc, 'en-ZA', 'website', graph, main({ kicker: `Software Development · ${city}`, h1: `Software Development Company in <span class="grad-text">${city}</span>`, answer, sectionsHtml: sections, faqs, ctaHtml: CTA_EN, related }), [{ lang: 'en', href: url }, { lang: 'x-default', href: url }]);
 }
-softwareCity({ rel: 'software-development-pretoria', city: 'Pretoria', regionLine: 'in Centurion, Gauteng — minutes from Pretoria and Tshwane', extra: ' — serving Pretoria, Menlyn, Hatfield and Tshwane' });
-softwareCity({ rel: 'software-development-centurion', city: 'Centurion', regionLine: 'headquartered in Centurion, Gauteng (0157)', extra: ', including Highveld Technopark, Irene and Gauteng' });
+softwareCity({ rel: 'software-development-pretoria', city: 'Pretoria', regionLine: 'in Roodepoort, Gauteng — minutes from Pretoria and Tshwane', extra: ' — serving Pretoria, Menlyn, Hatfield and Tshwane' });
+softwareCity({ rel: 'software-development-centurion', city: 'Roodepoort', regionLine: 'headquartered in Roodepoort, Gauteng (1724)', extra: ', including Highveld Technopark, Irene and Gauteng' });
 
 /* ============================================================ 5. AI Agents South Africa ============================================================ */
 {
@@ -308,7 +308,7 @@ softwareCity({ rel: 'software-development-centurion', city: 'Centurion', regionL
   const rel = 'ai-consultant-south-africa', url = `${ORIGIN}/${rel}/`;
   const title = 'AI Consultant South Africa — AI Strategy & Delivery | Ionity';
   const desc = 'Independent AI consultant in South Africa: AI strategy, POPIA-compliant architecture, vendor-neutral model selection and implementation roadmaps.';
-  const answer = 'Ionity Global provides AI consulting in South Africa: vendor-neutral AI strategy, feasibility assessments, POPIA-compliant architecture and implementation roadmaps — plus the engineering team to build the recommended solution. Based in Centurion, Gauteng, working with clients across South Africa and abroad.';
+  const answer = 'Ionity Global provides AI consulting in South Africa: vendor-neutral AI strategy, feasibility assessments, POPIA-compliant architecture and implementation roadmaps — plus the engineering team to build the recommended solution. Based in Roodepoort, Gauteng, working with clients across South Africa and abroad.';
   const faqs = [
     { q: 'What does an AI consultant do?', a: 'An AI consultant helps leadership decide where AI creates real value, which use cases are feasible with the data and systems available, what the risks and compliance obligations are, and how to implement the chosen solution — either by guiding an internal team or delivering it.' },
     { q: 'How much does an AI consultant cost in South Africa?', a: 'Ionity Global scopes advisory work as a fixed-price assessment or workshop followed by optional implementation phases. Contact us with your goal and we will send a written scope; initial discovery calls are free.' },
@@ -482,7 +482,7 @@ softwareCity({ rel: 'software-development-centurion', city: 'Centurion', regionL
     </ol>
     <h2>The same sprint on our SaaS host</h2>
     <p>On <a href="${SEO}/">seo.ionity.co.za</a> we fixed a classic single-page-app trap: <code>robots.txt</code>, <code>sitemap.xml</code>, <code>llms.txt</code> and <code>/.well-known/agent-card.json</code> were all returning the HTML page with HTTP 200. We added real static files, rebuilt the head with a connected schema graph, published 22 answer pages plus the OAuth POC app, and raised the public score from effectively zero to <strong>97/100</strong>.</p>
-    <p><strong>Operator:</strong> Ionity Global (Pty) Ltd, Centurion. <strong>Tools:</strong> Ionity AEO audit CLI, zero-mutation generators, SEOPilot with AEDi. <strong>Want the same?</strong> Start with a <a href="${SEO}/tools/aeo-score-checker/">free AEO score</a> or <a href="/contact.html">talk to Ionity</a>.</p>`;
+    <p><strong>Operator:</strong> Ionity Global (Pty) Ltd, Roodepoort. <strong>Tools:</strong> Ionity AEO audit CLI, zero-mutation generators, SEOPilot with AEDi. <strong>Want the same?</strong> Start with a <a href="${SEO}/tools/aeo-score-checker/">free AEO score</a> or <a href="/contact.html">talk to Ionity</a>.</p>`;
   emit(rel, title, desc, 'en-ZA', 'article', graph, main({ kicker: 'Case Study · Own Platform Sprint', h1: 'Case Study: <span class="grad-text">ionity.co.za AEO Sprint</span>', answer, sectionsHtml: sections, faqs, ctaHtml: CTA_EN, related }), [{ lang: 'en', href: url }, { lang: 'x-default', href: url }]);
 }
 
@@ -490,10 +490,10 @@ softwareCity({ rel: 'software-development-centurion', city: 'Centurion', regionL
 {
   const rel = 'af', url = `${ORIGIN}/${rel}/`;
   const title = 'Ionity Global — KI-outomatisering en KI-sigbaarheid | SA';
-  const desc = 'Ionity Global in Centurion: KI-agente, pasgemaakte sagteware, MCP-bediensers, POPIA-plaaslike LLM’s en AEO-sigbaarheid vir Google en ChatGPT.';
-  const answer = 'Ionity Global (Pty) Ltd is ’n Suid-Afrikaanse ingenieurstegnologiemaatskappy in Centurion, Gauteng. Ons bou KI-outomatisering, pasgemaakte sagteware, KI-agente en MCP-bediensers, en help besighede om sigbaar te wees in Google én in KI-antwoordmasjiene soos ChatGPT, Perplexity en Google AI Mode.';
+  const desc = 'Ionity Global in Roodepoort: KI-agente, pasgemaakte sagteware, MCP-bediensers, POPIA-plaaslike LLM’s en AEO-sigbaarheid vir Google en ChatGPT.';
+  const answer = 'Ionity Global (Pty) Ltd is ’n Suid-Afrikaanse ingenieurstegnologiemaatskappy in Roodepoort, Gauteng. Ons bou KI-outomatisering, pasgemaakte sagteware, KI-agente en MCP-bediensers, en help besighede om sigbaar te wees in Google én in KI-antwoordmasjiene soos ChatGPT, Perplexity en Google AI Mode.';
   const faqs = [
-    { q: 'Wat doen Ionity Global?', a: 'Ionity Global bou KI-outomatisering (soos WhatsApp-onboardingagente), pasgemaakte B2B-sagteware, KI-agente met MCP-bediensers, POPIA-vriendelike plaaslike LLM’s en randtoestel-hardeware. Ons hoofkantoor is in Centurion, Gauteng, en ons werk regoor Suid-Afrika en internasionaal.' },
+    { q: 'Wat doen Ionity Global?', a: 'Ionity Global bou KI-outomatisering (soos WhatsApp-onboardingagente), pasgemaakte B2B-sagteware, KI-agente met MCP-bediensers, POPIA-vriendelike plaaslike LLM’s en randtoestel-hardeware. Ons hoofkantoor is in Roodepoort, Gauteng, en ons werk regoor Suid-Afrika en internasionaal.' },
     { q: 'Wat is AEO-sigbaarheid?', a: 'AEO (Answer Engine Optimization) maak jou webwerf masjienleesbaar sodat KI-assistente soos ChatGPT en Google AI Mode jou besigheid akkuraat kan aanhaal, terwyl jy steeds op Google ranglys. Ons noem dit die AEO Visibility Engine.' },
     { q: 'Is Ionity Global dieselfde as IONITY GmbH (EV-laaiers)?', a: 'Nee. Ionity Global (Pty) Ltd is ’n onafhanklike Suid-Afrikaanse maatskappy en het geen band met die Europese EV-laainetwerk IONITY GmbH nie.' }
   ];
@@ -528,7 +528,7 @@ softwareCity({ rel: 'software-development-centurion', city: 'Centurion', regionL
     <p>Ons is ingenieurs eerste: sagteware, KI, wolk én ingebedde hardeware word in-huis gebou. Ons werk <strong>zero-mutation</strong> — bestaande blaaie en ontwerp bly ongeraak wanneer ons sigbaarheidsverbeterings doen. Data bly in Suid-Afrika waar nodig, en elke voorstel word skriftelik vasgelê.</p>
     <p>Lees meer oor ons <a href="/services.html">dienste</a>, of bespreek jou behoefte in Engels op die <a href="/aeo-visibility/">AEO Visibility Engine</a>-blad. Ons span help kliënte in Afrikaans en Engels.</p>`;
   const altLinks = [{ lang: 'af', href: url }, { lang: 'en', href: ORIGIN + '/' }, { lang: 'x-default', href: ORIGIN + '/' }];
-  emit(rel, title, desc, 'af-ZA', 'website', graph, main({ kicker: 'Ionity Global · Centurion, Suid-Afrika', h1: 'KI-outomatisering, sagteware en <span class="grad-text">KI-soeksigbaarheid</span>', answer, sectionsHtml: sections, faqs, ctaHtml: CTA_AF, related, faqTitle: 'Algemene vrae', relatedTitle: 'Verwante blaaie' }), altLinks);
+  emit(rel, title, desc, 'af-ZA', 'website', graph, main({ kicker: 'Ionity Global · Roodepoort, Suid-Afrika', h1: 'KI-outomatisering, sagteware en <span class="grad-text">KI-soeksigbaarheid</span>', answer, sectionsHtml: sections, faqs, ctaHtml: CTA_AF, related, faqTitle: 'Algemene vrae', relatedTitle: 'Verwante blaaie' }), altLinks);
 }
 {
   const rel = 'af/aeo-sigbaarheid', url = `${ORIGIN}/${rel}/`;

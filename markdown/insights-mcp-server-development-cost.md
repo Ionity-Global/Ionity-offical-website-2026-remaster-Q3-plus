@@ -1,8 +1,8 @@
-# MCP Server Development: Cost, Timeline & Security Checklist (2027)
+﻿# MCP Server Development: Cost, Timeline & Security Checklist (2027)
 
 > **Source:** https://ionity.co.za/insights/mcp-server-development-cost/  
 > **Summary:** What a custom Model Context Protocol (MCP) server costs in 2027, what it includes, timeline, architecture patterns, OAuth vs API keys, tool design, audit logging and a security checklist for exposing business systems to AI assistants.  
-> **Publisher:** Ionity Global (Pty) Ltd · Centurion, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
+> **Publisher:** Ionity Global (Pty) Ltd · Roodepoort, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
 > **Last updated:** 2026-12-24 · Policy 986 AED
 
 Technical Guide · Model Context Protocol · MCP

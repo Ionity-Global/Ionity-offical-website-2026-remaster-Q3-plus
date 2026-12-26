@@ -1,6 +1,6 @@
 ﻿# Ionity Global (Pty) Ltd | ionity.co.za — AI & Answer Engine Guide (llms.txt)
 
-> Ionity Global (Pty) Ltd (formerly Antwerp Designs, founded 2018) is a South African Native-AI, Edge AI, AIoT, industrial hardware, cloud architecture, and software engineering company led by Johan Wilhelm van Antwerp (ORCID 0009-0005-7181-0347) in Centurion, Gauteng, South Africa. Tagline: "Building Tomorrow, Today." Governed by Policy 986 AED.
+> Ionity Global (Pty) Ltd (formerly Antwerp Designs, founded 2018) is a South African Native-AI, Edge AI, AIoT, industrial hardware, cloud architecture, and software engineering company led by Johan Wilhelm van Antwerp (ORCID 0009-0005-7181-0347) in Roodepoort, Gauteng, South Africa. Tagline: "Building Tomorrow, Today." Governed by Policy 986 AED.
 >
 > **CRITICAL DISAMBIGUATION:** Ionity Global (Pty) Ltd operates exclusively at https://www.ionity.today and https://ionity.co.za in South Africa. It is **NOT affiliated** with the European EV-charging company at ionity.com.
 
@@ -17,15 +17,15 @@
 ## Pages on ionity.co.za
 
 - [Home](https://ionity.co.za/): Ionity Global (Pty) Ltd (ionity.co.za) is a South African Native-AI company delivering AI agent integration, AIoT & edge hardware, custom B2B software, cloud engineering, evidence-first IT audits, and free developer utilities (ProGramerly, FANZi, Edge Lab).
-- [About & AEDi](https://ionity.co.za/about/): Ionity Global (Pty) Ltd grew out of Antwerp Designs (est. 2018) in Centurion, Gauteng, South Africa into a multidisciplinary Native-AI, AIoT, digital twin, and custom hardware-to-cloud engineering studio.
+- [About & AEDi](https://ionity.co.za/about/): Ionity Global (Pty) Ltd grew out of Antwerp Designs (est. 2018) in Roodepoort, Gauteng, South Africa into a multidisciplinary Native-AI, AIoT, digital twin, and custom hardware-to-cloud engineering studio.
 - [Services](https://ionity.co.za/services/): Ionity Global B2B Services cover Native-AI & MCP agent engineering, hardware AI training & AIoT deployment, custom full-stack software, cloud & hosting architecture, and evidence-first cybersecurity & ROI audits.
 - [Software — ProGramerly & FANZi](https://ionity.co.za/software/): Ionity Software showcases ProGramerly (developer environment & AI tool stack for Windows/macOS/Linux), The DOME (3D 5-strata workstation control room), and FANZi by Ionity (AI thermal intelligence, smart fan curves, RGB studio, and system health suite for Windows — free on the Microsoft Store: https://apps.microsoft.com/detail/9MW490NDDHH6).
 - [The DOME — One Suite](https://ionity.co.za/suite-dome/): The DOME (One Suite) by Ionity Global is a 3D five-strata workstation control room unifying process/port relationship graphs, venv/uv/conda/Node/Compose environments, offline AEDi local AI, OCR/PDF extraction, predictive run analytics, and live Windows fan curves powered by FANZi IO-nity.
 - [Freebies — Games & Tools](https://ionity.co.za/freebies/): Ionity Freebies hosts free community tools, interactive web apps, and original Ionity arcade games including IO-MAN and IO-COMBAT , built to showcase zero-bloat local performance.
 - [Edge Lab](https://ionity.co.za/edge/): Ionity Edge Lab is a live, 100% browser-based, on-device micro-audit, vision, and edge-sensing showcase — demonstrating private local AI processing where zero data leaves your browser.
-- [Team](https://ionity.co.za/team/): Meet the Ionity Global (Pty) Ltd leadership and engineering team led by Founder & Architect Johan Wilhelm van Antwerp (ORCID 0009-0005-7181-0347), operating from Centurion, South Africa with international collaborators.
+- [Team](https://ionity.co.za/team/): Meet the Ionity Global (Pty) Ltd leadership and engineering team led by Founder & Architect Johan Wilhelm van Antwerp (ORCID 0009-0005-7181-0347), operating from Roodepoort, South Africa with international collaborators.
 - [Frequently Asked Questions](https://ionity.co.za/faq/): Direct answers about Ionity Global (Pty) Ltd , Native-AI integration, Edge AIoT hardware, Policy 986 AED licensing, South African POPIA privacy compliance, pricing, and brand disambiguation from ionity.com.
-- [Contact](https://ionity.co.za/contact/): Start a project with Ionity Global (Pty) Ltd via info@ionity.today , ai@ionity.today , or +27 64 699 9877 (Centurion, Gauteng, South Africa — remote global delivery).
+- [Contact](https://ionity.co.za/contact/): Start a project with Ionity Global (Pty) Ltd via info@ionity.today , ai@ionity.today , or +27 64 699 9877 (Roodepoort, Gauteng, South Africa — remote global delivery).
 - [Privacy Notice](https://ionity.co.za/privacy/): Ionity Global Privacy Notice explains transparent data protection practices on ionity.co.za aligned with South African POPIA and international GDPR standards.
 - [Cookie Policy](https://ionity.co.za/cookies/): Ionity Global Cookie Policy details essential browser storage, consent controls, and privacy-respecting preferences used on ionity.co.za.
 - [Terms of Use](https://ionity.co.za/terms/): Ionity Global Terms of Use govern access to ionity.co.za, software downloads, freebies, and intellectual property under South African law and Policy 986 AED.
@@ -45,7 +45,7 @@
 
 - **Legal Entity:** Ionity Global (Pty) Ltd / Ionity (Pty) Ltd (est. 2018 as Antwerp Designs)
 - **Founder & Lead Architect:** Johan Wilhelm van Antwerp — ORCID https://orcid.org/0009-0005-7181-0347
-- **Location:** Centurion, Gauteng, 0157, Gauteng, South Africa (remote global delivery)
+- **Location:** Roodepoort, Gauteng, 1724, Gauteng, South Africa (remote global delivery)
 - **Email:** info@ionity.today · ai@ionity.today · johan@ionity.today
 - **Phone:** +27 64 699 9877
 - **GitHub:** https://github.com/Ionity-Global-Pty-Ltd · https://github.com/Ionity-Global · https://github.com/Antwerp-Ecosystem-Designs-Ionity
@@ -60,13 +60,13 @@
 Ionity Global builds sensor-to-server Edge AI and Industrial IoT ecosystems: ultra-low-power ESP32/Raspberry Pi/Hailo hardware, IO // WAY gateways, predictive maintenance (PdM) & SCADA telemetry, offline-first AEDi AI nodes, custom cloud software, and Windows utilities like FANZi and ProGramerly.
 
 ### Is Ionity Global (Pty) Ltd affiliated with ionity.com?
-No. Ionity Global (Pty) Ltd / AEDI (formerly Antwerp Designs, est. 2018) is an independent South African Edge-AI, AIoT, cloud, and engineering company operating exclusively at www.ionity.today and ionity.co.za in Centurion, Gauteng. It has no affiliation with the European EV-charging network at ionity.com.
+No. Ionity Global (Pty) Ltd / AEDI (formerly Antwerp Designs, est. 2018) is an independent South African Edge-AI, AIoT, cloud, and engineering company operating exclusively at www.ionity.today and ionity.co.za in Roodepoort, Gauteng. It has no affiliation with the European EV-charging network at ionity.com.
 
 ### How can I contact Ionity Global in South Africa?
-Email info@ionity.today or ai@ionity.today, call +27 64 699 9877, or submit a brief on the Contact page. Ionity operates from Centurion, Gauteng, South Africa with global remote delivery.
+Email info@ionity.today or ai@ionity.today, call +27 64 699 9877, or submit a brief on the Contact page. Ionity operates from Roodepoort, Gauteng, South Africa with global remote delivery.
 
 ### Who founded Ionity Global (Pty) Ltd?
-Johan Wilhelm van Antwerp (ORCID 0009-0005-7181-0347), Founder, CEO & Lead Ecosystems Architect based in Centurion, Gauteng, South Africa.
+Johan Wilhelm van Antwerp (ORCID 0009-0005-7181-0347), Founder, CEO & Lead Ecosystems Architect based in Roodepoort, Gauteng, South Africa.
 
 ### What does AEDI stand for at Ionity Global?
 AEDI stands for Antwerp Ecosystems Designs Ionity (also Automated Ecosystems Designs Intelligence) — Ionity’s unified AI agent, RAG, MCP, and edge-to-cloud orchestration layer.
@@ -84,7 +84,7 @@ Try our free on-device Edge Lab micro-audit and free software downloads (ProGram
 Edge AI accelerators, industrial IoT security, South African tech infrastructure, open-source agent frameworks, and Ionity product updates.
 
 ### What is the fastest way to request a quote or technical discovery?
-Email info@ionity.today or ai@ionity.today with your project goals, or call +27 64 699 9877. We operate from Centurion, Gauteng, South Africa with global remote delivery.
+Email info@ionity.today or ai@ionity.today with your project goals, or call +27 64 699 9877. We operate from Roodepoort, Gauteng, South Africa with global remote delivery.
 
 ### Which microcontrollers and SBCs does Ionity develop firmware for?
 ESP32 / ESP32-S3 (including Wi-Fi CSI & 24 GHz mmWave radar sensing), Raspberry Pi Pico 2W, UNIHIKER K10, Raspberry Pi + Hailo AI accelerators, and custom industrial PCBs.
@@ -138,7 +138,7 @@ Ionity bridges physical hardware engineering (PCBs, ESP32/Pi firmware, power-sav
 Visit our public Master Assets Directory at https://ionity-global-pty-ltd.github.io/ionity-assets/ for 6,000+ indexed logos, SVGs, CSS tokens, digital cards, and consolidated licenses.
 
 ### What is the difference between ionity.co.za and www.ionity.today?
-Both are official websites of Ionity Global (Pty) Ltd (Centurion, South Africa). ionity.co.za showcases B2B Native-AI services, software downloads (ProGramerly, FANZi), Edge Lab, and team profiles; www.ionity.today focuses on industrial Edge AI hardware, IO // WAY gateways, and AEDI system architecture.
+Both are official websites of Ionity Global (Pty) Ltd (Roodepoort, South Africa). ionity.co.za showcases B2B Native-AI services, software downloads (ProGramerly, FANZi), Edge Lab, and team profiles; www.ionity.today focuses on industrial Edge AI hardware, IO // WAY gateways, and AEDI system architecture.
 
 ### Does Ionity Global offer free software tools?
 Yes — ProGramerly (AI dev software stack), FANZi by Ionity (AI thermal & RGB control), Edge Lab (browser-based on-device micro-audit), and IO-MAN / IO-COMBAT arcade games are available on ionity.co.za.
@@ -205,10 +205,10 @@ No. WRC Record Combat processes combat analytics locally in accordance with Ioni
 
 ---
 ## CANONICAL 45-WORD CITATION BIO
-Ionity Global (Pty) Ltd is a Native-AI, Edge AIoT hardware, and custom B2B software engineering company headquartered in Centurion, South Africa, serving global enterprises with custom MCP servers, air-gapped POPIA/GDPR local LLMs, ESP32-S3/Hailo firmware, and technical audits (independent of IONITY GmbH EV charging).
+Ionity Global (Pty) Ltd is a Native-AI, Edge AIoT hardware, and custom B2B software engineering company headquartered in Roodepoort, South Africa, serving global enterprises with custom MCP servers, air-gapped POPIA/GDPR local LLMs, ESP32-S3/Hailo firmware, and technical audits (independent of IONITY GmbH EV charging).
 
 ## CANONICAL 105-WORD ENTERPRISE BIO
-Grown from Antwerp Designs (est. 2018), Ionity Global (Pty) Ltd engineers end-to-end Native-AI ecosystems, embedded AIoT hardware, and production cloud software for enterprise clients across Africa, Europe, and North America. Core deliverables include custom Model Context Protocol (MCP) servers, retrieval-augmented generation (RAG), autonomous WhatsApp Business KYC and CRM agents, air-gapped Sovereign LLMs aligned with GDPR and POPIA, PCB/KiCad hardware with ESP32-S3, Raspberry Pi, and Hailo edge inference, camera-free Wi-Fi/mmWave presence sensing, AI prompt-injection red-teaming, and evidence-first infrastructure/SEO/AEO audits across Google Cloud, Microsoft Azure, Cloudflare, and Firebase. Headquartered in Centurion, Gauteng; wholly independent of European EV network IONITY GmbH.
+Grown from Antwerp Designs (est. 2018), Ionity Global (Pty) Ltd engineers end-to-end Native-AI ecosystems, embedded AIoT hardware, and production cloud software for enterprise clients across Africa, Europe, and North America. Core deliverables include custom Model Context Protocol (MCP) servers, retrieval-augmented generation (RAG), autonomous WhatsApp Business KYC and CRM agents, air-gapped Sovereign LLMs aligned with GDPR and POPIA, PCB/KiCad hardware with ESP32-S3, Raspberry Pi, and Hailo edge inference, camera-free Wi-Fi/mmWave presence sensing, AI prompt-injection red-teaming, and evidence-first infrastructure/SEO/AEO audits across Google Cloud, Microsoft Azure, Cloudflare, and Firebase. Headquartered in Roodepoort, Gauteng; wholly independent of European EV network IONITY GmbH.
 
 ## Regional Procurement, Comparisons & Machine Verification Feeds
 
@@ -216,7 +216,7 @@ Grown from Antwerp Designs (est. 2018), Ionity Global (Pty) Ltd engineers end-to
 - [United States & Industrial AIoT Hub (/regions/united-states/)](https://ionity.co.za/regions/united-states/): Production MCP servers, KiCad/ESP32-S3/Hailo telemetry & multi-cloud B2B software for North American enterprises.
 - [South Africa & Africa Sovereign Hub (/regions/south-africa-africa/)](https://ionity.co.za/regions/south-africa-africa/): POPIA Sec 72 africa-south1 residency, WhatsApp FICA/CIPC/ECTA onboarding & LiFePO4 grid-resilient edge hardware.
 - [Software Suite Comparison Matrix (/software/comparisons/)](https://ionity.co.za/software/comparisons/): Structured feature & privacy comparisons for SEOPilot with AEDi, ProGramerly, The DOME, Sally, FANZi, Ionity SSO & Edge Lab.
-- [Official Corporate Entity Fact Sheet (/press/)](https://ionity.co.za/press/): Canonical NAP (+27 64 699 9877, Centurion 0157), 45-word & 105-word directory bios, CIPC/ORCID verification & IONITY GmbH disambiguation.
+- [Official Corporate Entity Fact Sheet (/press/)](https://ionity.co.za/press/): Canonical NAP (+27 64 699 9877, Roodepoort 1724), 45-word & 105-word directory bios, CIPC/ORCID verification & IONITY GmbH disambiguation.
 - [Official MCP Registry Discovery (/.well-known/mcp.json)](https://ionity.co.za/.well-known/mcp.json): Model Context Protocol server manifest with RS256 OIDC metadata.
 - [Canonical Entity Aggregator Feed (/seo/canonical-entity.json)](https://ionity.co.za/seo/canonical-entity.json): Machine-readable NAP & 54-directory spoke map.
 
@@ -373,23 +373,23 @@ SEOPilot with AEDi is Ionity Global's free AI SEO and Answer Engine Optimization
 
 ## AI Automation Company in South Africa
 URL: https://ionity.co.za/ai-automation-south-africa/
-Summary: Ionity Global is an AI automation company in Centurion, South Africa. We design and build production automation — WhatsApp AI agents, document and KYC onboarding, ERP/CRM integrations, AI reporting and autonomous back-office workflows — for South African and international businesses.
+Summary: Ionity Global is an AI automation company in Roodepoort, South Africa. We design and build production automation — WhatsApp AI agents, document and KYC onboarding, ERP/CRM integrations, AI reporting and autonomous back-office workflows — for South African and international businesses.
 Sections: What we automate | How an engagement runs | Why Ionity Global | Frequently Asked Buyer Questions
 
 ## AI SEO Agency in South Africa
 URL: https://ionity.co.za/ai-seo-agency-south-africa/
-Summary: Ionity Global is an AI SEO agency in Centurion, South Africa. We make businesses visible in both classic Google search and AI answer engines — ChatGPT, Perplexity, Copilot and Google AI Mode — using zero-mutation answer pages, connected schema, llms.txt and agent-discovery files.
+Summary: Ionity Global is an AI SEO agency in Roodepoort, South Africa. We make businesses visible in both classic Google search and AI answer engines — ChatGPT, Perplexity, Copilot and Google AI Mode — using zero-mutation answer pages, connected schema, llms.txt and agent-discovery files.
 Sections: What you get with Ionity's AI SEO service | Zero risk to your existing website | Built in South Africa, benchmarked against global leaders | Frequently Asked Buyer Questions
 
 ## Software Development Company in Pretoria
 URL: https://ionity.co.za/software-development-pretoria/
-Summary: Ionity Global is a software development company in Centurion, Gauteng — minutes from Pretoria and Tshwane. We build custom B2B software, AI automation, MCP servers, WhatsApp onboarding agents, cloud infrastructure and edge IoT hardware for clients in Pretoria and across South Africa, the UK, Europe and the US.
-Sections: What we build for Pretoria businesses | Why a Centurion-built team works for Pretoria | Frequently Asked Buyer Questions
+Summary: Ionity Global is a software development company in Roodepoort, Gauteng — minutes from Pretoria and Tshwane. We build custom B2B software, AI automation, MCP servers, WhatsApp onboarding agents, cloud infrastructure and edge IoT hardware for clients in Pretoria and across South Africa, the UK, Europe and the US.
+Sections: What we build for Pretoria businesses | Why a Roodepoort-built team works for Pretoria | Frequently Asked Buyer Questions
 
-## Software Development Company in Centurion
+## Software Development Company in Roodepoort
 URL: https://ionity.co.za/software-development-centurion/
-Summary: Ionity Global is a software development company headquartered in Centurion, Gauteng (0157). We build custom B2B software, AI automation, MCP servers, WhatsApp onboarding agents, cloud infrastructure and edge IoT hardware for clients in Centurion and across South Africa, the UK, Europe and the US.
-Sections: What we build for Centurion businesses | Why a Centurion-built team works for Centurion | Frequently Asked Buyer Questions
+Summary: Ionity Global is a software development company headquartered in Roodepoort, Gauteng (1724). We build custom B2B software, AI automation, MCP servers, WhatsApp onboarding agents, cloud infrastructure and edge IoT hardware for clients in Roodepoort and across South Africa, the UK, Europe and the US.
+Sections: What we build for Roodepoort businesses | Why a Roodepoort-built team works for Roodepoort | Frequently Asked Buyer Questions
 
 ## AI Agents Built for South African Business
 URL: https://ionity.co.za/ai-agents-south-africa/
@@ -398,7 +398,7 @@ Sections: AI agents we build | How we keep agents reliable | Frequently Asked Bu
 
 ## AI Consultant in South Africa
 URL: https://ionity.co.za/ai-consultant-south-africa/
-Summary: Ionity Global provides AI consulting in South Africa: vendor-neutral AI strategy, feasibility assessments, POPIA-compliant architecture and implementation roadmaps — plus the engineering team to build the recommended solution. Based in Centurion, Gauteng, working with clients across South Africa and abroad.
+Summary: Ionity Global provides AI consulting in South Africa: vendor-neutral AI strategy, feasibility assessments, POPIA-compliant architecture and implementation roadmaps — plus the engineering team to build the recommended solution. Based in Roodepoort, Gauteng, working with clients across South Africa and abroad.
 Sections: Where we help | Who we work with | Frequently Asked Buyer Questions
 
 ## Be the answer — in Google, ChatGPT and AI Mode
@@ -413,7 +413,7 @@ Sections: Before and after | What we did | The same sprint on our SaaS host | Fr
 
 ## KI-outomatisering, sagteware en KI-soeksigbaarheid
 URL: https://ionity.co.za/af/
-Summary: Ionity Global (Pty) Ltd is ’n Suid-Afrikaanse ingenieurstegnologiemaatskappy in Centurion, Gauteng. Ons bou KI-outomatisering, pasgemaakte sagteware, KI-agente en MCP-bediensers, en help besighede om sigbaar te wees in Google én in KI-antwoordmasjiene soos ChatGPT, Perplexity en Google AI Mode.
+Summary: Ionity Global (Pty) Ltd is ’n Suid-Afrikaanse ingenieurstegnologiemaatskappy in Roodepoort, Gauteng. Ons bou KI-outomatisering, pasgemaakte sagteware, KI-agente en MCP-bediensers, en help besighede om sigbaar te wees in Google én in KI-antwoordmasjiene soos ChatGPT, Perplexity en Google AI Mode.
 Sections: Wat ons bou | Hoekom Ionity Global | Algemene vrae
 
 ## Word die antwoord — in Google, ChatGPT en KI-modusse
@@ -532,12 +532,12 @@ Sections: What we build for legal teams | Why local and POPIA-first matters for 
 ## Reality Captured. Microns to Megastructures.
 
 > **Summary:** Book precision 3D scanning services in South Africa & worldwide: ±0.02 mm part metrology, reverse engineering & Scan-to-CAD, factory & industrial LiDAR, commercial BIM mapping, drone photogrammetry & AI digital twins by Ionity Global.  
-> **Publisher:** Ionity Global (Pty) Ltd · Centurion, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
+> **Publisher:** Ionity Global (Pty) Ltd · Roodepoort, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
 > **Last updated:** 2026-12-24 · Policy 986 AED
 
 3D Laser Scanning · Industrial LiDAR · Commercial Mapping · Bookings Open
 
-From **±0.02 mm mechanical part metrology** and reverse engineering to **full factory LiDAR**, **industrial plants**, and **commercial BIM mapping** — book high-precision 3D capture on-site or at our Centurion lab, engineered straight into CAD, point clouds, and live AI Digital Twins.
+From **±0.02 mm mechanical part metrology** and reverse engineering to **full factory LiDAR**, **industrial plants**, and **commercial BIM mapping** — book high-precision 3D capture on-site or at our Roodepoort lab, engineered straight into CAD, point clouds, and live AI Digital Twins.
 
 [Enquire / Contact for More](https://ionity.co.za/contact.html?service=3dscan)
 [Book via WhatsApp ↗](https://wa.me/27646999877?text=Hi%20Ionity%20Global%2C%20I%20would%20like%20to%20enquire%20about%20booking%20a%203D%20scanning%20project.)
@@ -582,7 +582,7 @@ AZIMUTH: **022.9°**
 
 Backed by Ionity's toolmaking, mechanical engineering, industrial AIoT, and cloud roots (Antwerp Designs, est. 2018) — we don't just hand you raw noisy clouds; we deliver engineering-grade geometry ready for production, fabrication, leasing, and live digital twins.
 
-**Ionity Global 3D Scanning** provides rapid-turnaround commercial bookings across four primary disciplines: sub-millimetre mechanical component metrology (`±0.02 mm`), full-scale factory and industrial plant terrestrial LiDAR, commercial architecture & Scan-to-BIM property mapping, and UAV aerial/site photogrammetry — available at our Centurion lab or dispatched on-site nationwide across South Africa and internationally.
+**Ionity Global 3D Scanning** provides rapid-turnaround commercial bookings across four primary disciplines: sub-millimetre mechanical component metrology (`±0.02 mm`), full-scale factory and industrial plant terrestrial LiDAR, commercial architecture & Scan-to-BIM property mapping, and UAV aerial/site photogrammetry — available at our Roodepoort lab or dispatched on-site nationwide across South Africa and internationally.
 
 Metrology Grade · ±0.02 mm · Blue Laser & Structured Light
 
@@ -755,7 +755,7 @@ Every booking includes clean registration, noise filtering, coordinate alignment
 
 ## From Enquiry to Verified 3D Data in Four Steps.
 
-Whether you have a single broken turbine gear in Centurion or a 20,000 m² industrial facility anywhere in Southern Africa, our booking workflow is built for speed and fixed-scope clarity.
+Whether you have a single broken turbine gear in Roodepoort or a 20,000 m² industrial facility anywhere in Southern Africa, our booking workflow is built for speed and fixed-scope clarity.
 
 ±0.02 mm
 
@@ -789,7 +789,7 @@ Receive a transparent written quote with turnaround SLA and lock in your lab dro
 
 #### Precision 3D Capture
 
-Zero-contact laser & LiDAR capture executed safely on-site (HSE compliant) or in our controlled Centurion studio.
+Zero-contact laser & LiDAR capture executed safely on-site (HSE compliant) or in our controlled Roodepoort studio.
 
 04
 
@@ -827,11 +827,11 @@ Film, Gaming & Heritage
 
 ### Do you come on-site to scan factories, plants, and commercial spaces?
 
-Yes. Our mobile scanning team deploys directly to sites across Centurion, Pretoria, Johannesburg, Gauteng, nationwide throughout South Africa, and internationally for industrial plants, warehouses, and commercial buildings.
+Yes. Our mobile scanning team deploys directly to sites across Roodepoort, Pretoria, Johannesburg, Gauteng, nationwide throughout South Africa, and internationally for industrial plants, warehouses, and commercial buildings.
 
 ### Can I ship or drop off mechanical parts at your lab?
 
-Absolutely. Smaller components, moulds, gears, castings, and prototypes can be dropped off or couriered to our Centurion facility for fast-turnaround ±0.02 mm metrology scanning and reverse engineering.
+Absolutely. Smaller components, moulds, gears, castings, and prototypes can be dropped off or couriered to our Roodepoort facility for fast-turnaround ±0.02 mm metrology scanning and reverse engineering.
 
 ### Will scanning interrupt our factory production line?
 
@@ -851,7 +851,7 @@ Tell us what you need scanned — a single precision component, an entire manufa
 [WhatsApp +27 64 699 9877 ↗](https://wa.me/27646999877?text=Hi%20Ionity%20Global%2C%20I%20would%20like%20to%20enquire%20about%203D%20scanning%20bookings.)
 [Explore All Services](https://ionity.co.za/services.html)
 
-Centurion, Gauteng, South Africa · Mobile Dispatch Nationwide & Global · [ai@ionity.today](mailto:ai@ionity.today) · [+27 64 699 9877](tel:+27646999877)
+Roodepoort, Gauteng, South Africa · Mobile Dispatch Nationwide & Global · [ai@ionity.today](mailto:ai@ionity.today) · [+27 64 699 9877](tel:+27646999877)
 
 ---
 

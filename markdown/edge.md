@@ -1,8 +1,8 @@
-# The Edge Lab.
+﻿# The Edge Lab.
 
 > **Source:** https://ionity.co.za/edge/  
 > **Summary:** Run a real, on-device diagnostic of your hardware and network — measured entirely in your browser, nothing transmitted. A live taste of how Ionity audits infrastructure.  
-> **Publisher:** Ionity Global (Pty) Ltd · Centurion, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
+> **Publisher:** Ionity Global (Pty) Ltd · Roodepoort, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
 > **Last updated:** 2026-12-24 · Policy 986 AED
 
 100% on-device · no upload

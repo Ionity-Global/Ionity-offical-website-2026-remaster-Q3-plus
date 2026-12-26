@@ -1,8 +1,8 @@
-# ESP32-S3 Wi-Fi CSI & 24 GHz mmWave Presence Sensing
+﻿# ESP32-S3 Wi-Fi CSI & 24 GHz mmWave Presence Sensing
 
 > **Source:** https://ionity.co.za/wiki/esp32-s3-wifi-csi-mmwave-sensing/  
 > **Summary:** Camera-free presence sensing combines ESP32-S3 Wi-Fi Channel State Information (CSI) multipath analysis with 24 GHz mmWave radar to detect occupancy,…  
-> **Publisher:** Ionity Global (Pty) Ltd · Centurion, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
+> **Publisher:** Ionity Global (Pty) Ltd · Roodepoort, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
 > **Last updated:** 2026-12-24 · Policy 986 AED
 
 Engineering Glossary · DefinedTerm

@@ -1,8 +1,8 @@
-# WIPO IP & UNGM Hub
+﻿# WIPO IP & UNGM Hub
 
 > **Source:** https://ionity.co.za/wipo/  
 > **Summary:** WIPO global treaties, WIPO Lex national statutes, Frontier AI & IP policy, PATENTSCOPE, UDRP domain protection, and UNGM WIPO Individual Consultant procurement notices.  
-> **Publisher:** Ionity Global (Pty) Ltd · Centurion, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
+> **Publisher:** Ionity Global (Pty) Ltd · Roodepoort, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
 > **Last updated:** 2026-12-24 · Policy 986 AED
 
 WORLD INTELLECTUAL PROPERTY ORGANIZATION · IP & AI

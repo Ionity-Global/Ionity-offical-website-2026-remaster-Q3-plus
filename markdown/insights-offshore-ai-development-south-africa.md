@@ -1,8 +1,8 @@
-# Offshore AI Development from South Africa: Why Global Teams Choose It
+﻿# Offshore AI Development from South Africa: Why Global Teams Choose It
 
 > **Source:** https://ionity.co.za/insights/offshore-ai-development-south-africa/  
 > **Summary:** Why companies in the US, UK, Europe, Australia and the Gulf outsource AI, MCP and software development to South Africa: senior talent, favourable rates, 1–2 hour UK overlap, strong English, data-protection awareness and local cloud regions.  
-> **Publisher:** Ionity Global (Pty) Ltd · Centurion, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
+> **Publisher:** Ionity Global (Pty) Ltd · Roodepoort, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
 > **Last updated:** 2026-12-24 · Policy 986 AED
 
 Buyer Guide · Global teams · South Africa
@@ -30,7 +30,7 @@ South Africa’s Protection of Personal Information Act (POPIA) is broadly GDPR-
 
 ## Where Ionity Global fits
 
-Ionity Global (Pty) Ltd is a South African Native-AI and software engineering company in Centurion delivering MCP servers, AI agents, AIoT/edge systems, 3D scanning and AEO visibility to clients in South Africa, the UK, Europe, the Gulf, North America and Australia. We keep the model senior-only and fixed-scope, with optional on-site visits for discovery and 3D capture.
+Ionity Global (Pty) Ltd is a South African Native-AI and software engineering company in Roodepoort delivering MCP servers, AI agents, AIoT/edge systems, 3D scanning and AEO visibility to clients in South Africa, the UK, Europe, the Gulf, North America and Australia. We keep the model senior-only and fixed-scope, with optional on-site visits for discovery and 3D capture.
 
 ## Frequently Asked Buyer Questions
 

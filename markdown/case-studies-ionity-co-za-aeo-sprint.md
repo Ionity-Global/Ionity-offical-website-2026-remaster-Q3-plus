@@ -1,8 +1,8 @@
-# Case Study: ionity.co.za AEO Sprint
+﻿# Case Study: ionity.co.za AEO Sprint
 
 > **Source:** https://ionity.co.za/case-studies/ionity-co-za-aeo-sprint/  
 > **Summary:** How Ionity Global ran its AEO Visibility Sprint on ionity.co.za: hreflang repair, 21 new answer pages, connected schema and sitemap growth 51 to 75.  
-> **Publisher:** Ionity Global (Pty) Ltd · Centurion, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
+> **Publisher:** Ionity Global (Pty) Ltd · Roodepoort, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
 > **Last updated:** 2026-12-24 · Policy 986 AED
 
 Case Study · Own Platform Sprint
@@ -32,7 +32,7 @@ In December 2026 Ionity Global ran its own AEO Visibility Sprint on ionity.co.za
 
 On [seo.ionity.co.za](https://seo.ionity.co.za/) we fixed a classic single-page-app trap: `robots.txt`, `sitemap.xml`, `llms.txt` and `/.well-known/agent-card.json` were all returning the HTML page with HTTP 200. We added real static files, rebuilt the head with a connected schema graph, published 22 answer pages plus the OAuth POC app, and raised the public score from effectively zero to **97/100**.
 
-**Operator:** Ionity Global (Pty) Ltd, Centurion. **Tools:** Ionity AEO audit CLI, zero-mutation generators, SEOPilot with AEDi. **Want the same?** Start with a [free AEO score](https://seo.ionity.co.za/tools/aeo-score-checker/) or [talk to Ionity](https://ionity.co.za/contact.html).
+**Operator:** Ionity Global (Pty) Ltd, Roodepoort. **Tools:** Ionity AEO audit CLI, zero-mutation generators, SEOPilot with AEDi. **Want the same?** Start with a [free AEO score](https://seo.ionity.co.za/tools/aeo-score-checker/) or [talk to Ionity](https://ionity.co.za/contact.html).
 
 ## Frequently Asked Buyer Questions
 

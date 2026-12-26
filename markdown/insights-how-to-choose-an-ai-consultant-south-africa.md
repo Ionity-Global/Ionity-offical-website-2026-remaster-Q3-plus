@@ -1,8 +1,8 @@
-# How to choose an AI consultant in South Africa
+﻿# How to choose an AI consultant in South Africa
 
 > **Source:** https://ionity.co.za/insights/how-to-choose-an-ai-consultant-south-africa/  
 > **Summary:** Choose an AI consultant in South Africa by checking three things: vendor-neutral advice, proof of delivery (not just slides), and POPIA-aware…  
-> **Publisher:** Ionity Global (Pty) Ltd · Centurion, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
+> **Publisher:** Ionity Global (Pty) Ltd · Roodepoort, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
 > **Last updated:** 2026-12-24 · Policy 986 AED
 
 Insight · AI advisory
@@ -19,7 +19,7 @@ Choose an AI consultant in South Africa by checking three things: vendor-neutral
 
 ## Red flags
 
-Guaranteed accuracy claims, no data-residency answer, a demo that only works on scripted examples, and a proposal that ignores the systems your data lives in. Ionity Global runs [AI consulting](https://ionity.co.za/ai-consultant-south-africa/) from Centurion with POPIA-aware architecture and engineering delivery.
+Guaranteed accuracy claims, no data-residency answer, a demo that only works on scripted examples, and a proposal that ignores the systems your data lives in. Ionity Global runs [AI consulting](https://ionity.co.za/ai-consultant-south-africa/) from Roodepoort with POPIA-aware architecture and engineering delivery.
 
 ## Frequently Asked Buyer Questions
 

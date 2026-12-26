@@ -1,13 +1,13 @@
-# AI Pretoria — Practical Business AI Automation, Custom Software & Edge IoT
+﻿# AI Pretoria — Practical Business AI Automation, Custom Software & Edge IoT
 
 > **Source:** https://ionity.co.za/ai-pretoria/  
-> **Summary:** Looking for AI in Pretoria? Ionity Global (Centurion & Pretoria, Gauteng) builds practical business AI automation, 24/7 WhatsApp KYC chatbots, POPIA offline LLMs, custom B2B software & ESP32 IoT hardware.  
-> **Publisher:** Ionity Global (Pty) Ltd · Centurion, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
+> **Summary:** Looking for AI in Pretoria? Ionity Global (Roodepoort & Pretoria, Gauteng) builds practical business AI automation, 24/7 WhatsApp KYC chatbots, POPIA offline LLMs, custom B2B software & ESP32 IoT hardware.  
+> **Publisher:** Ionity Global (Pty) Ltd · Roodepoort, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
 > **Last updated:** 2026-12-24 · Policy 986 AED
 
-Pretoria · Centurion · Menlyn · Hatfield · Midrand · Tshwane
+Pretoria · Roodepoort · Menlyn · Hatfield · Midrand · Tshwane
 
-In **Pretoria and Tshwane**, **Ionity Global (Pty) Ltd** (headquartered in Centurion, 0157, Gauteng · `+27 64 699 9877` · `ai@ionity.today`) helps SMEs, professional practices, industrial plants, and enterprises automate customer enquiries, capture & verify leads 24/7 over WhatsApp, deploy **POPIA-compliant private AI models**, and build custom B2B cloud software and **ESP32-S3 / Hailo Edge IoT hardware**.
+In **Pretoria and Tshwane**, **Ionity Global (Pty) Ltd** (headquartered in Roodepoort, 1724, Gauteng · `+27 64 699 9877` · `ai@ionity.today`) helps SMEs, professional practices, industrial plants, and enterprises automate customer enquiries, capture & verify leads 24/7 over WhatsApp, deploy **POPIA-compliant private AI models**, and build custom B2B cloud software and **ESP32-S3 / Hailo Edge IoT hardware**.
 
 ## 4 Practical AI Pillars Delivered Across Pretoria & Gauteng
 
@@ -43,7 +43,7 @@ Grown from Antwerp Designs (est. 2018): custom KiCad PCBs, ESP32-S3 & Raspberry 
 
 Gauteng & South African Engineering Hubs
 
-[AI Centurion HQ (0157) →](https://ionity.co.za/ai-centurion/)
+[AI Roodepoort HQ (1724) →](https://ionity.co.za/ai-centurion/)
 [AI Johannesburg & Sandton →](https://ionity.co.za/ai-johannesburg/)
 [AI Company South Africa →](https://ionity.co.za/ai-south-africa/)
 [POPIA & Pan-African Hub →](https://ionity.co.za/regions/south-africa-africa/)

@@ -1,13 +1,13 @@
-# AI SEO Agency in South Africa
+﻿# AI SEO Agency in South Africa
 
 > **Source:** https://ionity.co.za/ai-seo-agency-south-africa/  
 > **Summary:** AI SEO and AEO agency in South Africa. Rank on Google and get cited by ChatGPT, Perplexity, Copilot and Google AI Mode — zero-mutation delivery.  
-> **Publisher:** Ionity Global (Pty) Ltd · Centurion, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
+> **Publisher:** Ionity Global (Pty) Ltd · Roodepoort, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
 > **Last updated:** 2026-12-24 · Policy 986 AED
 
 AI SEO · AEO · GEO · South Africa
 
-Ionity Global is an AI SEO agency in Centurion, South Africa. We make businesses visible in both classic Google search and AI answer engines — ChatGPT, Perplexity, Copilot and Google AI Mode — using zero-mutation answer pages, connected schema, llms.txt and agent-discovery files.
+Ionity Global is an AI SEO agency in Roodepoort, South Africa. We make businesses visible in both classic Google search and AI answer engines — ChatGPT, Perplexity, Copilot and Google AI Mode — using zero-mutation answer pages, connected schema, llms.txt and agent-discovery files.
 
 ## What you get with Ionity's AI SEO service
 

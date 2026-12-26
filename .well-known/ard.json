@@ -1,9 +1,9 @@
-{
+﻿{
   "ardVersion": "1.0",
   "issuer": "did:web:ionity.co.za",
   "organization": "Ionity Global (Pty) Ltd",
   "canonicalOrigin": "https://ionity.co.za",
-  "disambiguation": "Independent Native-AI, Edge AIoT & custom software company in Centurion, South Africa; unaffiliated with IONITY GmbH EV charging.",
+  "disambiguation": "Independent Native-AI, Edge AIoT & custom software company in Roodepoort, South Africa; unaffiliated with IONITY GmbH EV charging.",
   "updated": "2026-12-20",
   "resources": {
     "a2aAgentCard": "https://ionity.co.za/.well-known/agent-card.json",

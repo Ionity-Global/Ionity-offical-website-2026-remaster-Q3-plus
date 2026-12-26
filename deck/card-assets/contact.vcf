@@ -1,4 +1,4 @@
-BEGIN:VCARD
+﻿BEGIN:VCARD
 VERSION:3.0
 N:van Antwerp;Johan Wilhelm;;;
 FN:Johan Wilhelm van Antwerp
@@ -8,5 +8,5 @@ TEL;TYPE=CELL,VOICE:+27646999877
 EMAIL;TYPE=WORK:ai@ionity.today
 URL:https://www.ionity.co.za
 URL:https://ionity-global.github.io/ASSETS-IONITY-2026-/card/
-ADR;TYPE=WORK:;;;Centurion;Gauteng;0157;South Africa
+ADR;TYPE=WORK:;;;Roodepoort;Gauteng;1724;South Africa
 END:VCARD

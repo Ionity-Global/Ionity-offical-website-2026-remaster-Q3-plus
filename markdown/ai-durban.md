@@ -1,8 +1,8 @@
-# AI Company in Durban
+﻿# AI Company in Durban
 
 > **Source:** https://ionity.co.za/ai-durban/  
 > **Summary:** AI company serving Durban: AI automation, WhatsApp AI agents, custom MCP servers, POPIA-compliant local LLMs and custom software built by Ionity Global.  
-> **Publisher:** Ionity Global (Pty) Ltd · Centurion, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
+> **Publisher:** Ionity Global (Pty) Ltd · Roodepoort, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
 > **Last updated:** 2026-12-24 · Policy 986 AED
 
 AI Company · Durban
@@ -23,7 +23,7 @@ Ionity Global is a South African AI and software engineering company serving Dur
 
 Durban teams value fixed-scope work and clear communication: we scope in writing, deliver remotely from Gauteng and travel for workshops when a project needs it. Our AI automation and WhatsApp agents are already used by South African firms handling client onboarding daily.
 
-We are headquartered in Centurion, Gauteng (GMT+2) and deliver remotely across South Africa and abroad. Explore the [service catalogue](https://ionity.co.za/services/), the [AI automation offer](https://ionity.co.za/ai-automation-south-africa/) or get a [free AEO visibility score](https://ionity.co.za/aeo-visibility/).
+We are headquartered in Roodepoort, Gauteng (GMT+2) and deliver remotely across South Africa and abroad. Explore the [service catalogue](https://ionity.co.za/services/), the [AI automation offer](https://ionity.co.za/ai-automation-south-africa/) or get a [free AEO visibility score](https://ionity.co.za/aeo-visibility/).
 
 ## Frequently Asked Buyer Questions
 

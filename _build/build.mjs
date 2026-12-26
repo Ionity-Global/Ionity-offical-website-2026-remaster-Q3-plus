@@ -1,4 +1,4 @@
-/* ============================================================================
+﻿/* ============================================================================
    IONITY remaster — page generator. Emits pure static HTML into ../site
    Run:  node build/build.mjs
    ========================================================================== */
@@ -57,8 +57,8 @@ const indexJsonld = {
   disambiguatingDescription: 'Ionity Global (Pty) Ltd is a South African Native-AI, AIoT, Edge, cloud-hosting and audit/forensics company founded by Johan Wilhelm van Antwerp. It is a distinct, unrelated entity from the European electric-vehicle charging network IONITY GmbH (ionity.com).',
   foundingDate: '2018',
   telephone: SITE.phone,
-  address: { '@type': 'PostalAddress', addressLocality: 'Centurion', addressRegion: 'Gauteng', addressCountry: 'ZA' },
-  foundingLocation: { '@type': 'Place', name: 'Centurion, South Africa' },
+  address: { '@type': 'PostalAddress', addressLocality: 'Roodepoort', addressRegion: 'Gauteng', addressCountry: 'ZA' },
+  foundingLocation: { '@type': 'Place', name: 'Roodepoort, South Africa' },
   areaServed: [{ '@type': 'Country', name: 'South Africa' }, 'Worldwide'],
   contactPoint: [{ '@type': 'ContactPoint', contactType: 'sales', email: SITE.email, telephone: SITE.phoneHref, areaServed: 'Worldwide', availableLanguage: ['en', 'af'] }],
   founder: { '@type': 'Person', '@id': SITE.origin + '/#founder', name: SITE.founder,

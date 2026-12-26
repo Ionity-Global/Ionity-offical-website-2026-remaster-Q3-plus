@@ -1,8 +1,8 @@
-# ProGramerly. Your whole workstation, set up.
+﻿# ProGramerly. Your whole workstation, set up.
 
 > **Source:** https://ionity.co.za/software/  
-> **Summary:** Production AI software built in Centurion & Pretoria: Sally 24/7 WhatsApp FICA/ECTA onboarding, SEOPilot free AI SEO & Competitor Meta Injector, TaxPilot SARS AI, ProGramerly free coding IDE & FANZi IO-nity.  
-> **Publisher:** Ionity Global (Pty) Ltd · Centurion, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
+> **Summary:** Production AI software built in Roodepoort & Pretoria: Sally 24/7 WhatsApp FICA/ECTA onboarding, SEOPilot free AI SEO & Competitor Meta Injector, TaxPilot SARS AI, ProGramerly free coding IDE & FANZi IO-nity.  
+> **Publisher:** Ionity Global (Pty) Ltd · Roodepoort, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
 > **Last updated:** 2026-12-24 · Policy 986 AED
 
 Software · by Ionity
@@ -180,7 +180,7 @@ Key-View by Ionity Global — key-view.ionity.co.za
 
 ## Iam. The Bible, offline. With Scribe.
 
-A free Android Bible built in Centurion, South Africa. **46 translations in 24 languages**, notes on every verse, 29,000 cross-references, photo-to-verse, voice navigation and **Scribe** - an AI companion that runs entirely on your phone. No ads, no paywall, works without signal.
+A free Android Bible built in Roodepoort, South Africa. **46 translations in 24 languages**, notes on every verse, 29,000 cross-references, photo-to-verse, voice navigation and **Scribe** - an AI companion that runs entirely on your phone. No ads, no paywall, works without signal.
 
 Free · Google Play
 Android 8+

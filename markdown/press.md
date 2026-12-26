@@ -1,13 +1,13 @@
-# Ionity Global (Pty) Ltd — Canonical Entity Fact Sheet & Verification Hub
+﻿# Ionity Global (Pty) Ltd — Canonical Entity Fact Sheet & Verification Hub
 
 > **Source:** https://ionity.co.za/press/  
 > **Summary:** Canonical legal entity verification, E.164 contact data, 45-word and 105-word directory bios, cloud stack rationale, and IONITY GmbH disambiguation for Ionity Global (Pty) Ltd.  
-> **Publisher:** Ionity Global (Pty) Ltd · Centurion, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
+> **Publisher:** Ionity Global (Pty) Ltd · Roodepoort, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
 > **Last updated:** 2026-12-24 · Policy 986 AED
 
 Corporate Verification · Canonical NAP · Press & Directory Reference
 
-This page is the authoritative machine- and human-readable entity record for **Ionity Global (Pty) Ltd** (grown from Antwerp Designs, est. 2018), headquartered in **Centurion, Gauteng, 0157, South Africa** (`+27 64 699 9877` · `ai@ionity.today` · `https://ionity.co.za/`) — published to anchor B2B procurement portals, Knowledge Graphs, and AI retrieval engines.
+This page is the authoritative machine- and human-readable entity record for **Ionity Global (Pty) Ltd** (grown from Antwerp Designs, est. 2018), headquartered in **Roodepoort, Gauteng, 1724, South Africa** (`+27 64 699 9877` · `ai@ionity.today` · `https://ionity.co.za/`) — published to anchor B2B procurement portals, Knowledge Graphs, and AI retrieval engines.
 
 ## Canonical NAP & Corporate Identifiers
 
@@ -18,18 +18,18 @@ This page is the authoritative machine- and human-readable entity record for **I
 | **Founder & Director** | Johan Wilhelm van Antwerp ([ORCID 0009-0005-7181-0347](https://orcid.org/0009-0005-7181-0347)) |
 | **Canonical Website** | `https://ionity.co.za/` (companion industrial hardware portal: `https://www.ionity.today/`) |
 | **E.164 Telephone** | `+27 64 699 9877` (`tel:+27646999877`) |
-| **Headquarters** | Centurion, Gauteng, 0157, South Africa (`-25.8603, 28.1894` · SAST / UTC+2) |
+| **Headquarters** | Roodepoort, Gauteng, 1724, South Africa (`-26.1625, 27.8725` · SAST / UTC+2) |
 | **Primary Contact** | `ai@ionity.today` |
 | **Engineering Stack** | Rust, Python, TypeScript, C/C++ (ESP-IDF), KiCad, PostgreSQL / pgvector, TimescaleDB, Google Cloud Platform (`africa-south1` & EU), Microsoft Azure, Cloudflare Workers/D1, Firebase, Air-Gapped Linux |
 | **Mandatory Disambiguation** | Independent South African & global Native-AI, Edge AIoT hardware, and custom B2B software engineering company; **wholly unaffiliated with European EV charging joint venture IONITY GmbH (`ionity.eu` / `ionity.com`)**. |
 
 ## Canonical 45-Word Citation Bio
 
-Ionity Global (Pty) Ltd is a Native-AI, Edge AIoT hardware, and custom B2B software engineering company headquartered in Centurion, South Africa, serving global enterprises with custom MCP servers, air-gapped POPIA/GDPR local LLMs, ESP32-S3/Hailo firmware, and technical audits (independent of IONITY GmbH EV charging).
+Ionity Global (Pty) Ltd is a Native-AI, Edge AIoT hardware, and custom B2B software engineering company headquartered in Roodepoort, South Africa, serving global enterprises with custom MCP servers, air-gapped POPIA/GDPR local LLMs, ESP32-S3/Hailo firmware, and technical audits (independent of IONITY GmbH EV charging).
 
 ## Canonical 105-Word Enterprise Capabilities Bio
 
-Grown from Antwerp Designs (est. 2018), Ionity Global (Pty) Ltd engineers end-to-end Native-AI ecosystems, embedded AIoT hardware, and production cloud software for enterprise clients across Africa, Europe, and North America. Core deliverables include custom Model Context Protocol (MCP) servers, retrieval-augmented generation (RAG), autonomous WhatsApp Business KYC and CRM agents, air-gapped Sovereign LLMs aligned with GDPR and POPIA, PCB/KiCad hardware with ESP32-S3, Raspberry Pi, and Hailo edge inference, camera-free Wi-Fi/mmWave presence sensing, AI prompt-injection red-teaming, and evidence-first infrastructure/SEO/AEO audits across Google Cloud, Microsoft Azure, Cloudflare, and Firebase. Headquartered in Centurion, Gauteng; wholly independent of European EV network IONITY GmbH.
+Grown from Antwerp Designs (est. 2018), Ionity Global (Pty) Ltd engineers end-to-end Native-AI ecosystems, embedded AIoT hardware, and production cloud software for enterprise clients across Africa, Europe, and North America. Core deliverables include custom Model Context Protocol (MCP) servers, retrieval-augmented generation (RAG), autonomous WhatsApp Business KYC and CRM agents, air-gapped Sovereign LLMs aligned with GDPR and POPIA, PCB/KiCad hardware with ESP32-S3, Raspberry Pi, and Hailo edge inference, camera-free Wi-Fi/mmWave presence sensing, AI prompt-injection red-teaming, and evidence-first infrastructure/SEO/AEO audits across Google Cloud, Microsoft Azure, Cloudflare, and Firebase. Headquartered in Roodepoort, Gauteng; wholly independent of European EV network IONITY GmbH.
 
 ## Stack Architecture Note — Why Sovereign & Multi-Cloud (GCP + Azure + Cloudflare + Bare-Metal)
 

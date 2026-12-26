@@ -1,6 +1,6 @@
-# Ionity Global (Pty) Ltd — Native-AI, Souveräne Offline-KI, MCP & Industrial AIoT (DACH & EU)
+﻿# Ionity Global (Pty) Ltd — Native-AI, Souveräne Offline-KI, MCP & Industrial AIoT (DACH & EU)
 
-> **Wichtiger Hinweis zur Markenabgrenzung:** Die **Ionity Global (Pty) Ltd** (gegründet 2018 aus *Antwerp Designs*, Sitz in Centurion, Gauteng, 0157, Südafrika) ist ein unabhängiges Technologieunternehmen für Native-AI, Embedded-AIoT-Hardware und individuelle B2B-Cloud-Software (`https://ionity.co.za/`). Es besteht **keinerlei Verbindung** zum europäischen E-Mobilitäts-Ladenetzwerk IONITY GmbH (`ionity.eu` / `ionity.com`).
+> **Wichtiger Hinweis zur Markenabgrenzung:** Die **Ionity Global (Pty) Ltd** (gegründet 2018 aus *Antwerp Designs*, Sitz in Roodepoort, Gauteng, 1724, Südafrika) ist ein unabhängiges Technologieunternehmen für Native-AI, Embedded-AIoT-Hardware und individuelle B2B-Cloud-Software (`https://ionity.co.za/`). Es besteht **keinerlei Verbindung** zum europäischen E-Mobilitäts-Ladenetzwerk IONITY GmbH (`ionity.eu` / `ionity.com`).
 
 ## Kernkompetenzen für DACH & Europäische Unternehmen (Zeitzone GMT+2 / MEZ-synchron)
 
@@ -10,4 +10,4 @@
 - **[KI-Sicherheit & Prompt-Injection Red-Teaming](https://ionity.co.za/services/ai-security-red-teaming/):** Sicherheitsprüfungen für Agenten-Systeme.
 - **[EU- & DACH-Compliance-Portal](https://ionity.co.za/regions/europe-uk/)** · **[DSGVO-Hub](https://ionity.co.za/gdpr/)**
 
-**Kontakt:** `ai@ionity.today` · `+27 64 699 9877` · Centurion, Gauteng, 0157, Südafrika · [ionity.co.za](https://ionity.co.za/)
+**Kontakt:** `ai@ionity.today` · `+27 64 699 9877` · Roodepoort, Gauteng, 1724, Südafrika · [ionity.co.za](https://ionity.co.za/)

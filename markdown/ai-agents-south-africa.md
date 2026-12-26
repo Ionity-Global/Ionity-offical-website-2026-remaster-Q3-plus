@@ -1,8 +1,8 @@
-# AI Agents Built for South African Business
+﻿# AI Agents Built for South African Business
 
 > **Source:** https://ionity.co.za/ai-agents-south-africa/  
 > **Summary:** AI agent development in South Africa: custom MCP servers, RAG pipelines, WhatsApp agents and audited human-in-the-loop workflows by Ionity Global.  
-> **Publisher:** Ionity Global (Pty) Ltd · Centurion, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
+> **Publisher:** Ionity Global (Pty) Ltd · Roodepoort, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
 > **Last updated:** 2026-12-24 · Policy 986 AED
 
 AI Agents · South Africa & Global

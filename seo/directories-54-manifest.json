@@ -1,4 +1,4 @@
-{
+﻿{
   "totalNodes": 54,
   "updated": "2026-12-20",
   "entity": "https://ionity.co.za/#organization",
@@ -208,7 +208,7 @@
     },
     {
       "id": 30,
-      "scope": "ZA Centurion",
+      "scope": "ZA Roodepoort",
       "name": "Yellosa South Africa",
       "portal": "https://www.yellosa.co.za/location/centurion/274",
       "targetUrl": "https://ionity.co.za/regions/south-africa-africa/"
@@ -250,7 +250,7 @@
     },
     {
       "id": 36,
-      "scope": "ZA Centurion",
+      "scope": "ZA Roodepoort",
       "name": "Infoisinfo South Africa",
       "portal": "https://www.infoisinfo.co.za/",
       "targetUrl": "https://ionity.co.za/regions/south-africa-africa/"

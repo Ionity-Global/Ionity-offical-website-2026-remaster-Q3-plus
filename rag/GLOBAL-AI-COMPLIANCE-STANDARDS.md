@@ -1,6 +1,6 @@
-# Ionity Global — Standards Globally & AI/Privacy/IP Regulatory Knowledge Base
+﻿# Ionity Global — Standards Globally & AI/Privacy/IP Regulatory Knowledge Base
 
-> **Entity:** Ionity Global (Pty) Ltd · Centurion, South Africa · Policy 986 AED
+> **Entity:** Ionity Global (Pty) Ltd · Roodepoort, South Africa · Policy 986 AED
 > **Live Resource Hub:** https://ionity.co.za/compliance-global/
 > **Shareable World Standards Index:** https://ionity.co.za/world-standards/
 > **Dedicated Portals:** [International GDPR](https://ionity.co.za/gdpr/) · [South Africa POPIA](https://ionity.co.za/popia/) · [WIPO & IP](https://ionity.co.za/wipo/) · [Executive Deck](https://ionity.co.za/deck/)

@@ -2,7 +2,7 @@
 
 > **Source:** https://ionity.co.za/ai-automation-london/  
 > **Summary:** Ionity Global builds Native-AI automation for London and UK businesses: custom MCP servers, AI agents, RAG over legal and policy documents, WhatsApp/chat onboarding, ERP integrations, AEO visibility.  
-> **Publisher:** Ionity Global (Pty) Ltd · Centurion, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
+> **Publisher:** Ionity Global (Pty) Ltd · Roodepoort, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
 > **Last updated:** 2026-12-24 · Policy 986 AED
 
 Native-AI · MCP · London, UK &amp; Europe

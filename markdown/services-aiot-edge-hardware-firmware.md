@@ -1,11 +1,11 @@
-# Custom AIoT Hardware, PCB Design, ESP32 Firmware & Edge AI.
+﻿# Custom AIoT Hardware, PCB Design, ESP32 Firmware & Edge AI.
 
 > **Source:** https://ionity.co.za/services/aiot-edge-hardware-firmware/  
 > **Summary:** End-to-end KiCad PCB layout, ESP32-S3 C/Rust firmware, Hailo/Jetson TinyML inference, and LiFePO4 grid-resilient industrial IoT hardware by Ionity Global.  
-> **Publisher:** Ionity Global (Pty) Ltd · Centurion, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
+> **Publisher:** Ionity Global (Pty) Ltd · Roodepoort, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
 > **Last updated:** 2026-12-24 · Policy 986 AED
 
-Ionity Global Engineering Practice · Centurion & Global
+Ionity Global Engineering Practice · Roodepoort & Global
 
 Grown from Antwerp Designs (est. 2018), Ionity Global (Pty) Ltd bridges physical toolmaking, KiCad PCB layout, ESP32-S3 firmware, 24GHz mmWave/Wi-Fi CSI sensing, and Hailo/Jetson edge inference into production industrial hardware.
 
