@@ -759,19 +759,11 @@ main > section { scroll-margin-top: calc(var(--nav-h) + var(--crt-bezel)); }
 .loader .lbl { position:absolute; bottom:18%; font-family:var(--f-mono); font-size:.62rem; letter-spacing:.3em; text-transform:uppercase; color:var(--faint); }
 @keyframes floaty { 50% { transform:translateY(-10px); } }
 
-/* scanline overlay on loader */
-.loader::before {
-  content:""; position:absolute; inset:0; pointer-events:none; opacity:.5; mix-blend-mode:overlay;
-  background:repeating-linear-gradient(0deg, rgba(0,210,255,.06) 0 1px, transparent 1px 3px);
-}
-/* deliberate digital glitch-out: RGB split + horizontal tear + scan flash */
-.loader.glitching { animation:loaderTear .52s steps(2,end) forwards; }
-.loader.glitching .mark { animation:markGlitch .52s steps(1,end) forwards; }
-.loader.glitching::after {
-  content:""; position:absolute; inset:0; pointer-events:none;
-  background:linear-gradient(transparent 0%, rgba(255,40,40,.12) 48%, rgba(0,210,255,.12) 52%, transparent 100%);
-  animation:scanFlash .52s steps(3,end) forwards;
-}
+/* Loader fades smoothly straight into the live AETHER backdrop (no TV scanline/glitch) */
+.loader { background: radial-gradient(60vw 55vw at 50% 45%, rgba(0, 121, 227, .14), transparent 65%), rgba(5, 8, 18, .92); transition: opacity .42s cubic-bezier(.16,1,.3,1), visibility .42s; }
+.loader::before, .loader.glitching::after { display: none; }
+.loader.glitching { animation: none; opacity: 0; }
+.loader.glitching .mark { animation: none; }
 @keyframes loaderTear {
   0%   { clip-path:inset(0 0 0 0); transform:translate3d(0,0,0); }
   18%  { clip-path:inset(12% 0 40% 0); transform:translate3d(-6px,0,0); }
@@ -948,12 +940,9 @@ canvas#bg3d{ position:fixed; inset:0; width:100%; height:100%; z-index:-3 !impor
 html:not(.no3d) .bg-field{ opacity:.45; mix-blend-mode:screen; }
 html:not(.no3d) .bg-grid{ opacity:.32; }
 
-/* --- film grain + scanline (one unifying "shot on film" surface) --- */
-.grain{ position:fixed; inset:0; z-index:-1; pointer-events:none;
-  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); background-size:200px 200px; opacity:.05; mix-blend-mode:overlay; }
-.grain::after{ content:""; position:absolute; inset:0;
-  background:repeating-linear-gradient(0deg, rgba(255,255,255,.02) 0 1px, transparent 1px 3px); opacity:.5; }
-@media (prefers-reduced-motion:reduce){ .grain{ opacity:.035; } }
+/* Subtle ambient finish without legacy CRT TV scanlines */
+.grain { display: none; }
+.grain::after { display: none; }
 
 /* ===== REALISTIC OLD-TV FRAME — SOLID bezel fills the outer edges + corners,
    the SCREEN (inner) is the rounded cut-out. The element IS the screen (inset by
@@ -1020,30 +1009,85 @@ html:not(.no3d) .bg-grid{ opacity:.32; }
   .cookie.show ~ .aedi-wrap { opacity:0; pointer-events:none; transition:opacity .25s; }
 }
 
-/* CRT static / pixelation overlay — transient: on load (resolve) + on scroll */
-.crt-fx {
-  position:fixed; inset:0; z-index:2400; pointer-events:none; opacity:0;
-  background-image:
-    linear-gradient(rgba(0,0,0,.55) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(0,0,0,.55) 1px, transparent 1px),
-    repeating-linear-gradient(0deg, rgba(0,0,0,.42) 0 2px, transparent 2px 4px);
-  background-size: 5px 5px, 5px 5px, 100% 4px;
-  transition: opacity .26s ease;
+/* CRT static / pixelation overlay retired (keeping .crt-frame bezel intact) */
+.crt-fx { display: none !important; opacity: 0 !important; }
+html.crt-scroll .crt-fx,
+html.crt-boot .crt-fx { display: none !important; animation: none !important; opacity: 0 !important; }
+
+/* ===== NEW AETHER BACKDROP-FADE TRANSITION (v208) =====
+   Silky translucent obsidian-blue & cyan luminous veil that fades smoothly
+   into the live AETHER Matrix halftone backdrop inside .crt-frame. */
+#ionity-aether-veil {
+  --vx: 50%;
+  --vy: 50%;
+  position: fixed;
+  inset: var(--crt-bezel);
+  border-radius: 22px;
+  z-index: 2440;
+  pointer-events: none;
+  opacity: 0;
+  transform: scale(1.015) translateZ(0);
+  background:
+    radial-gradient(56vmax circle at var(--vx) var(--vy), rgba(0, 210, 255, .24) 0%, rgba(0, 121, 227, .18) 28%, rgba(5, 10, 24, .74) 72%, rgba(4, 7, 16, .88) 100%);
+  transition: opacity .34s cubic-bezier(.16, 1, .3, 1), transform .46s cubic-bezier(.16, 1, .3, 1);
+  will-change: opacity, transform;
+  overflow: hidden;
 }
-/* scroll: brief faint scanline shimmer */
-html.crt-scroll .crt-fx { opacity:.16; }
-/* load: blocky → fine pixel resolve with a flicker, then clear */
-html.crt-boot .crt-fx { animation: crtBoot 1s steps(1,end) 1 forwards; }
-@keyframes crtBoot {
-  0%   { opacity:.9;  background-size:22px 22px, 22px 22px, 100% 10px; }
-  18%  { opacity:.55; }
-  30%  { opacity:.85; background-size:14px 14px, 14px 14px, 100% 7px; }
-  60%  { opacity:.5;  background-size:8px 8px, 8px 8px, 100% 5px; }
-  100% { opacity:0;   background-size:5px 5px, 5px 5px, 100% 4px; }
+#ionity-aether-veil .aether-veil-ring {
+  position: absolute;
+  left: var(--vx);
+  top: var(--vy);
+  width: 24vmax;
+  height: 24vmax;
+  border-radius: 50%;
+  transform: translate(-50%, -50%) scale(.45);
+  border: 1px solid rgba(0, 210, 255, .42);
+  box-shadow: 0 0 36px rgba(0, 210, 255, .28), inset 0 0 28px rgba(0, 121, 227, .22);
+  opacity: 0;
+  transition: transform .52s cubic-bezier(.16, 1, .3, 1), opacity .42s ease;
 }
-@media (prefers-reduced-motion:reduce){
-  html.crt-boot .crt-fx { animation:none; opacity:0; }
-  html.crt-scroll .crt-fx { opacity:0; }
+#ionity-aether-veil.is-in {
+  opacity: 1;
+  transform: scale(1) translateZ(0);
+}
+#ionity-aether-veil.is-in .aether-veil-ring {
+  opacity: .75;
+  transform: translate(-50%, -50%) scale(1.15);
+}
+#ionity-aether-veil.is-out {
+  opacity: 0;
+  transform: scale(1.03) translateZ(0);
+  transition: opacity .52s cubic-bezier(.16, 1, .3, 1), transform .58s cubic-bezier(.16, 1, .3, 1);
+}
+#ionity-aether-veil.is-out .aether-veil-ring {
+  opacity: 0;
+  transform: translate(-50%, -50%) scale(2.1);
+}
+@media (max-width: 600px) {
+  #ionity-aether-veil { border-radius: 16px; }
+}
+
+/* Page content gently dissolves into the live AETHER backdrop on navigation */
+main, footer.foot {
+  transition: opacity .26s cubic-bezier(.16, 1, .3, 1), transform .26s cubic-bezier(.16, 1, .3, 1);
+}
+body.aether-leaving main,
+body.aether-leaving footer.foot {
+  opacity: 0;
+  transform: translate3d(0, 8px, 0) scale(.992);
+}
+body.aether-arriving main {
+  animation: aetherContentIn .46s cubic-bezier(.16, 1, .3, 1) both;
+}
+@keyframes aetherContentIn {
+  from { opacity: 0; transform: translate3d(0, 6px, 0) scale(.995); }
+  to   { opacity: 1; transform: translate3d(0, 0, 0) scale(1); }
+}
+@media (prefers-reduced-motion: reduce) {
+  #ionity-aether-veil, #ionity-aether-veil .aether-veil-ring, body.aether-arriving main {
+    animation: none !important;
+    transform: none !important;
+  }
 }
 
 /* --- logo: never let a crowded bar squish it. The global img{max-width:100%}
@@ -2240,16 +2284,7 @@ canvas#aether-matrix {
     will-change: transform;
     transform: translateZ(0);
   }
-  /* Replace full-screen SVG feTurbulence overlay with lightweight scanlines */
-  .grain {
-    background-image: none;
-    background: repeating-linear-gradient(0deg, rgba(255,255,255,.018) 0 1px, transparent 1px 3px);
-    mix-blend-mode: normal;
-    opacity: .42;
-  }
-  .grain::after {
-    display: none;
-  }
+  /* Keep .crt-frame reflections lightweight on mobile */
   .crt-frame::after {
     mix-blend-mode: normal;
     opacity: .35;

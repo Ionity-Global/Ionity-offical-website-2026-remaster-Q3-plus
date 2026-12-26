@@ -8,8 +8,8 @@
   const $$ = (s, c = document) => [...c.querySelectorAll(s)];
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  /* ---- loader out → glitch.js detects #loader.done and fires the
-         randomized static-glitch burst (single source of glitch truth) ----- */
+  /* ---- loader out → glitch.js detects #loader.done and plays the smooth
+         AETHER fade-into-backdrop arrival dissolve (no harsh TV static) ----- */
   const root = document.documentElement;
   const isTouch = matchMedia('(hover: none), (pointer: coarse)').matches;
   const dismissLoader = () => {
@@ -17,28 +17,13 @@
     if (!l || l.classList.contains('done')) return;
     setTimeout(() => {
       l.classList.add('done');
-      // CRT "tune-in": the page resolves from blocky pixels to clear once.
-      if (!reduce) {
-        root.classList.add('crt-boot');
-        setTimeout(() => root.classList.remove('crt-boot'), 950);
-      }
-    }, reduce ? 120 : (isTouch ? 80 : 240));
+    }, reduce ? 80 : (isTouch ? 60 : 180));
   };
   if (document.readyState === 'interactive' || document.readyState === 'complete') {
     dismissLoader();
   } else {
     document.addEventListener('DOMContentLoaded', dismissLoader, { once: true });
     window.addEventListener('load', dismissLoader, { once: true });
-  }
-
-  /* ---- CRT scanline shimmer while scrolling (brief, faint) --------------- */
-  if (!reduce) {
-    let crtT = 0, crtOn = false;
-    addEventListener('scroll', () => {
-      if (!crtOn) { root.classList.add('crt-scroll'); crtOn = true; }
-      clearTimeout(crtT);
-      crtT = setTimeout(() => { root.classList.remove('crt-scroll'); crtOn = false; }, 180);
-    }, { passive: true });
   }
 
   /* ---- nav: scrolled state + mobile menu (rAF-throttled, zero layout thrash) */
