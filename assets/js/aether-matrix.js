@@ -41,9 +41,9 @@
     'pointer-events:none !important',
     'z-index:-1 !important',
     // On mobile touch, avoid full-viewport mix-blend-mode:screen compositor readback every frame.
-    // Balanced translucent opacity: keeps copy crisp while letting cool-blue + prismatic waves breathe.
+    // Balanced translucent opacity: gently faded for effortless copy legibility while keeping iridescent waves crisp.
     isTouchDevice ? 'mix-blend-mode:normal !important' : 'mix-blend-mode:screen !important',
-    isTouchDevice ? 'opacity:0.60 !important' : 'opacity:0.56 !important',
+    isTouchDevice ? 'opacity:0.49 !important' : 'opacity:0.46 !important',
     'transform:translateZ(0) !important',
     'will-change:transform !important',
     'background:#040710'
