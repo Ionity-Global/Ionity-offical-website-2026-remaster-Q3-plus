@@ -339,11 +339,11 @@
       fileInput.addEventListener('change', () => { if (fileInput.files[0]) onFile(fileInput.files[0]); fileInput.value = ''; });
     }
 
-    // Floating WhatsApp side-docked green icon tab (slides open on hover/tap, zero overlap)
+    // Floating WhatsApp button - sits just above the bottom-right DMCA / Govchain badges
     if (!document.getElementById('waFab')) {
       const style = document.createElement('style');
       style.textContent =
-        '#waFab{position:fixed;right:18px;top:52%;transform:translateY(-50%);z-index:9999;display:inline-flex;align-items:center;gap:0;padding:10px 10px 10px 12px;border-radius:999px 0 0 999px;background:linear-gradient(135deg,#25d366,#128c7e);color:#fff;font-size:13px;font-weight:700;text-decoration:none;box-shadow:-4px 6px 20px rgba(37,211,102,.35);line-height:1;transition:padding .22s ease,gap .22s ease;}' +
+        '#waFab{position:fixed;right:calc(var(--crt-bezel, 26px) + 12px);bottom:calc(var(--crt-bezel, 26px) + 106px);top:auto;transform:none;z-index:1401;display:inline-flex;align-items:center;gap:0;padding:10px 12px;border-radius:999px;background:linear-gradient(135deg,#25d366,#128c7e);color:#fff;font-size:13px;font-weight:700;text-decoration:none;box-shadow:0 6px 20px rgba(37,211,102,.35);line-height:1;transition:padding .22s ease,gap .22s ease;}' +
         '#waFab .wa-lbl{max-width:0;overflow:hidden;white-space:nowrap;opacity:0;transition:max-width .25s ease,opacity .2s ease;}' +
         '#waFab:hover,#waFab:focus-visible{padding:10px 14px 10px 14px;gap:8px;}' +
         '#waFab:hover .wa-lbl,#waFab:focus-visible .wa-lbl{max-width:120px;opacity:1;}';
@@ -357,6 +357,22 @@
       wa.setAttribute('aria-label', 'WhatsApp me');
       wa.innerHTML = '<svg width="20" height="20" style="width:20px;height:20px;flex-shrink:0;display:block" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.46 0 .1 5.36.1 11.96c0 2.1.55 4.16 1.6 5.97L0 24l6.24-1.64a11.9 11.9 0 0 0 5.82 1.49h.01c6.6 0 11.96-5.36 11.96-11.96 0-3.2-1.24-6.2-3.51-8.41zm-8.46 18.36h-.01a9.9 9.9 0 0 1-5.05-1.38l-.36-.22-3.7.97.99-3.6-.24-.37a9.89 9.89 0 0 1-1.52-5.28c0-5.47 4.45-9.92 9.93-9.92 2.65 0 5.14 1.03 7.01 2.91a9.86 9.86 0 0 1 2.91 7.02c0 5.47-4.46 9.92-9.96 9.92zm5.44-7.43c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.21 5.09 4.5.71.31 1.27.49 1.7.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35z"/></svg><span class="wa-lbl">WhatsApp me</span>';
       document.body.appendChild(wa);
+
+      const placeWa = () => {
+        const tb = document.querySelector('.trust-badges');
+        if (!tb) return;
+        const r = tb.getBoundingClientRect();
+        if (r.width && r.height) {
+          wa.style.right = Math.max(8, window.innerWidth - r.right) + 'px';
+          wa.style.bottom = Math.max(8, window.innerHeight - r.top + 10) + 'px';
+        }
+      };
+      requestAnimationFrame(placeWa);
+      window.addEventListener('resize', placeWa, { passive: true });
+      window.addEventListener('load', placeWa, { once: true });
+      if (document.fonts && document.fonts.ready) document.fonts.ready.then(placeWa);
+      const tbNow = document.querySelector('.trust-badges');
+      if (tbNow && window.ResizeObserver) new ResizeObserver(placeWa).observe(tbNow);
     }
 
   }
