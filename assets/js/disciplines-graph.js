@@ -112,11 +112,40 @@
     });
   }
 
-  let raf = 0;
-  function tick() {
-    if (!dragging && !reduce) yaw += vYaw;
+  let raf = 0, inView = false, lastFrame = 0;
+  const isTouch = matchMedia('(hover: none), (pointer: coarse)').matches;
+  const frameInterval = isTouch ? (1000 / 32) : 0;
+
+  function tick(now) {
+    if (document.hidden || !inView) { raf = 0; return; }
+    raf = requestAnimationFrame(tick);
+    if (frameInterval && now - lastFrame < frameInterval) return;
+    lastFrame = now;
+    if (!dragging && !reduce) yaw += isTouch ? vYaw * 1.85 : vYaw;
     draw();
-    raf = document.hidden ? 0 : requestAnimationFrame(tick);   // run whenever the tab is visible
+  }
+
+  function startIfReady() {
+    if (!document.hidden && inView && !raf && !reduce) {
+      lastFrame = 0;
+      raf = requestAnimationFrame(tick);
+    }
+  }
+
+  if ('IntersectionObserver' in window) {
+    const io = new IntersectionObserver((entries) => {
+      inView = entries.some(e => e.isIntersecting);
+      if (inView) {
+        if (reduce) draw();
+        else startIfReady();
+      } else if (raf) {
+        cancelAnimationFrame(raf);
+        raf = 0;
+      }
+    }, { rootMargin: '120px 0px' });
+    io.observe(stage);
+  } else {
+    inView = true;
   }
 
   // drag to spin
@@ -126,14 +155,16 @@
     yaw += (e.clientX - lastX) * 0.008; pitch += (e.clientY - lastY) * 0.006;
     pitch = Math.max(-1.2, Math.min(1.2, pitch));
     lastX = e.clientX; lastY = e.clientY;
+    if (reduce) draw();
   });
   const endDrag = () => { dragging = false; };
   stage.addEventListener('pointerup', endDrag);
   stage.addEventListener('pointercancel', endDrag);
 
-  window.addEventListener('resize', () => { resize(); draw(); });
-  document.addEventListener('visibilitychange', () => { if (!document.hidden && !raf) tick(); });
+  window.addEventListener('resize', () => { resize(); if (inView) draw(); }, { passive: true });
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) startIfReady(); });
 
   resize();
-  if (reduce) draw(); else tick();
+  draw();
+  if (!reduce) startIfReady();
 })();

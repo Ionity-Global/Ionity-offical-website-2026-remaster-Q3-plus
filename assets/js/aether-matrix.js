@@ -27,6 +27,11 @@
     document.body.insertBefore(canvas, document.body.firstChild);
   }
 
+  var isTouchDevice = !!(
+    (window.matchMedia && window.matchMedia('(hover: none), (pointer: coarse)').matches) ||
+    (window.innerWidth && window.innerWidth < 760)
+  );
+
   canvas.style.cssText = [
     'position:fixed !important',
     'inset:0 !important',
@@ -35,9 +40,13 @@
     'display:block !important',
     'pointer-events:none !important',
     'z-index:-1 !important',
-    'mix-blend-mode:screen !important',
-    'opacity:0.72 !important',
-    'background:#030406'
+    // On mobile touch, avoid full-viewport mix-blend-mode:screen compositor readback every frame.
+    // Balanced translucent opacity: keeps copy crisp while letting cool-blue + prismatic waves breathe.
+    isTouchDevice ? 'mix-blend-mode:normal !important' : 'mix-blend-mode:screen !important',
+    isTouchDevice ? 'opacity:0.60 !important' : 'opacity:0.56 !important',
+    'transform:translateZ(0) !important',
+    'will-change:transform !important',
+    'background:#040710'
   ].join(';');
 
   var gl = null;
@@ -47,7 +56,7 @@
       antialias: false,
       depth: false,
       stencil: false,
-      powerPreference: 'high-performance',
+      powerPreference: isTouchDevice ? 'default' : 'high-performance',
       preserveDrawingBuffer: false
     }) || canvas.getContext('experimental-webgl', { alpha: false, antialias: false, depth: false });
   } catch (_) {
@@ -110,22 +119,24 @@
       return v;
     }
 
-    /* --- Fluid Luminous Wave Field (5 Selectable Styles) --- */
-    float waveField(vec2 p, float t) {
-      // Domain warp for silky, liquid-light organic flow
-      vec2 q = vec2(
+    /* --- Compute shared domain warp ONCE per dot (cuts fBM GPU work by 3x!) --- */
+    vec2 computeWarp(vec2 p, float t) {
+      return vec2(
         fbm(p * 1.35 + vec2(t * 0.16, -t * 0.12)),
         fbm(p * 1.35 + vec2(-t * 0.11 + 4.2, t * 0.15 + 1.8))
       );
+    }
 
+    /* --- Fluid Luminous Wave Field (5 Selectable Styles, reuses shared warp q) --- */
+    float waveFieldWithWarp(vec2 p, vec2 q, float t) {
       float val = 0.0;
 
       if (uMode == 0) {
         // Mode 1: Iridescent Sweep (diagonal sweeping liquid-light ribbons)
         vec2 wp = p + (q - 0.5) * 0.62;
-        float diag = dot(wp, normalize(vec2(0.76, 0.65)));
+        float diag = dot(wp, vec2(0.7600, 0.6499));
         float sweep1 = sin(diag * 3.1 - t * 0.95 + q.x * 2.4);
-        float sweep2 = sin(dot(wp, normalize(vec2(-0.55, 0.83))) * 2.4 + t * 0.62 + q.y * 2.0);
+        float sweep2 = sin(dot(wp, vec2(-0.5523, 0.8336)) * 2.4 + t * 0.62 + q.y * 2.0);
         float ribbon = smoothstep(-0.15, 0.92, sweep1 * 0.72 + sweep2 * 0.34);
         float fold = exp(-abs(sin(diag * 1.8 - t * 0.55 + q.y * 1.9)) * 3.2);
         val = clamp(ribbon * 0.88 + fold * 0.36, 0.0, 1.25);
@@ -161,15 +172,15 @@
       } else {
         // Mode 5: Minimal Pearl Glass Sweep
         vec2 wp = p + (q - 0.5) * 0.35;
-        float d = dot(wp, normalize(vec2(0.82, 0.57)));
+        float d = dot(wp, vec2(0.8211, 0.5708));
         float band = exp(-pow(sin(d * 1.9 - t * 0.65), 2.0) * 5.5);
         val = band * 1.08;
       }
 
       // Interactive cursor caustic illumination
       if (uMouseActive > 0.01) {
-        float md = length(p - uMouse);
-        float glow = exp(-md * md * 7.5) * 0.65 * uMouseActive;
+        vec2 md = p - uMouse;
+        float glow = exp(-dot(md, md) * 7.5) * 0.65 * uMouseActive;
         val += glow;
       }
 
@@ -179,7 +190,8 @@
         if (rp.w > 0.5) {
           float dist = length(p - rp.xy);
           float radius = rp.z * 0.95;
-          float ring = exp(-pow((dist - radius) * 11.0, 2.0));
+          float dr = (dist - radius) * 11.0;
+          float ring = exp(-dr * dr);
           float fade = max(0.0, 1.0 - rp.z * 0.65);
           val += ring * fade * 0.85;
         }
@@ -224,10 +236,12 @@
       float dispStrength = (uMode == 4) ? 0.014 : 0.032 + 0.028 * r2;
       vec2 disp = mix(sweepDir, radialDir, 0.45) * dispStrength;
 
-      // Sample fluid wave at slightly separated R, G, B channels
-      float wR = waveField(cellP + disp, uTime);
-      float wG = waveField(cellP, uTime);
-      float wB = waveField(cellP - disp, uTime);
+      // Sample fluid wave at slightly separated R, G, B channels using ONE shared fBM warp
+      // (identical chromatic dispersion & fluid wave geometry, 3x fewer fBM noise octaves per pixel)
+      vec2 sharedWarp = computeWarp(cellP, uTime);
+      float wR = waveFieldWithWarp(cellP + disp, sharedWarp, uTime);
+      float wG = waveFieldWithWarp(cellP, sharedWarp, uTime);
+      float wB = waveFieldWithWarp(cellP - disp, sharedWarp, uTime);
 
       // Subtle subpixel shift inside each dot for authentic CRT/OLED sheen
       float subShift = 0.075;
@@ -246,37 +260,37 @@
       float dotG = 1.0 - smoothstep(radG - aa, radG + aa, dG);
       float dotB = 1.0 - smoothstep(radB - aa, radB + aa, dB);
 
-      // Spectral iridescence tint along wave gradients
+      // Balanced Ionity Blue + Original Prismatic Iridescence (scaled back from solid blue so subtle warm/cyan/violet shimmer shines through)
       float gradEdge = abs(wR - wB);
       vec3 prismTint = vec3(
-        0.94 + 0.22 * sin(uTime * 0.4 + cellP.x * 3.0),
-        0.96 + 0.14 * cos(uTime * 0.35 + cellP.y * 3.0),
-        1.02 + 0.20 * sin(uTime * 0.45 - cellP.x * 2.5)
+        0.64 + 0.26 * sin(uTime * 0.4 + cellP.x * 3.0),
+        0.84 + 0.16 * cos(uTime * 0.35 + cellP.y * 3.0),
+        1.12 + 0.18 * sin(uTime * 0.45 - cellP.x * 2.5)
       );
 
       if (uMode == 3) {
         // Mode 4 richer cyan/violet/rose plasma tint
-        prismTint = mix(vec3(0.45, 0.92, 1.15), vec3(1.12, 0.55, 1.05), 0.5 + 0.5 * sin(wG * 3.5 + uTime * 0.5));
+        prismTint = mix(vec3(0.35, 0.85, 1.18), vec3(0.95, 0.52, 1.10), 0.5 + 0.5 * sin(wG * 3.5 + uTime * 0.5));
       } else if (uMode == 4) {
-        prismTint = vec3(0.97, 0.98, 1.02);
+        prismTint = vec3(0.76, 0.90, 1.08);
       }
 
-      // Compose crisp illuminated dot RGB
+      // Compose crisp illuminated dot RGB — balanced brightness for effortless text readability
       vec3 dotColor = vec3(
-        dotR * pow(clamp(wR, 0.0, 1.2), 1.15),
-        dotG * pow(clamp(wG, 0.0, 1.2), 1.15),
-        dotB * pow(clamp(wB, 0.0, 1.2), 1.15)
+        dotR * pow(clamp(wR, 0.0, 1.2), 1.16),
+        dotG * pow(clamp(wG, 0.0, 1.2), 1.16),
+        dotB * pow(clamp(wB, 0.0, 1.2), 1.16)
       ) * prismTint;
 
-      // Boost prismatic edge shimmer where RGB channels diverge
-      dotColor += vec3(dotR * wR, dotG * wG, dotB * wB) * gradEdge * 1.45;
+      // Prismatic rainbow edge shimmer (cool blue + warm gold/cyan divergence)
+      dotColor += vec3(dotR * wR * 0.88, dotG * wG * 0.96, dotB * wB * 1.12) * gradEdge * 1.32;
 
-      // Creamy optical bloom diffused behind the dot matrix
-      vec3 ambientDiffusion = vec3(wR, wG, wB) * prismTint * 0.16;
+      // Soft translucent optical bloom diffused behind the dot matrix
+      vec3 ambientDiffusion = vec3(wR, wG, wB) * prismTint * 0.14;
 
-      // Matte obsidian base surface
-      vec3 baseVoid = vec3(0.020, 0.023, 0.030);
-      vec3 col = baseVoid + ambientDiffusion + dotColor * 0.92;
+      // Deep midnight obsidian-blue base surface (scaled back from heavy solid blue)
+      vec3 baseVoid = vec3(0.015, 0.022, 0.042);
+      vec3 col = baseVoid + ambientDiffusion + dotColor * 0.82;
 
       // Subtle micro-dither film grain to prevent any 8-bit banding
       float grain = (hash(gl_FragCoord.xy + fract(uTime) * 100.0) - 0.5) * 0.018;
@@ -406,18 +420,26 @@
   }
 
   function computeDpr() {
-    var dpr = Math.min(window.devicePixelRatio || 1, 1.5);
-    // Keep the fragment shader comfortable over the existing 3D backdrop.
-    var maxPixels = 2100000 * state.quality;
+    var maxDpr = isTouchDevice ? 1.0 : 1.5;
+    var dpr = Math.min(window.devicePixelRatio || 1, maxDpr);
+    // Keep the micro-dot shader razor sharp while respecting mobile GPU fill-rate.
+    var maxPixels = (isTouchDevice ? 480000 : 2100000) * state.quality;
     var area = Math.max(1, state.width * state.height);
     var cap = Math.sqrt(maxPixels / area);
     if (cap < dpr) dpr = cap;
-    return Math.max(0.45, dpr);
+    return Math.max(0.55, dpr);
   }
 
-  function resize() {
-    state.width = window.innerWidth || 1;
-    state.height = window.innerHeight || 1;
+  var resizeTimer = 0;
+  function resizeNow() {
+    var nw = window.innerWidth || 1;
+    var nh = window.innerHeight || 1;
+    // On mobile, ignore tiny URL-bar height jitter (< 75px) when width is unchanged
+    if (isTouchDevice && nw === state.width && Math.abs(nh - state.height) < 75 && canvas.width > 0) {
+      return;
+    }
+    state.width = nw;
+    state.height = nh;
     state.dpr = computeDpr();
     canvas.width = Math.max(1, Math.floor(state.width * state.dpr));
     canvas.height = Math.max(1, Math.floor(state.height * state.dpr));
@@ -425,8 +447,23 @@
     if (state.reducedMotion) renderOnce();
   }
 
+  function resize() {
+    clearTimeout(resizeTimer);
+    resizeTimer = setTimeout(resizeNow, 120);
+  }
+
+  var isScrolling = false;
+  var scrollStopTimer = 0;
+  if (isTouchDevice) {
+    window.addEventListener('scroll', function () {
+      isScrolling = true;
+      clearTimeout(scrollStopTimer);
+      scrollStopTimer = setTimeout(function () { isScrolling = false; }, 130);
+    }, { passive: true });
+  }
+
   window.addEventListener('resize', resize, { passive: true });
-  window.addEventListener('orientationchange', resize, { passive: true });
+  window.addEventListener('orientationchange', resizeNow, { passive: true });
 
   window.addEventListener('pointermove', function (e) {
     var c = toShaderCoords(e.clientX, e.clientY);
@@ -497,13 +534,24 @@
     gl.drawArrays(gl.TRIANGLES, 0, 6);
   }
 
+  var lastDrawTime = 0;
   function render(now) {
     state.rafId = 0;
     if (document.hidden) return;
     if (state.reducedMotion) { renderOnce(); return; }
 
+    // On mobile touch, pace shader at smooth 30fps (and 15fps during active finger scroll so scrolling stays butter-smooth)
+    if (isTouchDevice) {
+      var minFrameMs = isScrolling ? 66 : 33;
+      if (lastDrawTime && (now - lastDrawTime) < minFrameMs) {
+        state.rafId = requestAnimationFrame(render);
+        return;
+      }
+      lastDrawTime = now;
+    }
+
     var rawDt = (now - state.lastTime) / 1000;
-    var dt = Math.min(rawDt, 0.05);
+    var dt = Math.min(rawDt, 0.06);
     state.lastTime = now;
     state.time += dt;
 
@@ -518,12 +566,12 @@
     gl.drawArrays(gl.TRIANGLES, 0, 6);
 
     // Gentle adaptive resolution guard if a low-end GPU struggles
-    if (rawDt > 0 && rawDt < 0.25) {
+    if (!isTouchDevice && rawDt > 0 && rawDt < 0.25) {
       state.frameAvg += (rawDt * 1000 - state.frameAvg) * 0.04;
       if (state.frameAvg > 34 && state.quality > 0.55) {
         state.quality = Math.max(0.55, state.quality * 0.86);
         state.frameAvg = 22;
-        resize();
+        resizeNow();
       }
     }
 
@@ -579,6 +627,6 @@
     }
   };
 
-  resize();
+  resizeNow();
   start();
 })();

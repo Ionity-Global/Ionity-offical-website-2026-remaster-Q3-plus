@@ -69,12 +69,18 @@
   ].join('\n');
 
   let SYSTEM = PREAMBLE + '\n' + FALLBACK_CONTEXT;
-  let systemReady = (async () => {
-    try {
-      const res = await fetch('/aedi.yaml', { cache: 'no-cache' });
-      if (res.ok) { const y = (await res.text()).trim(); if (y) SYSTEM = PREAMBLE + '\n' + y; }
-    } catch (e) { /* keep fallback */ }
-  })();
+  let systemReady = null;
+  function ensureSystemReady() {
+    if (!systemReady) {
+      systemReady = (async () => {
+        try {
+          const res = await fetch('/aedi.yaml', { cache: 'no-cache' });
+          if (res.ok) { const y = (await res.text()).trim(); if (y) SYSTEM = PREAMBLE + '\n' + y; }
+        } catch (e) { /* keep fallback */ }
+      })();
+    }
+    return systemReady;
+  }
 
   /* ── state ────────────────────────────────────────────────────────────── */
   const history = [];
@@ -253,7 +259,7 @@
 
     statusDot.textContent = 'Thinking…';
     const typingEl = appendMsg('model', '', true);
-    await systemReady;
+    await ensureSystemReady();
 
     // ----- cloud: grounded ONLY when the query needs it (saves quota → far fewer
     //        429s), with a brief backoff retry. Then an on-device RESCUE so the
@@ -305,7 +311,7 @@
     panel.hidden = !open; panel.classList.toggle('is-open', open);
     panel.setAttribute('aria-hidden', String(!open)); fab.setAttribute('aria-expanded', String(open));
     if (open && messages.childElementCount === 0) { appendMsg('model', pickGreeting()); renderSuggestions(); }
-    if (open) setTimeout(() => input.focus(), 60);
+    if (open) { ensureSystemReady(); setTimeout(() => input.focus(), 60); }
   }
   const SUGGESTIONS = ['What do you do?', 'Generate an image', 'Summarise a page or text', 'Can Ionity build my idea?', 'Book a one-on-one?'];
   function renderSuggestions() {

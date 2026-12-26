@@ -11,42 +11,60 @@
   /* ---- loader out → glitch.js detects #loader.done and fires the
          randomized static-glitch burst (single source of glitch truth) ----- */
   const root = document.documentElement;
-  window.addEventListener('load', () => {
+  const isTouch = matchMedia('(hover: none), (pointer: coarse)').matches;
+  const dismissLoader = () => {
     const l = $('#loader');
-    if (!l) return;
+    if (!l || l.classList.contains('done')) return;
     setTimeout(() => {
       l.classList.add('done');
       // CRT "tune-in": the page resolves from blocky pixels to clear once.
       if (!reduce) {
         root.classList.add('crt-boot');
-        setTimeout(() => root.classList.remove('crt-boot'), 1100);
+        setTimeout(() => root.classList.remove('crt-boot'), 950);
       }
-    }, reduce ? 250 : 320);
-  });
+    }, reduce ? 120 : (isTouch ? 80 : 240));
+  };
+  if (document.readyState === 'interactive' || document.readyState === 'complete') {
+    dismissLoader();
+  } else {
+    document.addEventListener('DOMContentLoaded', dismissLoader, { once: true });
+    window.addEventListener('load', dismissLoader, { once: true });
+  }
 
   /* ---- CRT scanline shimmer while scrolling (brief, faint) --------------- */
   if (!reduce) {
-    let crtT = 0;
+    let crtT = 0, crtOn = false;
     addEventListener('scroll', () => {
-      root.classList.add('crt-scroll');
+      if (!crtOn) { root.classList.add('crt-scroll'); crtOn = true; }
       clearTimeout(crtT);
-      crtT = setTimeout(() => root.classList.remove('crt-scroll'), 220);
+      crtT = setTimeout(() => { root.classList.remove('crt-scroll'); crtOn = false; }, 180);
     }, { passive: true });
   }
 
-  /* ---- nav: scrolled state + mobile menu -------------------------------- */
+  /* ---- nav: scrolled state + mobile menu (rAF-throttled, zero layout thrash) */
   const nav = $('.nav');
-  const onScroll = () => {
-    if (nav) nav.classList.toggle('scrolled', window.scrollY > 24);
-    const p = $('#progressTop');
-    if (p) {
-      const h = document.documentElement;
-      const max = h.scrollHeight - h.clientHeight;
-      p.style.width = (max > 0 ? (window.scrollY / max) * 100 : 0) + '%';
+  const progEl = $('#progressTop');
+  let scrollRaf = 0;
+  let cachedMaxScroll = Math.max(1, document.documentElement.scrollHeight - document.documentElement.clientHeight);
+  let lastScrolled = false;
+  const updateScrollCache = () => {
+    cachedMaxScroll = Math.max(1, document.documentElement.scrollHeight - document.documentElement.clientHeight);
+  };
+  const paintScroll = () => {
+    scrollRaf = 0;
+    const sy = window.scrollY || 0;
+    const isSc = sy > 24;
+    if (nav && isSc !== lastScrolled) { nav.classList.toggle('scrolled', isSc); lastScrolled = isSc; }
+    if (progEl) {
+      const ratio = Math.min(1, Math.max(0, sy / cachedMaxScroll));
+      progEl.style.transform = `scaleX(${ratio.toFixed(4)})`;
     }
   };
+  const onScroll = () => { if (!scrollRaf) scrollRaf = requestAnimationFrame(paintScroll); };
   document.addEventListener('scroll', onScroll, { passive: true });
-  onScroll();
+  window.addEventListener('resize', () => { updateScrollCache(); onScroll(); }, { passive: true });
+  window.addEventListener('load', () => { updateScrollCache(); onScroll(); }, { once: true });
+  paintScroll();
 
   const burger = $('#burger'), links = $('#navLinks');
   if (burger && links) {
@@ -139,29 +157,34 @@
   /* ---- portal "Access System" opens the AEDi assistant ------------------ */
   const access = $('#portalAccess');
 
-  /* ---- Bulletproof sticky marquee banner on scroll ---------------------- */
+  /* ---- Bulletproof sticky marquee banner on scroll (cached metrics, 0 reflow) */
   const mq = document.querySelector('.marquee.marquee-sticky');
   if (mq) {
     const ph = document.createElement('div');
     ph.style.display = 'none';
     mq.parentNode.insertBefore(ph, mq);
     const navEl = document.getElementById('nav');
-    const onScrollMq = () => {
-      const navH = navEl ? navEl.offsetHeight : 76;
-      const triggerY = ph.style.display === 'none'
-        ? mq.getBoundingClientRect().top + window.scrollY - navH
-        : ph.getBoundingClientRect().top + window.scrollY - navH;
-      if (window.scrollY >= triggerY) {
-        if (ph.style.display === 'none') {
-          ph.style.height = mq.offsetHeight + 'px';
-          ph.style.display = 'block';
-          mq.style.position = 'fixed';
-          mq.style.top = navH + 'px';
-          mq.style.left = '0';
-          mq.style.right = '0';
-          mq.style.zIndex = '800';
-        }
-      } else if (ph.style.display !== 'none') {
+    let mqPinned = false, mqNavH = 76, mqHeight = 52, mqTriggerY = 0, mqRaf = 0;
+    const measureMq = () => {
+      mqNavH = navEl ? navEl.offsetHeight : 76;
+      const ref = mqPinned ? ph : mq;
+      mqHeight = mq.offsetHeight || mqHeight;
+      mqTriggerY = ref.getBoundingClientRect().top + window.scrollY - mqNavH;
+    };
+    const applyMq = () => {
+      mqRaf = 0;
+      const shouldPin = window.scrollY >= mqTriggerY;
+      if (shouldPin && !mqPinned) {
+        mqPinned = true;
+        ph.style.height = mqHeight + 'px';
+        ph.style.display = 'block';
+        mq.style.position = 'fixed';
+        mq.style.top = mqNavH + 'px';
+        mq.style.left = '0';
+        mq.style.right = '0';
+        mq.style.zIndex = '800';
+      } else if (!shouldPin && mqPinned) {
+        mqPinned = false;
         ph.style.display = 'none';
         mq.style.position = '';
         mq.style.top = '';
@@ -170,9 +193,12 @@
         mq.style.zIndex = '';
       }
     };
+    const onScrollMq = () => { if (!mqRaf) mqRaf = requestAnimationFrame(applyMq); };
+    measureMq();
+    applyMq();
     window.addEventListener('scroll', onScrollMq, { passive: true });
-    window.addEventListener('resize', onScrollMq, { passive: true });
-    onScrollMq();
+    window.addEventListener('resize', () => { measureMq(); applyMq(); }, { passive: true });
+    window.addEventListener('load', () => { measureMq(); applyMq(); }, { once: true });
   }
   if (access) access.addEventListener('click', (e) => {
     e.preventDefault();
