@@ -212,6 +212,7 @@ export function footer() {
       <p>© <span data-year>2026</span> ${SITE.legal}. All rights reserved. · ${SITE.policy}</p>
       <p>Built Native-AI · <a href="${SITE.origin}/humans.txt">humans.txt</a> · ${SITE.origin.replace('https://','')} · also at <a href="${SITE.sister}" rel="me">ionity.today</a></p>
     </div>
+    <p class="foot-legal-hub" style="margin-top:.9rem;padding-top:.8rem;border-top:1px solid rgba(255,255,255,.12);display:flex;flex-wrap:wrap;justify-content:center;gap:.35rem .9rem;font-size:.74rem;text-align:center;"><span style="letter-spacing:.14em;text-transform:uppercase;opacity:.7;font-weight:700">Ionity Legal</span><a href="https://license.ionity.co.za/">Licence AED 900</a> <a href="https://policy.ionity.co.za/">Policy 986 AED</a> <a href="https://compliance.ionity.co.za/">Compliance</a> <a href="https://governance.ionity.co.za/">Governance</a> <a href="https://popia.ionity.co.za/">POPIA</a> <a href="https://gdpr.ionity.co.za/">GDPR</a> <a href="https://legal.ionity.co.za/">Legal</a> <a href="https://terms.ionity.co.za/">Terms</a><a href="https://www.ionity.co.za/" rel="me">www.ionity.co.za</a></p>
     <p class="foot-center">Ionity Global</p>
   </div>
 </footer>
