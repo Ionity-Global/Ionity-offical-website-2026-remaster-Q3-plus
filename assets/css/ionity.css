@@ -2393,15 +2393,16 @@ canvas#aether-matrix {
   }
 }
 
-/* Disclaimers (footer + standalone page) — readable, inline links (27 Dec 2026) */
-.foot .foot-disclaimer { max-width:1040px; margin:1.5rem auto .5rem; padding:.95rem 1.15rem; border:1px solid rgba(125,211,252,.24); border-radius:14px; background:rgba(10,22,48,.55); font-size:.83rem; line-height:1.68; color:rgba(230,238,255,.94); text-align:left; }
+/* Disclaimers (footer + standalone page) — compact strip (27 Dec 2026, v214) */
+.foot .foot-disclaimer { max-width:1040px; margin:1.1rem auto .35rem; padding:.55rem .85rem; border:1px solid rgba(255,255,255,.07); border-radius:10px; background:rgba(255,255,255,.025); font-size:.64rem; line-height:1.5; color:rgba(210,222,242,.62); text-align:left; }
 .foot .foot-disclaimer p { margin:0; font-size:inherit; line-height:inherit; color:inherit; font-family:var(--f-sans, 'Inter', system-ui, sans-serif); letter-spacing:0; }
-.foot .foot-disclaimer strong { color:#ffffff; font-weight:700; }
-.foot .foot-disclaimer .fd-links { margin-top:.55rem; display:flex; flex-wrap:wrap; align-items:center; gap:.3rem .7rem; font-size:.8rem; }
-.foot .foot-disclaimer .fd-links a { display:inline !important; padding:0 !important; margin:0; width:auto; font-size:.8rem !important; line-height:1.45; color:#7dd3fc !important; text-decoration:underline; text-underline-offset:2px; font-family:var(--f-mono, ui-monospace, monospace); letter-spacing:.02em; font-weight:600; }
-.foot .foot-disclaimer .fd-links a:hover { color:#ffffff !important; padding-left:0 !important; }
-.foot .foot-disclaimer .fd-links span { color:rgba(230,238,255,.45); }
-@media (max-width:620px){ .foot .foot-disclaimer { font-size:.8rem; padding:.85rem .95rem; } .foot .foot-disclaimer .fd-links { gap:.25rem .55rem; } }
+.foot .foot-disclaimer strong { color:rgba(230,238,255,.8); font-weight:600; }
+.foot .foot-disclaimer a { color:rgba(125,211,252,.72); }
+.foot .foot-disclaimer .fd-links { margin-top:.3rem; display:flex; flex-wrap:wrap; align-items:center; gap:.2rem .6rem; font-size:.62rem; }
+.foot .foot-disclaimer .fd-links a { display:inline !important; padding:0 !important; margin:0; width:auto; font-size:.62rem !important; line-height:1.4; color:rgba(125,211,252,.75) !important; text-decoration:underline; text-underline-offset:2px; font-family:var(--f-mono, ui-monospace, monospace); letter-spacing:.02em; font-weight:500; }
+.foot .foot-disclaimer .fd-links a:hover { color:#fff !important; }
+.foot .foot-disclaimer .fd-links span { color:rgba(210,222,242,.35); }
+@media (max-width:620px){ .foot .foot-disclaimer { font-size:.62rem; padding:.5rem .7rem; } .foot .foot-disclaimer .fd-links { gap:.18rem .5rem; } }
 .disc-page h2 { margin-top:1.8rem; font-size:1.25rem; }
 .disc-page p, .disc-page li { font-size:.95rem; line-height:1.7; opacity:.9; }
 .disc-page ul { margin:.6rem 0 1rem 1.1rem; }
