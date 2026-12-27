@@ -177,6 +177,7 @@
 - [Offshore AI Development from South Africa: Cost, Time Zones, Skills & Compliance (2027)](https://ionity.co.za/insights/offshore-ai-development-south-africa/): Why companies in the US, UK, Europe, Australia and the Gulf outsource AI, MCP and software development to South Africa: senior talent, favourable rates, 1–2 hour UK overlap, strong English, data-protection awareness and local cloud regions.
 
 ## AI Services, Local AI Help, AI Engineers & Software Development (added 2026-12-27)
+- [How We Work | AI and Software Delivery Process — Ionity Global](https://ionity.co.za/how-we-work/): Our six-step delivery process: free discovery call, fixed-scope proposal, measured pilot, secure build, launch and handover, then optional support. No lock-in.
 
 - [AI Services South Africa | AI Agents and MCP — Ionity Global](https://ionity.co.za/services/ai-services/): AI services in South Africa: AI audits, custom MCP servers, AI agents, WhatsApp onboarding, RAG assistants and private local AI. Fixed-scope, POPIA-aware.
 - [Local AI Help Near Me | Private Offline AI — Ionity Global](https://ionity.co.za/services/local-ai-help/): Local AI help in South Africa: we set up private AI on your own PCs with Ollama or LM Studio, connect your documents and train your team. On-site in Gauteng.

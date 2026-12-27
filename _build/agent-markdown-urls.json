@@ -503,5 +503,10 @@
     "slug": "ai-technology-stack",
     "md": "https://ionity.co.za/markdown/ai-technology-stack.md",
     "canonical": "https://ionity.co.za/ai-technology-stack/"
+  },
+  {
+    "slug": "how-we-work",
+    "md": "https://ionity.co.za/markdown/how-we-work.md",
+    "canonical": "https://ionity.co.za/how-we-work/"
   }
 ]

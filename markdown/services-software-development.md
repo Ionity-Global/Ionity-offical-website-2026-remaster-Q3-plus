@@ -5,7 +5,7 @@
 > **Publisher:** Ionity Global (Pty) Ltd · Roodepoort, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
 > **Last updated:** 2026-12-24 · Policy 986 AED
 
-Software Development · Web apps, APIs, cloud &amp; AI
+Software Development · Web apps, APIs, cloud & AI
 
 **Ionity Global is a South African custom software development company in Centurion, Gauteng.** We design, build and maintain web applications and portals, APIs and integrations, internal dashboards, workflow automation and AI-enabled features such as MCP servers, agents and RAG assistants. Our stack is modern and pragmatic — React, TypeScript, Node, Python, Rust, Cloudflare Workers, Firebase and Google Cloud (including africa-south1) — with CI/CD, security, documentation and handover built into every project.
 

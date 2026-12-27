@@ -99,6 +99,7 @@ Pillar 08 · AI Services & Stack
 [### Hire an AI Engineer Hire a senior AI engineer in South Africa: MCP servers, RAG pipelines, AI agents, evaluations, local LLM deployment, AIoT and cloud.](https://ionity.co.za/hire-ai-engineer/)
 [### Software Development Custom software development in South Africa by Ionity Global: web apps and portals, APIs and integrations, internal tools and dashboards, AI and MCP features, workflow automation, hosting and maintenance — built with modern web, cloud and AI engineering..](https://ionity.co.za/services/software-development/)
 [### AI Technology Stack The Ionity Global AI technology stack explained: frontier and open-weight models, MCP servers, RAG and vector search, AI agents, Ollama/llama.cpp/vLLM local LLMs, Cloudflare Workers, Firebase, Google Cloud africa-south1, edge AI hardware, OAuth 2.1 and POPIA-aware governance..](https://ionity.co.za/ai-technology-stack/)
+[### How We Work Our six-step delivery process: free discovery call, fixed-scope proposal, measured pilot, secure build, launch and handover, then optional support.](https://ionity.co.za/how-we-work/)
 
 ---
 

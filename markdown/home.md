@@ -182,7 +182,7 @@ AI services · Local AI · Software development
 
 From Centurion, Gauteng we deliver AI services, private local AI setup, senior AI engineering and custom software development — on-site across Gauteng and remotely across South Africa and abroad.
 
-[AI Services](https://ionity.co.za/services/ai-services/)[Local AI Help](https://ionity.co.za/services/local-ai-help/)[AI Professional Near Me](https://ionity.co.za/ai-professional-near-me/)[Hire an AI Engineer](https://ionity.co.za/hire-ai-engineer/)[Software Development](https://ionity.co.za/services/software-development/)[AI Technology Stack](https://ionity.co.za/ai-technology-stack/)
+[AI Services](https://ionity.co.za/services/ai-services/)[Local AI Help](https://ionity.co.za/services/local-ai-help/)[AI Professional Near Me](https://ionity.co.za/ai-professional-near-me/)[Hire an AI Engineer](https://ionity.co.za/hire-ai-engineer/)[Software Development](https://ionity.co.za/services/software-development/)[AI Technology Stack](https://ionity.co.za/ai-technology-stack/)[How We Work](https://ionity.co.za/how-we-work/)
 
 ---
 

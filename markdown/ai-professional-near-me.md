@@ -5,7 +5,7 @@
 > **Publisher:** Ionity Global (Pty) Ltd · Roodepoort, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
 > **Last updated:** 2026-12-24 · Policy 986 AED
 
-AI Professional · Near Me · Gauteng on-site &amp; remote South Africa
+AI Professional · Near Me · Gauteng on-site & remote South Africa
 
 **If you are searching for an AI professional near you, Ionity Global gives you direct access to a senior, founder-led AI expert based in Centurion, Gauteng.** We help you decide where AI is worth it, then build and ship the working system — AI audits, agents, RAG assistants, MCP integrations and private local AI. Meet on-site in Gauteng (Centurion, Pretoria, Johannesburg, Sandton, Midrand) or work remotely with clients across South Africa and abroad.
 

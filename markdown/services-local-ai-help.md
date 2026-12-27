@@ -5,7 +5,7 @@
 > **Publisher:** Ionity Global (Pty) Ltd · Roodepoort, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
 > **Last updated:** 2026-12-24 · Policy 986 AED
 
-Local AI Help · Private, offline &amp; on-premise AI
+Local AI Help · Private, offline & on-premise AI
 
 **Local AI help means getting AI running privately on your own computers instead of sending your data to a cloud service.** Ionity Global helps South African firms install, configure and actually use local AI: choosing the right open model for your hardware, setting up Ollama, LM Studio, llama.cpp or vLLM, building a private assistant over your documents, and training your team. We come on-site in Gauteng (Centurion, Pretoria, Johannesburg, Sandton, Midrand) and help remotely anywhere in South Africa.
 

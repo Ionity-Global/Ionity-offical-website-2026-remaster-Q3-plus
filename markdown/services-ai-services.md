@@ -5,7 +5,7 @@
 > **Publisher:** Ionity Global (Pty) Ltd · Roodepoort, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
 > **Last updated:** 2026-12-24 · Policy 986 AED
 
-AI Services · South Africa &amp; Global · Fixed-scope delivery
+AI Services · South Africa & Global · Fixed-scope delivery
 
 **Ionity Global is a South African Native-AI company that delivers AI services end to end:** AI strategy and opportunity audits, custom Model Context Protocol (MCP) servers, AI agents and copilots, WhatsApp AI onboarding with document OCR, private RAG knowledge assistants, local and offline AI, AIoT and edge AI, AI security testing and AI visibility (AEO). Every engagement is senior-led, scoped in phases with a fixed-price proposal, POPIA-aware, and handed over with the code and documentation in your own accounts.
 

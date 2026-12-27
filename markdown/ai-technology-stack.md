@@ -5,7 +5,7 @@
 > **Publisher:** Ionity Global (Pty) Ltd · Roodepoort, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
 > **Last updated:** 2026-12-24 · Policy 986 AED
 
-AI Stack · Architecture, tools &amp; governance
+AI Stack · Architecture, tools & governance
 
 **Ionity Global runs a model-agnostic, security-first AI stack.** Interfaces and models: Claude, ChatGPT, Gemini and open-weight Llama, Qwen, Gemma and Mistral via Ollama, llama.cpp or vLLM. Orchestration: MCP servers, tool calling and agents with guardrails. Knowledge: RAG with vector search, OCR and citations. Data and cloud: Cloudflare Workers, D1, KV and R2; Firebase Auth, Firestore and Hosting; Google Cloud including Johannesburg (africa-south1). Edge: ESP32-S3, Raspberry Pi, Hailo and NVIDIA Jetson. Governance: OAuth 2.1/OIDC, audit logging, human approval points and POPIA-aware data handling.
 
@@ -36,6 +36,19 @@ The Model Context Protocol (MCP) is an open standard that lets AI assistants suc
 ## What a typical architecture looks like
 
 Users interact through a web app, WhatsApp or an AI assistant. Requests pass through authentication and rate limiting, reach an MCP or API layer that enforces permissions, and retrieve context from RAG over your documents. Models (cloud or local) produce a grounded answer; every tool call and decision is logged. Hosting is chosen per need: Cloudflare Workers at the edge, Firebase/Google Cloud with data residency in Johannesburg, or local servers for confidential data.
+
+## Our delivery process
+
+Great AI systems come from a disciplined process. Every Ionity engagement runs through six clear steps — **discovery call → fixed-scope proposal → measured pilot → build & harden → launch & handover → support** — with acceptance criteria and a fixed price at each phase. [See how we work in detail](https://ionity.co.za/how-we-work/).
+
+| Step | What happens |
+| --- | --- |
+| **1. Discovery call** | A free 30-minute call to understand your workflows, data, tools and constraints. We tell you honestly where AI helps — and where it does not. |
+| **2. Fixed-scope proposal** | We define the deliverable, timeline, acceptance criteria and a fixed price. No open-ended hourly surprises. |
+| **3. Pilot** | One high-value workflow is built and tested against clear success metrics, usually in weeks rather than months. |
+| **4. Build & harden** | The production system: integrations, security review, authentication, audit logging, evaluation sets and documentation. |
+| **5. Launch & handover** | We deploy to your accounts, train your team and walk through the architecture, runbooks and support process. |
+| **6. Support & improvement** | Optional monthly support: monitoring, model updates, new workflows and continuous improvement. |
 
 ## Frequently Asked Questions
 

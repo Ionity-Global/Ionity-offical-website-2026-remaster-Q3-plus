@@ -5,7 +5,7 @@
 > **Publisher:** Ionity Global (Pty) Ltd · Roodepoort, Gauteng, South Africa · [ionity.co.za](https://ionity.co.za/) · independent of IONITY GmbH European EV charging  
 > **Last updated:** 2026-12-24 · Policy 986 AED
 
-Hire an AI Engineer · South Africa &amp; remote · Senior only
+Hire an AI Engineer · South Africa & remote · Senior only
 
 **To hire an AI engineer in South Africa, start with a fixed-scope discovery or pilot, then scale to a production build.** Ionity Global's AI engineers build model-agnostic AI systems — MCP servers, RAG pipelines with vector search, agent workflows with guardrails, local and offline LLM deployments, and AIoT/edge inference. We work in Python, TypeScript, Rust and SQL on Cloudflare, Firebase and Google Cloud (including africa-south1 in Johannesburg), keeping all code and infrastructure in your accounts.
 

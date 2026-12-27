@@ -100,19 +100,76 @@ Managed enterprise & team rollout · Contact Ionity Global for more information 
 
 Ionity Notify · Executive Desktop Overlay, WhatsApp Bridge & Gmail Tasker
 
-08 — Key-View by Ionity Global
+*
 
-## Key-View 1.2.0. Your keys, at a glance.
+08 - Key-View by Ionity Global
 
-A lightweight desktop security orb for Windows and Linux that maps your local API keys, shadow AI tools, and security score — 100% private and local; secrets are never exposed.
+## Key-View 1.3.0. **Your keys, at a glance.**
 
-[Download](https://github.com/Ionity-Global-Pty-Ltd/Key-View/releases/latest)
+Floating throw-and-bounce KEYS orb for Windows and Linux: smart detection of API & AI keys, SSH keys, certificates, .env files, localhost services, Shadow-AI tools and CLI connectors - scored locally, never shown.
 
-Free & open source under the MIT License — Windows (.zip) and Linux (.deb / .tar.gz) installers with hicolor icon pack and .desktop launcher. Live at key-view.ionity.co.za (alias: key-scan.ionity.co.za). Verify downloads against SHA256SUMS.txt.
+- v1.3.0 - Shadow AI & Posture
+- MIT License
+- License AED 900 - Policy 986 AED
+- Windows - Linux
+- 70 unit tests
+- 100% Local - 0 Telemetry
 
-[key-view.ionity.co.za — Key-View by Ionity Global](https://key-view.ionity.co.za/)
+[Download - Windows & Linux](https://github.com/Ionity-Global-Pty-Ltd/Key-View/releases/latest)
+[Open key-view.ionity.co.za](https://key-view.ionity.co.za/)
+[GitHub](https://github.com/Ionity-Global-Pty-Ltd/Key-View)
 
-Key-View by Ionity Global — key-view.ionity.co.za
+Open source under the MIT License (Key-View core). Windows `.zip` and Linux `.deb` / `.tar.gz` with hicolor icon pack and `.desktop` launcher. Also at [key-scan.ionity.co.za](https://key-scan.ionity.co.za/). Verify downloads against `SHA256SUMS.txt`.
+
+### **Floating KEYS orb
+
+Always-on-top orb with live counts. Drag it or flick it - it bounces off the desktop edges and remembers its spot.
+
+### **Smart detection
+
+29 AI providers and 20+ token shapes by value, across User, Machine and Session scopes - even with plain variable names.
+
+### **Posture score (A-F)
+
+0-100 hygiene score flagging machine-scope secrets, unencrypted SSH keys, expiring certs, LAN-exposed ports and .env files.
+
+### **Shadow-AI + localhost
+
+Assistants, agent IDEs, local runtimes with models, provider keys and localhost services - with or without network access.
+
+### **SSH, certs & .env
+
+OpenSSH fingerprints, Windows store & local certificates, and .env variable names only - PFX never unlocked, values never shown.
+
+### **Neuromathway GAT
+
+Static Neuro-Symbolic engine combining symbolic rules, vector similarity and 1-hop Graph Attention to rank what matters.
+
+### **Activity log
+
+Persistent JSONL history with status, description and uptime for every connection, opened port and removed key.
+
+### **Audit & POPIA SFT
+
+One command writes a sanitised Markdown report (`--report`) or POPIA de-identified JSONL pairs for LoRA/QLoRA (`--export-sft`).
+
+#### MCP server - 8 tools
+
+`KeyView.App.exe --mcp` exposes metadata-only JSON-RPC tools for Claude Code, OpenCode and Ionity Fusion: `keyview_scan`, `keyview_posture`, `keyview_localhost`, `keyview_ai_footprint`, `keyview_cli_connectors`, `keyview_activity_log`, `keyview_neuromathway`, `keyview_export_sft`.
+
+#### mcp.json
+
+{
+"mcpServers": {
+"key-view": {
+"command": "C:\Program Files\Key-View\KeyView.App.exe",
+"args": ["--mcp"]
+}
+}
+}
+
+Key-View by Ionity Global - Building Tomorrow, Today. Proudly South African.
+[Release v1.3.0](https://github.com/Ionity-Global-Pty-Ltd/Key-View/releases/tag/v1.3.0) - [Open Source Certificate](https://github.com/Ionity-Global-Pty-Ltd/Key-View/blob/main/OPEN-SOURCE-CERTIFICATE.md)
 
 10 – IONITY SPLITZ — Unified Alphanumeric Text Protocol
 
@@ -193,7 +250,7 @@ Coming Soon — nft.ionity.co.za
 
 IONITY NFT is currently in final readiness. Non-custodial: no keys or seed phrases are ever requested. Every token metadata record carries author credit to Johan Wilhelm van Antwerp // Antwerp Designs ~ Ionity Global (Pty) Ltd under Policy 986 AED v7.3.1, License AED 900 and RTP-NFT. Building Tomorrow, Today — Proudly South African.
 
-******nft.ionity.co.za — IONITY NFT · Coming Soon
+*****nft.ionity.co.za — IONITY NFT · Coming Soon
 
 Coming Soon
 
