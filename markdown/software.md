@@ -259,3 +259,64 @@ IONITY NFT with AEDi — nft.ionity.co.za (Coming Soon)
 ---
 
 _Canonical HTML page: https://ionity.co.za/software/ · Agent guide: https://ionity.co.za/agents.md · Markdown directory: https://ionity.co.za/markdown/index.md_
+
+
+---
+
+9a · Resize — Free Image Toolkit, On-Device & Micro-AI
+
+## Resize. Images, made lighter — without leaving the browser.
+
+A free, browser-only image toolkit: **Resize & Compress** (keep quality or shrink hard), **Convert** (JPG, PNG, WebP, AVIF, HEIC, SVG) and **Make Transparent** (cut a background out with the built-in **micro-AI**). Crop, rotate, add a favicon pack, and batch dozens of files at once. No sign-in. Images never leave your device.
+
+Free · Browser-only
+On-device · micro-AI
+v1.0.0
+
+[Open resize.ionity.co.za](https://resize.ionity.co.za/)
+
+Free · Browser-only image tools by Ionity Global (Pty) Ltd — files processed on your device, never uploaded — Policy 986 AED.
+
+[Resize — resize.ionity.co.za](https://resize.ionity.co.za/)
+
+---
+
+9b · Convert — Free Document Converter, On-Device
+
+## Convert. Documents, both ways — in your browser.
+
+A free, browser-only file converter: **Word to PDF** and **PDF to Word**, **DOCX to Markdown**, **CSV to JSON**, **Images to PDF**, and **OCR** for scanned pages. Pick a tool, drop a file, download the result. No sign-in. Documents never leave your device.
+
+Free · Browser-only
+On-device · no upload
+v1.0.0
+
+[Open convert.ionity.co.za](https://convert.ionity.co.za/)
+
+Free · Browser-only document tools by Ionity Global (Pty) Ltd — files processed on your device, never uploaded — Policy 986 AED.
+
+[Convert — convert.ionity.co.za](https://convert.ionity.co.za/)
+
+---
+
+9c · Encode — Free Encoder, Hashes & Ciphers, On-Device
+
+## Encode. Every hash, cipher & code — on your device.
+
+A free, browser-only encoder and hashing toolkit: **Base64** any file, **SHA-256, SHA-512, SHA-3, BLAKE2** digests, **AES-GCM** encryption, **JWT** inspection, **QR** codes and **Data URIs**. Nothing is sent to a server. No sign-in. Works offline once loaded.
+
+Free · Browser-only
+On-device · offline-ready
+v1.0.0
+
+[Open encode.ionity.co.za](https://encode.ionity.co.za/)
+
+Free · Browser-only encoding & hashing tools by Ionity Global (Pty) Ltd — everything runs on your device — Policy 986 AED.
+
+[Encode — encode.ionity.co.za](https://encode.ionity.co.za/)
+
+---
+
+Free in-browser toolkits — quick links
+
+Resize & compress · Image convert · Make transparent · Word → PDF · PDF → Word · Images → PDF · OCR · Base64 · SHA-256 · AES-GCM · JWT · Compress PDF · Merge & split · PDF → images · PDF → text

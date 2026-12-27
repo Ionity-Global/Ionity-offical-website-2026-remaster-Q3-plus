@@ -1,0 +1,104 @@
+/* ============================================================================
+   IONITY · software-toolkits.css — Resize / Convert / Encode quick links
+   (2026-12-27) · pairs with assets/js/software-toolkits.js
+   ========================================================================== */
+
+/* ---- quick-link pills: stand out, alive, pointer-following --------------- */
+.ion-quick {
+  --px: 50%; --py: 50%;
+  position: relative;
+  display: flex; flex-wrap: wrap; gap: .6rem; margin-top: 1.2rem;
+  isolation: isolate;
+}
+.ion-quick::before {                     /* light that follows the pointer across the row */
+  content: ""; position: absolute; inset: -18px -12px; border-radius: 26px; z-index: -1;
+  background: radial-gradient(340px circle at var(--px) var(--py), rgba(0,210,255,.16), transparent 62%);
+  opacity: 0; transition: opacity .35s var(--ease, ease);
+  pointer-events: none;
+}
+.ion-quick.is-hot::before { opacity: 1; }
+
+.ion-qpill {
+  --tx: 0px; --ty: 0px;
+  position: relative; display: inline-flex; align-items: center; gap: .5rem;
+  padding: .62rem 1.12rem; border-radius: 999px;
+  font-family: var(--f-mono, ui-monospace, monospace); font-size: .68rem; letter-spacing: .1em;
+  text-transform: uppercase; font-weight: 600; text-decoration: none; white-space: nowrap;
+  color: #fff;
+  background: linear-gradient(135deg, rgba(0,121,227,.28), rgba(0,210,255,.14));
+  border: 1px solid rgba(0,210,255,.42);
+  box-shadow: 0 0 0 rgba(0,210,255,0), inset 0 1px 0 rgba(255,255,255,.08);
+  -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px);
+  transition: transform .28s var(--ease-out, cubic-bezier(.2,.7,.2,1)), border-color .28s, box-shadow .28s, background .28s;
+  will-change: transform;
+}
+.ion-qpill::after {                      /* glossy sheen that sweeps on hover */
+  content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none;
+  background: linear-gradient(120deg, transparent 30%, rgba(255,255,255,.22) 50%, transparent 70%);
+  background-size: 220% 100%; background-position: 130% 0; opacity: 0;
+  transition: opacity .3s, background-position .7s var(--ease-out, ease);
+}
+.ion-qpill:hover, .ion-qpill:focus-visible {
+  border-color: var(--cyan, #00d2ff);
+  background: linear-gradient(135deg, rgba(0,121,227,.5), rgba(0,210,255,.28));
+  box-shadow: 0 10px 34px -14px rgba(0,210,255,.75), 0 0 26px -6px rgba(0,210,255,.55);
+  transform: translate3d(var(--tx), var(--ty), 0) scale(1.05);
+  outline: none;
+  z-index: 2;
+}
+.ion-qpill:hover::after, .ion-qpill:focus-visible::after { opacity: 1; background-position: -30% 0; }
+
+/* glow dot that chases the pointer inside the row */
+.ion-quick-glow {
+  position: absolute; left: 0; top: 0; width: 100%; height: 100%;
+  pointer-events: none; z-index: 1; opacity: 0; transition: opacity .3s;
+  background: radial-gradient(26px circle at var(--px) var(--py), rgba(0,210,255,.35), transparent 70%);
+  border-radius: 26px;
+}
+.ion-quick.is-hot .ion-quick-glow { opacity: 1; }
+
+/* ---- very soft cursor light (viewport-level) ----------------------------- */
+#ion-cursor-glow {
+  position: fixed; left: 0; top: 0; width: 240px; height: 240px; margin: -120px 0 0 -120px;
+  border-radius: 50%; pointer-events: none; z-index: 1; opacity: 0; transition: opacity .5s;
+  background: radial-gradient(circle, rgba(0,210,255,.10), rgba(0,210,255,.04) 42%, transparent 68%);
+  mix-blend-mode: screen;
+}
+#ion-cursor-glow.on { opacity: 1; }
+@media (prefers-reduced-motion: reduce), (pointer: coarse) {
+  #ion-cursor-glow { display: none; }
+  .ion-qpill { transition: none; }
+}
+
+/* ---- the three new product CTAs: a little louder than the rest ----------- */
+#resize .btn-primary, #convert .btn-primary, #encode .btn-primary {
+  padding: .82rem 1.45rem; font-size: .72rem; letter-spacing: .14em;
+  box-shadow: 0 8px 30px -10px rgba(0,210,255,.8), 0 0 0 1px rgba(255,255,255,.08) inset;
+  background-image: linear-gradient(120deg, var(--blue, #0079e3) 0%, var(--cyan, #00d2ff) 55%, #7b6ef0 125%);
+}
+#resize .btn-primary:hover, #convert .btn-primary:hover, #encode .btn-primary:hover {
+  box-shadow: 0 12px 44px -10px rgba(0,210,255,.95), 0 0 0 1px rgba(255,255,255,.14) inset;
+}
+
+/* ---- quick-links section heading spacing --------------------------------- */
+#toolkits-quick .section-head { max-width: 62ch; }
+#toolkits-quick .section-head h2 { margin-top: .5rem; }
+
+/* ---- scroll-rail "tabs" follow the pointer (rail is the ionity.co.za tab strip) */
+.scroll-rail { --ry: 50%; }
+.scroll-rail.is-live::before {             /* light on the rail that tracks the cursor */
+  content: ""; position: absolute; left: -8px; right: -8px; top: 0; height: 64px;
+  transform: translateY(calc(var(--ry) * 1% - 32px));
+  border-radius: 999px; pointer-events: none; z-index: -1;
+  background: radial-gradient(22px circle at 50% 50%, rgba(0,210,255,.28), transparent 70%);
+  transition: opacity .25s; opacity: 1;
+}
+.scroll-rail a { transition: transform .25s var(--ease-out, ease), background .25s, border-color .25s, box-shadow .25s; }
+.scroll-rail a.is-hot { transform: scale(1.55); border-color: var(--cyan, #00d2ff); box-shadow: 0 0 14px rgba(0,210,255,.75); background: rgba(0,210,255,.25); }
+.scroll-rail a.is-hot span { opacity: 1; transform: translateY(-50%) translateX(-4px); }
+.scroll-rail a:hover span { transform: translateY(-50%) translateX(-4px); }
+
+/* ---- reduced motion: no magnetic lean, no transform ---------------------- */
+@media (prefers-reduced-motion: reduce) {
+  .ion-qpill:hover, .ion-qpill:focus-visible { transform: none; }
+}
