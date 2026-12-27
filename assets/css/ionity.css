@@ -135,24 +135,22 @@ p  { color:var(--muted); }
    bright gradient pops cleanly without the dark rim */
 .statband .n, #edgeScore { filter:drop-shadow(0 0 8px rgba(0,210,255,.35)); }
 
-/* WHITE display headings only: a moving blue "digitification" shimmer + sparkle glow.
-   Coloured .grad-text / .warm-text spans re-assert their own gradient, so they're
-   untouched. Disabled under reduced-motion (headings render as plain white). */
+/* WHITE display headings: run the moving blue shimmer on hero h1 only (keeps h2 crisp white + glow without 8+ simultaneous CPU background-position repaints on /services/ & /software/) */
 @media (prefers-reduced-motion: no-preference) {
-  /* Two layers: the moving shimmer band on top of a solid white base. The base
-     guarantees the glyphs are always filled — previously the single no-repeat
-     gradient slid off the text for ~60% of each cycle and headings went blank. */
-  h1, h2 {
+  h1 {
     background-image:linear-gradient(100deg, #fff 0 42%, #bdeeff 47%, #1aa0ff 50%, #bdeeff 53%, #fff 58% 100%), linear-gradient(#fff, #fff);
     background-size:260% 100%, 100% 100%; background-repeat:no-repeat;
     background-position:165% 0, 0 0;
     -webkit-background-clip:text; background-clip:text; -webkit-text-fill-color:transparent; color:transparent;
-    animation:headDigit 7.5s linear infinite;
+    animation:headDigit 9.5s linear infinite;
     filter:drop-shadow(0 0 9px rgba(0,210,255,.20));
   }
-  h1 { animation-duration:9.5s; }
-  h1 .grad-text, h2 .grad-text { background-image:var(--grad-bi); background-size:100% 100%; background-position:0 0; animation:none; -webkit-text-fill-color:transparent; }
-  h1 .warm-text, h2 .warm-text { background-image:var(--grad-warm); background-size:100% 100%; background-position:0 0; animation:none; -webkit-text-fill-color:transparent; }
+  h2 {
+    color:#fff;
+    text-shadow:0 0 14px rgba(0,210,255,.18);
+  }
+  h1 .grad-text, h2 .grad-text { background-image:var(--grad-bi); background-size:100% 100%; background-position:0 0; animation:none; -webkit-text-fill-color:transparent; text-shadow:none; }
+  h1 .warm-text, h2 .warm-text { background-image:var(--grad-warm); background-size:100% 100%; background-position:0 0; animation:none; -webkit-text-fill-color:transparent; text-shadow:none; }
   @keyframes headDigit { from{ background-position:165% 0, 0 0; } to{ background-position:-165% 0, 0 0; } }
 }
 .orange { color:var(--orange); }
@@ -1908,22 +1906,26 @@ section.wrap.svc-group .card:hover {
 }
 
 
-/* Bright NEON orange first word with animated glare on Services cards */
+/* Bright NEON orange first word — keeps full neon glow at zero idle CPU cost; shimmers on card hover instead of 21 cards repainting 60fps nonstop */
 .svc-lead-word {
   display: inline-block;
-  background-image:
-    linear-gradient(105deg, #ff8800 0 38%, #ffc400 45%, #ffffff 50%, #ffc400 55%, #ff8800 62% 100%),
-    linear-gradient(90deg, #ff7b00, #ffa200);
-  background-size: 260% 100%, 100% 100%;
+  background-image: linear-gradient(90deg, #ff7b00, #ffb020);
+  background-size: 100% 100%;
   background-repeat: no-repeat;
-  background-position: 165% 0, 0 0;
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
   -webkit-text-fill-color: transparent;
   text-shadow: none;
-  filter: drop-shadow(0 0 10px rgba(255, 136, 0, 0.85)) drop-shadow(0 0 22px rgba(255, 162, 0, 0.45));
-  animation: headDigit 5.2s linear infinite;
+  filter: drop-shadow(0 0 10px rgba(255, 136, 0, 0.80));
+}
+section.wrap.svc-group .card:hover .svc-lead-word {
+  background-image:
+    linear-gradient(105deg, #ff8800 0 38%, #ffc400 45%, #ffffff 50%, #ffc400 55%, #ff8800 62% 100%),
+    linear-gradient(90deg, #ff7b00, #ffa200);
+  background-size: 260% 100%, 100% 100%;
+  filter: drop-shadow(0 0 12px rgba(255, 136, 0, 0.90)) drop-shadow(0 0 22px rgba(255, 162, 0, 0.45));
+  animation: headDigit 2.2s linear infinite;
 }
 
 
@@ -1955,7 +1957,6 @@ section.wrap.svc-group .card > .tag-row {
   opacity: 0.14;
   -webkit-mask-image: linear-gradient(115deg, transparent 5%, rgba(0, 0, 0, 0.75) 48%, #000 100%);
   mask-image: linear-gradient(115deg, transparent 5%, rgba(0, 0, 0, 0.75) 48%, #000 100%);
-  filter: drop-shadow(0 0 14px rgba(0, 210, 255, 0.4));
   transition: opacity 0.35s ease, transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), color 0.35s ease;
 }
 section.wrap.svc-group .card:hover .svc-card-bg {
@@ -1972,9 +1973,9 @@ section.wrap.svc-group .card:hover .svc-card-bg {
 .ion-tilt-block {
   position: relative;
   transform-style: preserve-3d;
-  will-change: transform;
-  backdrop-filter: blur(18px) saturate(135%);
-  -webkit-backdrop-filter: blur(18px) saturate(135%);
+  contain: layout style;
+  backdrop-filter: blur(10px) saturate(135%);
+  -webkit-backdrop-filter: blur(10px) saturate(135%);
   box-shadow:
     0 22px 50px rgba(0, 0, 0, 0.56),
     0 0 26px rgba(0, 210, 255, 0.08),

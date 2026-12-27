@@ -331,33 +331,60 @@
     let active = false;
     let rafId = 0;
 
+    // Cache layout boxes so mousemove never triggers 25+ forced layout reflows on /services/
+    function measureAll() {
+      const sx = window.scrollX || 0;
+      const sy = window.scrollY || 0;
+      for (const it of items) {
+        const r = it.el.getBoundingClientRect();
+        it.left = r.left + sx;
+        it.top = r.top + sy;
+        it.w = r.width;
+        it.h = r.height;
+      }
+    }
+    measureAll();
+    window.addEventListener('resize', measureAll, { passive: true });
+    window.addEventListener('load', measureAll, { once: true });
+
     function step() {
       let moving = false;
       const vw = window.innerWidth || 1;
       const vh = window.innerHeight || 1;
+      const scrollX = window.scrollX || 0;
+      const scrollY = window.scrollY || 0;
 
       for (const it of items) {
         if (!it.visible) continue;
         if (it.el.classList.contains('reveal') && !it.el.classList.contains('in')) continue;
-        const rect = it.el.getBoundingClientRect();
-        if (rect.width === 0 || rect.height === 0) continue;
+        if (!it.w || !it.h) {
+          const r = it.el.getBoundingClientRect();
+          it.left = r.left + scrollX;
+          it.top = r.top + scrollY;
+          it.w = r.width;
+          it.h = r.height;
+          if (!it.w || !it.h) continue;
+        }
 
-        const cx = rect.left + rect.width * 0.5;
-        const cy = rect.top + rect.height * 0.5;
+        const rLeft = it.left - scrollX;
+        const rTop = it.top - scrollY;
+        const rRight = rLeft + it.w;
+        const rBottom = rTop + it.h;
+        const cx = rLeft + it.w * 0.5;
+        const cy = rTop + it.h * 0.5;
         const dx = mouseX - cx;
         const dy = mouseY - cy;
         const dist = Math.hypot(dx, dy);
-        const radius = Math.max(vw, vh) * 0.72;
+        const radius = Math.max(vw, vh) * 0.65;
 
         if (active && dist < radius) {
-          // Attenuate smoothly with distance; strongest when cursor is over or right next to block (just like SSO video)
           const inside =
-            mouseX >= rect.left && mouseX <= rect.right &&
-            mouseY >= rect.top && mouseY <= rect.bottom;
+            mouseX >= rLeft && mouseX <= rRight &&
+            mouseY >= rTop && mouseY <= rBottom;
           const falloff = inside ? 1 : Math.pow(Math.max(0, 1 - dist / radius), 1.35) * 0.72;
 
-          const nx = Math.max(-1.25, Math.min(1.25, dx / (rect.width * 0.6 + 140)));
-          const ny = Math.max(-1.25, Math.min(1.25, dy / (rect.height * 0.6 + 140)));
+          const nx = Math.max(-1.25, Math.min(1.25, dx / (it.w * 0.6 + 140)));
+          const ny = Math.max(-1.25, Math.min(1.25, dy / (it.h * 0.6 + 140)));
 
           it.try_ = nx * it.maxDeg * falloff;
           it.trx = -ny * it.maxDeg * falloff;
@@ -365,8 +392,8 @@
           it.tsy = it.maxShift ? ny * it.maxShift * falloff : 0;
 
           // Specular light & glowing edge position (% across element)
-          it.tgx = Math.max(-15, Math.min(115, ((mouseX - rect.left) / rect.width) * 100));
-          it.tgy = Math.max(-15, Math.min(115, ((mouseY - rect.top) / rect.height) * 100));
+          it.tgx = Math.max(-15, Math.min(115, ((mouseX - rLeft) / it.w) * 100));
+          it.tgy = Math.max(-15, Math.min(115, ((mouseY - rTop) / it.h) * 100));
         } else {
           it.trx = 0;
           it.try_ = 0;
