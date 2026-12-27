@@ -1,4 +1,4 @@
-﻿# The DOME · One Suite — Ionity Global
+# The DOME · One Suite — Ionity Global
 
 > **Source:** https://ionity.co.za/suite-dome/  
 > **Summary:** The DOME (One Suite) by Ionity Global is a 3D five-strata workstation control room unifying process/port relationship graphs, venv/uv/conda/Node/Compose environments, offline AEDi local AI, OCR/PDF extraction, predictive run analytics, and live Windows fan curves powered by FANZi IO-nity.  

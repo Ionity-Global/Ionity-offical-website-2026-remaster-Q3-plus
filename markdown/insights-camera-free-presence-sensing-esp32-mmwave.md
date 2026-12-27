@@ -1,4 +1,4 @@
-﻿# Camera-Free Presence Telemetry: Wi-Fi CSI & 24GHz mmWave vs. Optical Vision
+# Camera-Free Presence Telemetry: Wi-Fi CSI & 24GHz mmWave vs. Optical Vision
 
 > **Source:** https://ionity.co.za/insights/camera-free-presence-sensing-esp32-mmwave/  
 > **Summary:** Why radio-frequency presence sensing with ESP32-S3 Wi-Fi CSI and 24 GHz mmWave radar is replacing cameras for occupancy, utilisation and safety telemetry.  

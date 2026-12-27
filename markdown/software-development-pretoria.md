@@ -1,4 +1,4 @@
-﻿# Software Development Company in Pretoria
+# Software Development Company in Pretoria
 
 > **Source:** https://ionity.co.za/software-development-pretoria/  
 > **Summary:** Software development company in Pretoria: custom B2B software, AI automation, MCP servers, WhatsApp agents and cloud built by Ionity Global.  

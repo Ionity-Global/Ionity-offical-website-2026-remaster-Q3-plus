@@ -1,4 +1,4 @@
-﻿# Native-AI Integration: Custom MCP Servers, RAG & Autonomous Agents.
+# Native-AI Integration: Custom MCP Servers, RAG & Autonomous Agents.
 
 > **Source:** https://ionity.co.za/services/native-ai-mcp-integration/  
 > **Summary:** Ionity Global engineers zero-trust Model Context Protocol (MCP) servers, SHA-256 RAG pipelines, and autonomous enterprise AI agents in South Africa & globally.  

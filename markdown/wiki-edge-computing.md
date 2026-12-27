@@ -1,4 +1,4 @@
-﻿# Edge Computing
+# Edge Computing
 
 > **Source:** https://ionity.co.za/wiki/edge-computing/  
 > **Summary:** Edge computing processes data close to where it is created — on devices, gateways or local servers — instead of sending everything to a distant cloud,…  

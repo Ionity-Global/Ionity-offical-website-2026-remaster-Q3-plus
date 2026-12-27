@@ -1,4 +1,4 @@
-﻿# ECTA Section 13 Electronic Signatures
+# ECTA Section 13 Electronic Signatures
 
 > **Source:** https://ionity.co.za/wiki/ecta-section-13-electronic-signatures/  
 > **Summary:** Section 13 of South Africa  

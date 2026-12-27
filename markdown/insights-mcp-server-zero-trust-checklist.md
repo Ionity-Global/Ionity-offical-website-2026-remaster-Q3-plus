@@ -1,4 +1,4 @@
-﻿# Connecting Legacy ERPs & PostgreSQL to AI Agents Safely With Zero-Trust MCP Servers
+# Connecting Legacy ERPs & PostgreSQL to AI Agents Safely With Zero-Trust MCP Servers
 
 > **Source:** https://ionity.co.za/insights/mcp-server-zero-trust-checklist/  
 > **Summary:** Ten practical security controls to apply to Model Context Protocol servers before exposing enterprise databases, files or APIs to AI agents.  

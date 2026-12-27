@@ -1,4 +1,4 @@
-﻿# Software Development Company in Centurion
+# Software Development Company in Centurion
 
 > **Source:** https://ionity.co.za/software-development-centurion/  
 > **Summary:** Software development company in Centurion: custom B2B software, AI automation, MCP servers, WhatsApp agents and cloud built by Ionity Global.  

@@ -1,4 +1,4 @@
-﻿# AI Security Audits, Agent/MCP Red-Teaming & Cyber Defence.
+# AI Security Audits, Agent/MCP Red-Teaming & Cyber Defence.
 
 > **Source:** https://ionity.co.za/services/ai-security-red-teaming/  
 > **Summary:** Preemptive AI security red-teaming, indirect prompt-injection testing, MCP tool-abuse audits, and zero-trust guardrails engineered by Ionity Global.  

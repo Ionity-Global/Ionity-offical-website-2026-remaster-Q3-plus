@@ -1,4 +1,4 @@
-﻿# Let's build something unlike anything.
+# Let's build something unlike anything.
 
 > **Source:** https://ionity.co.za/contact/  
 > **Summary:** Scope an AI automation, WhatsApp KYC chatbot, custom B2B software, POPIA offline LLM or ESP32 Edge IoT project with Ionity Global in Roodepoort & Pretoria (+27 64 699 9877 · ai@ionity.today).  

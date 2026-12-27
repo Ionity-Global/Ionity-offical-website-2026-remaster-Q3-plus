@@ -1,4 +1,4 @@
-﻿# Measured Engineering Outcomes & Case Studies.
+# Measured Engineering Outcomes & Case Studies.
 
 > **Source:** https://ionity.co.za/case-studies/  
 > **Summary:** Measured engineering outcomes by Ionity Global (Pty) Ltd across Sovereign POPIA AI, Zero-Trust MCP servers, ESP32-S3 Edge AIoT hardware, and technical audits.  

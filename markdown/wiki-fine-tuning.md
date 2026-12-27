@@ -1,4 +1,4 @@
-﻿# Fine-Tuning (LLMs)
+# Fine-Tuning (LLMs)
 
 > **Source:** https://ionity.co.za/wiki/fine-tuning/  
 > **Summary:** Fine-tuning adapts a pre-trained language model to a specific style, format or narrow task by training it further on curated examples, changing the…  

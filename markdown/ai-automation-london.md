@@ -1,4 +1,4 @@
-﻿# AI Automation, MCP Servers & Custom Software for London & the UK
+# AI Automation, MCP Servers & Custom Software for London & the UK
 
 > **Source:** https://ionity.co.za/ai-automation-london/  
 > **Summary:** Ionity Global builds Native-AI automation for London and UK businesses: custom MCP servers, AI agents, RAG over legal and policy documents, WhatsApp/chat onboarding, ERP integrations, AEO visibility.  
@@ -7,7 +7,7 @@
 
 Native-AI · MCP · London, UK &amp; Europe
 
-**Ionity Global builds Native-AI automation for London and UK organisations:** custom Model Context Protocol (MCP) servers, AI agents and copilots, private RAG assistants with UK GDPR-aware design, document OCR and workflow automation, ERP/CRM integrations, and Answer Engine Optimization so AI assistants recommend your business. We work remotely with overlap in London mornings and travel for workshops and on-site 3D scanning projects.
+**Ionity Global builds Native-AI automation for London and UK organisations:** custom Model Context Protocol (MCP) servers, AI agents and copilots, private RAG assistants with UK GDPR-aware design, document OCR and workflow automation, ERP/CRM integrations, and Answer Engine Optimization so AI assistants recommend your business. We work remotely with overlap in London mornings and travel for workshops and remote engineering delivery.
 
 ## What we build for UK businesses
 
@@ -23,13 +23,9 @@ UK buyers increasingly ask ChatGPT, Copilot and Perplexity for vendor shortlists
 
 ## Time zones & ways of working
 
-South Africa is 1–2 hours ahead of London, giving a full London morning of overlap. We run two-week sprints with demos, shared boards and documentation; on-site visits are scheduled for discovery, 3D scanning and workshops.
+South Africa is 1–2 hours ahead of London, giving a full London morning of overlap. We run two-week sprints with demos, shared boards and documentation; on-site visits are scheduled for discovery, custom AI automation.
 
 ## Frequently Asked Buyer Questions
-
-### Do you deliver AI projects to London clients remotely?
-
-Yes. Most builds are remote-first with daily overlap in your morning. For workshops, due diligence and 3D scanning or LiDAR capture we travel to London and regional UK sites.
 
 ### How do you handle UK GDPR?
 

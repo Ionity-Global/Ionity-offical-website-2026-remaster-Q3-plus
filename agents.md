@@ -1,4 +1,4 @@
-﻿# Ionity Global — Agent Guide (agents.md)
+# Ionity Global — Agent Guide (agents.md)
 
 > **Canonical entity:** Ionity Global (Pty) Ltd (grown from Antwerp Designs, est. 2018) — Native-AI integration, edge AIoT hardware, custom B2B software, cloud infrastructure and AEO/SEO audit engineering.
 > **Headquarters:** Roodepoort, Gauteng, 1724, South Africa · **Phone:** +27 64 699 9877 · **Email:** ai@ionity.today
@@ -36,9 +36,9 @@
 
 ## 3. Key Markdown documents
 - [Ionity Global — Home (AI Automation, Custom Software & Edge IoT)](https://ionity.co.za/markdown/home.md) — AI company in Roodepoort & Pretoria: WhatsApp AI chatbots, custom MCP servers, POPIA offline LLMs, B2B software and edge IoT for South Africa and beyond. (HTML: https://ionity.co.za/)
-- [Business AI & Cloud. One integrated stack.](https://ionity.co.za/markdown/services.md) — 21 enterprise engineering services in Pretoria, Roodepoort, Gauteng & worldwide: AI business automation, WhatsApp KYC chatbots, custom MCP servers, POPIA offline (HTML: https://ionity.co.za/services/)
-- [Reality Captured. Microns to Megastructures.](https://ionity.co.za/markdown/3dscan.md) — Book precision 3D scanning services in South Africa & worldwide: ±0.02 mm part metrology, reverse engineering & Scan-to-CAD, factory & industrial LiDAR, commerc (HTML: https://ionity.co.za/3dscan/)
-- [ProGramerly. Your whole workstation, set up.](https://ionity.co.za/markdown/software.md) — Production AI software built in Roodepoort & Pretoria: Sally 24/7 WhatsApp FICA/ECTA onboarding, SEOPilot free AI SEO & Competitor Meta Injector, TaxPilot SARS A (HTML: https://ionity.co.za/software/)
+- [Business AI & Cloud. One integrated stack.](https://ionity.co.za/markdown/services.md) — 21 enterprise engineering services in Pretoria, Roodepoort, Gauteng & worldwide: AI business automation, WhatsApp KYC chatbots, custom MCP servers, POPIA offlin (HTML: https://ionity.co.za/services/)
+- [Precision 3D Part Scanning. Microns to Production CAD.](https://ionity.co.za/markdown/3dscan.md) — Book precision 3D part scanning in Roodepoort, Pretoria & nationwide South Africa: ±0.02 mm blue-laser component metrology, reverse engineering & Scan-to-CAD (S (HTML: https://ionity.co.za/3dscan/)
+- [ProGramerly. Your whole workstation, set up.](https://ionity.co.za/markdown/software.md) — Production AI software built in Roodepoort & Pretoria: PDFPilot free browser PDF tools & MCP, Sally 24/7 WhatsApp FICA/ECTA onboarding, SEOPilot free AI SEO & C (HTML: https://ionity.co.za/software/)
 - [Be the answer — in Google, ChatGPT and AI Mode](https://ionity.co.za/markdown/aeo-visibility.md) — We make your business readable and citable by Google, Bing, ChatGPT, Perplexity and Google AI Mode — zero risk to your website. Free AEO score. (HTML: https://ionity.co.za/aeo-visibility/)
 - [AI Automation Company in South Africa](https://ionity.co.za/markdown/ai-automation-south-africa.md) — AI automation agency in South Africa: WhatsApp AI agents, KYC document capture, ERP/CRM integrations and AI reporting built by Ionity Global. (HTML: https://ionity.co.za/ai-automation-south-africa/)
 - [AI SEO Agency in South Africa](https://ionity.co.za/markdown/ai-seo-agency-south-africa.md) — AI SEO and AEO agency in South Africa. Rank on Google and get cited by ChatGPT, Perplexity, Copilot and Google AI Mode — zero-mutation delivery. (HTML: https://ionity.co.za/ai-seo-agency-south-africa/)

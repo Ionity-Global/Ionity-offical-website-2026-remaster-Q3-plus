@@ -1,4 +1,4 @@
-﻿# Zero-Trust Security
+# Zero-Trust Security
 
 > **Source:** https://ionity.co.za/wiki/zero-trust-security/  
 > **Summary:** Zero-trust security assumes no user, device or AI agent is inherently trusted: every request is authenticated, authorised for least privilege and…  

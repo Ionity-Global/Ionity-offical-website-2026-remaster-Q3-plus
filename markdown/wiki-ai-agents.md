@@ -1,4 +1,4 @@
-﻿# AI Agents
+# AI Agents
 
 > **Source:** https://ionity.co.za/wiki/ai-agents/  
 > **Summary:** AI agents are software systems that use a language model as a reasoning engine to plan steps, call tools and take actions — querying a database,…  

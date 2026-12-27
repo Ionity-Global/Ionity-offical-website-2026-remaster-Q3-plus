@@ -1,4 +1,4 @@
-﻿# Designing Offline-First Edge AI Nodes With ESP32-S3, Hailo & LiFePO4 Power Resilience
+# Designing Offline-First Edge AI Nodes With ESP32-S3, Hailo & LiFePO4 Power Resilience
 
 > **Source:** https://ionity.co.za/insights/offline-first-edge-ai-node/  
 > **Summary:** How to design industrial edge AI nodes that keep sensing, inference and alerting alive through network outages and unstable grid power.  

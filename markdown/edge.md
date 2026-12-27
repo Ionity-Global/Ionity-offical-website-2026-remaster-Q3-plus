@@ -1,4 +1,4 @@
-﻿# The Edge Lab.
+# The Edge Lab.
 
 > **Source:** https://ionity.co.za/edge/  
 > **Summary:** Run a real, on-device diagnostic of your hardware and network — measured entirely in your browser, nothing transmitted. A live taste of how Ionity audits infrastructure.  

@@ -1,4 +1,4 @@
-﻿# AI Automation
+# AI Automation
 
 > **Source:** https://ionity.co.za/wiki/ai-automation/  
 > **Summary:** AI automation uses artificial intelligence — language models, document understanding, classification and agents — inside business workflows so software…  

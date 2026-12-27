@@ -1,4 +1,4 @@
-﻿# Agent2Agent (A2A) & Agent Resource Discovery (ARD)
+# Agent2Agent (A2A) & Agent Resource Discovery (ARD)
 
 > **Source:** https://ionity.co.za/wiki/agent2agent-a2a-ard-discovery/  
 > **Summary:** Agent2Agent (A2A) and Agent Resource Discovery (ARD) are machine-readable manifests published under /.well-known/ that let autonomous agents discover…  

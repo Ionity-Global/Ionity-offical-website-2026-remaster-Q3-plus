@@ -1,4 +1,4 @@
-﻿# POPIA Section 72 AI Data Residency
+# POPIA Section 72 AI Data Residency
 
 > **Source:** https://ionity.co.za/wiki/popia-section-72-ai-data-residency/  
 > **Summary:** POPIA Section 72 restricts South African responsible parties from transferring personal information to a third party in another country unless the…  

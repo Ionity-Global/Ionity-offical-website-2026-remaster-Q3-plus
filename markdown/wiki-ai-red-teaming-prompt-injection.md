@@ -1,4 +1,4 @@
-﻿# AI Red-Teaming & Prompt Injection
+# AI Red-Teaming & Prompt Injection
 
 > **Source:** https://ionity.co.za/wiki/ai-red-teaming-prompt-injection/  
 > **Summary:** AI red-teaming is the adversarial testing of AI systems — LLM applications, RAG pipelines, agents and MCP tool servers — to find prompt-injection,…  

@@ -1,4 +1,4 @@
-﻿# MCP Server Development: Cost, Timeline & Security Checklist (2027)
+# MCP Server Development: Cost, Timeline & Security Checklist (2027)
 
 > **Source:** https://ionity.co.za/insights/mcp-server-development-cost/  
 > **Summary:** What a custom Model Context Protocol (MCP) server costs in 2027, what it includes, timeline, architecture patterns, OAuth vs API keys, tool design, audit logging and a security checklist for exposing business systems to AI assistants.  

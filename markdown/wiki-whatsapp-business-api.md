@@ -1,4 +1,4 @@
-﻿# WhatsApp Business API
+# WhatsApp Business API
 
 > **Source:** https://ionity.co.za/wiki/whatsapp-business-api/  
 > **Summary:** The WhatsApp Business API (now delivered through the WhatsApp Cloud API) lets a business send and receive WhatsApp messages programmatically via…  

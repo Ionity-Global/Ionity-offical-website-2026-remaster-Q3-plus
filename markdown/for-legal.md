@@ -1,4 +1,4 @@
-﻿# AI for Law Firms in South Africa
+# AI for Law Firms in South Africa
 
 > **Source:** https://ionity.co.za/for/legal/  
 > **Summary:** POPIA-safe AI for South African law firms: air-gapped local LLMs, document automation and auditable WhatsApp client onboarding by Ionity Global.  

@@ -440,56 +440,6 @@
     "canonical": "https://ionity.co.za/for/legal/"
   },
   {
-    "slug": "3dscan-uae",
-    "md": "https://ionity.co.za/markdown/3dscan-uae.md",
-    "canonical": "https://ionity.co.za/3dscan/uae/"
-  },
-  {
-    "slug": "3dscan-uk",
-    "md": "https://ionity.co.za/markdown/3dscan-uk.md",
-    "canonical": "https://ionity.co.za/3dscan/uk/"
-  },
-  {
-    "slug": "3dscan-usa",
-    "md": "https://ionity.co.za/markdown/3dscan-usa.md",
-    "canonical": "https://ionity.co.za/3dscan/usa/"
-  },
-  {
-    "slug": "3dscan-australia",
-    "md": "https://ionity.co.za/markdown/3dscan-australia.md",
-    "canonical": "https://ionity.co.za/3dscan/australia/"
-  },
-  {
-    "slug": "3dscan-saudi-arabia",
-    "md": "https://ionity.co.za/markdown/3dscan-saudi-arabia.md",
-    "canonical": "https://ionity.co.za/3dscan/saudi-arabia/"
-  },
-  {
-    "slug": "3dscan-canada",
-    "md": "https://ionity.co.za/markdown/3dscan-canada.md",
-    "canonical": "https://ionity.co.za/3dscan/canada/"
-  },
-  {
-    "slug": "3dscan-mining",
-    "md": "https://ionity.co.za/markdown/3dscan-mining.md",
-    "canonical": "https://ionity.co.za/3dscan/mining/"
-  },
-  {
-    "slug": "3dscan-manufacturing",
-    "md": "https://ionity.co.za/markdown/3dscan-manufacturing.md",
-    "canonical": "https://ionity.co.za/3dscan/manufacturing/"
-  },
-  {
-    "slug": "3dscan-aerospace-automotive",
-    "md": "https://ionity.co.za/markdown/3dscan-aerospace-automotive.md",
-    "canonical": "https://ionity.co.za/3dscan/aerospace-automotive/"
-  },
-  {
-    "slug": "3dscan-construction-bim",
-    "md": "https://ionity.co.za/markdown/3dscan-construction-bim.md",
-    "canonical": "https://ionity.co.za/3dscan/construction-bim/"
-  },
-  {
     "slug": "ai-automation-dubai",
     "md": "https://ionity.co.za/markdown/ai-automation-dubai.md",
     "canonical": "https://ionity.co.za/ai-automation-dubai/"
@@ -510,21 +460,6 @@
     "canonical": "https://ionity.co.za/ai-automation-toronto/"
   },
   {
-    "slug": "insights-3d-scanning-cost-guide",
-    "md": "https://ionity.co.za/markdown/insights-3d-scanning-cost-guide.md",
-    "canonical": "https://ionity.co.za/insights/3d-scanning-cost-guide/"
-  },
-  {
-    "slug": "insights-scan-to-cad-reverse-engineering",
-    "md": "https://ionity.co.za/markdown/insights-scan-to-cad-reverse-engineering.md",
-    "canonical": "https://ionity.co.za/insights/scan-to-cad-reverse-engineering/"
-  },
-  {
-    "slug": "insights-lidar-vs-photogrammetry",
-    "md": "https://ionity.co.za/markdown/insights-lidar-vs-photogrammetry.md",
-    "canonical": "https://ionity.co.za/insights/lidar-vs-photogrammetry/"
-  },
-  {
     "slug": "insights-ai-automation-cost-guide",
     "md": "https://ionity.co.za/markdown/insights-ai-automation-cost-guide.md",
     "canonical": "https://ionity.co.za/insights/ai-automation-cost-guide/"
@@ -538,5 +473,35 @@
     "slug": "insights-offshore-ai-development-south-africa",
     "md": "https://ionity.co.za/markdown/insights-offshore-ai-development-south-africa.md",
     "canonical": "https://ionity.co.za/insights/offshore-ai-development-south-africa/"
+  },
+  {
+    "slug": "services-ai-services",
+    "md": "https://ionity.co.za/markdown/services-ai-services.md",
+    "canonical": "https://ionity.co.za/services/ai-services/"
+  },
+  {
+    "slug": "services-local-ai-help",
+    "md": "https://ionity.co.za/markdown/services-local-ai-help.md",
+    "canonical": "https://ionity.co.za/services/local-ai-help/"
+  },
+  {
+    "slug": "ai-professional-near-me",
+    "md": "https://ionity.co.za/markdown/ai-professional-near-me.md",
+    "canonical": "https://ionity.co.za/ai-professional-near-me/"
+  },
+  {
+    "slug": "hire-ai-engineer",
+    "md": "https://ionity.co.za/markdown/hire-ai-engineer.md",
+    "canonical": "https://ionity.co.za/hire-ai-engineer/"
+  },
+  {
+    "slug": "services-software-development",
+    "md": "https://ionity.co.za/markdown/services-software-development.md",
+    "canonical": "https://ionity.co.za/services/software-development/"
+  },
+  {
+    "slug": "ai-technology-stack",
+    "md": "https://ionity.co.za/markdown/ai-technology-stack.md",
+    "canonical": "https://ionity.co.za/ai-technology-stack/"
   }
 ]

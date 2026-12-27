@@ -1,4 +1,4 @@
-﻿# POPIA-Native AI, Grid-Resilient Edge Hardware & WhatsApp Client Onboarding Built in Roodepoort
+# POPIA-Native AI, Grid-Resilient Edge Hardware & WhatsApp Client Onboarding Built in Roodepoort
 
 > **Source:** https://ionity.co.za/regions/south-africa-africa/  
 > **Summary:** Headquartered in Roodepoort (1724), Gauteng: POPIA Section 72 Johannesburg cloud residency, WhatsApp FICA/CIPC/ECTA AI onboarding, and LiFePO4 grid-resilient AIoT hardware.  

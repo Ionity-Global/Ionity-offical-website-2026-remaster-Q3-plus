@@ -1,4 +1,4 @@
-﻿# AI Company in Durban
+# AI Company in Durban
 
 > **Source:** https://ionity.co.za/ai-durban/  
 > **Summary:** AI company serving Durban: AI automation, WhatsApp AI agents, custom MCP servers, POPIA-compliant local LLMs and custom software built by Ionity Global.  

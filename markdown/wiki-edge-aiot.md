@@ -1,4 +1,4 @@
-﻿# Edge AIoT
+# Edge AIoT
 
 > **Source:** https://ionity.co.za/wiki/edge-aiot/  
 > **Summary:** Edge AIoT combines Artificial Intelligence and the Internet of Things where inference runs on or near the physical devices that generate data —…  

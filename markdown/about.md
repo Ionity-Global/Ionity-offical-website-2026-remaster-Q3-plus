@@ -1,4 +1,4 @@
-﻿# Designers who learned to make things think.
+# Designers who learned to make things think.
 
 > **Source:** https://ionity.co.za/about/  
 > **Summary:** Grown from Antwerp Designs (2018) in Roodepoort & Pretoria, Gauteng: meet Ionity Global (Pty) Ltd, AEDi our Native-AI fabric, and our multidisciplinary mechanical, electrical & software engineering team.  

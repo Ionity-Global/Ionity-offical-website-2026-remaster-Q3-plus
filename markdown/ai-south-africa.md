@@ -1,4 +1,4 @@
-﻿# AI Company South Africa — Sovereign AI, Custom Software & Industrial IoT
+# AI Company South Africa — Sovereign AI, Custom Software & Industrial IoT
 
 > **Source:** https://ionity.co.za/ai-south-africa/  
 > **Summary:** South African Native-AI, custom software & Edge IoT engineering company (Pretoria, Johannesburg, Cape Town & Durban): WhatsApp FICA chatbots, POPIA local LLMs, SARS AI & ESP32 hardware.  

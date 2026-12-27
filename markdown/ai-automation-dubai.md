@@ -1,4 +1,4 @@
-﻿# AI Automation, MCP Servers & Custom Software for Dubai & the GCC
+# AI Automation, MCP Servers & Custom Software for Dubai & the GCC
 
 > **Source:** https://ionity.co.za/ai-automation-dubai/  
 > **Summary:** Ionity Global builds Native-AI automation for Dubai and Gulf businesses: custom MCP servers, AI agents, WhatsApp onboarding with KYC/OCR, RAG assistants, ERP integrations — delivered remotely.  
@@ -7,7 +7,7 @@
 
 Native-AI · MCP · Dubai, UAE &amp; the Gulf
 
-**Ionity Global builds Native-AI automation for businesses in Dubai, Abu Dhabi and across the GCC:** custom Model Context Protocol (MCP) servers, AI agents and copilots, WhatsApp AI onboarding with document OCR, private RAG assistants, ERP/CRM integrations, data dashboards and 3D scanning digital twins. Projects are delivered by a senior South African engineering team (2 hours behind the Gulf) with fixed-scope proposals, NDAs and optional on-site workshops and 3D capture.
+**Ionity Global builds Native-AI automation for businesses in Dubai, Abu Dhabi and across the GCC:** custom Model Context Protocol (MCP) servers, AI agents and copilots, WhatsApp AI onboarding with document OCR, private RAG assistants, ERP/CRM integrations, data dashboards. Projects are delivered by a senior South African engineering team (2 hours behind the Gulf) with fixed-scope proposals, NDAs and optional on-site workshops and 3D capture.
 
 ## What we build for Gulf businesses
 
@@ -26,10 +26,6 @@ We design around UAE data-handling expectations and your sector requirements: re
 Discovery call → fixed-scope proposal → 2-week sprint builds with demos → handover with documentation and training. Typical first production release: 2–6 weeks. Ongoing support, monitoring and agent evaluation retainers are available.
 
 ## Frequently Asked Buyer Questions
-
-### Can you work with our Dubai or Abu Dhabi team remotely?
-
-Yes. Delivery is remote-first with scheduled calls in Gulf time (we are two hours behind). We also travel for on-site discovery, workshops and 3D scanning projects across the UAE and GCC.
 
 ### What does a typical AI automation project cost?
 

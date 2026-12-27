@@ -1,4 +1,4 @@
-﻿# llms.txt
+# llms.txt
 
 > **Source:** https://ionity.co.za/wiki/llms-txt/  
 > **Summary:** llms.txt is a lightweight Markdown file placed at a website root that gives large language models a curated, token-efficient index of the site  

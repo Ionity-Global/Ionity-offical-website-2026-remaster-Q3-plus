@@ -1,4 +1,4 @@
-﻿# Sovereign Offline AI, Zero-Trust MCP & Industrial AIoT for European & UK Enterprises
+# Sovereign Offline AI, Zero-Trust MCP & Industrial AIoT for European & UK Enterprises
 
 > **Source:** https://ionity.co.za/regions/europe-uk/  
 > **Summary:** GDPR Articles 22 & 28, EU AI Act aligned Sovereign Offline LLMs, custom MCP servers, and ESP32-S3/Hailo Edge AIoT delivered in GMT+2 zero-jetlag alignment with Europe & the UK.  

@@ -1,4 +1,4 @@
-﻿# Hands-On Engineering Insights.
+# Hands-On Engineering Insights.
 
 > **Source:** https://ionity.co.za/insights/  
 > **Summary:** Technical guides by Ionity Global (Pty) Ltd on POPIA/GDPR air-gapped LLMs, custom MCP servers, ESP32-S3 Edge AIoT hardware, AI red-teaming, and Agentic SEO.  
@@ -90,8 +90,6 @@ A custom Model Context Protocol (MCP) server exposes approved tools, data and wo
 
 3D Scanning · Buyer Guide · 2027
 
-### [3D Scanning Cost: Part Metrology, Factory LiDAR & Scan-to-BIM Pricing Factors](https://ionity.co.za/insights/3d-scanning-cost-guide/)
-
 What drives 3D scanning prices in 2027: part metrology from
 Engineering Brief · 01
 
@@ -170,21 +168,14 @@ Engineering Brief · 11
 A custom Model Context Protocol (MCP) server exposes approved tools, data and workflows to AI assistants and agents through a typed JSON-RPC interface. A production build takes one to four weeks and covers authentication,…
 [Read the brief →](https://ionity.co.za/insights/custom-mcp-server-development-guide/)
 50–$600 per part, factory LiDAR from $2–$8 per m², Scan-to-BIM by LOD, plus travel, formats and turnaround — a practical budgeting guide for buyers.
-[Read the guide →](https://ionity.co.za/insights/3d-scanning-cost-guide/)
 
 Reverse Engineering · Guide · 2027
 
-### [Scan-to-CAD & Reverse Engineering: Process, Accuracy & File Formats](https://ionity.co.za/insights/scan-to-cad-reverse-engineering/)
-
 How Scan-to-CAD reverse engineering works: 3D scanning at ±0.02 mm, alignment, parametric CAD rebuild (STEP, IGES, X_T, SolidWorks, Fusion 360), GD&T checks, timelines and when to choose mesh vs parametric solid.
-[Read the guide →](https://ionity.co.za/insights/scan-to-cad-reverse-engineering/)
 
 3D Capture · LiDAR & Photogrammetry · 2027
 
-### [LiDAR vs Photogrammetry: Accuracy, Cost, Speed & When to Use Each](https://ionity.co.za/insights/lidar-vs-photogrammetry/)
-
 Compare terrestrial LiDAR and drone photogrammetry for 3D scanning projects: accuracy, speed, cost, what each captures well, glass/black-shiny surfaces, stockpiles, buildings and combining both for best results.
-[Read the guide →](https://ionity.co.za/insights/lidar-vs-photogrammetry/)
 
 AI Automation · Buyer Guide · 2027
 

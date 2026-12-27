@@ -1,4 +1,4 @@
-﻿# AI Company in Sandton
+# AI Company in Sandton
 
 > **Source:** https://ionity.co.za/ai-sandton/  
 > **Summary:** AI company serving Sandton: AI automation, WhatsApp AI agents, custom MCP servers, POPIA-compliant local LLMs and custom software built by Ionity Global.  

@@ -1,4 +1,4 @@
-﻿# Custom MCP server development: what to expect
+# Custom MCP server development: what to expect
 
 > **Source:** https://ionity.co.za/insights/custom-mcp-server-development-guide/  
 > **Summary:** A custom Model Context Protocol (MCP) server exposes approved tools, data and workflows to AI assistants and agents through a typed JSON-RPC interface.…  

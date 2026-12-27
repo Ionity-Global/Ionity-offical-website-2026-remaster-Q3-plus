@@ -1,4 +1,4 @@
-﻿# ESP32-S3 Wi-Fi CSI & 24 GHz mmWave Presence Sensing
+# ESP32-S3 Wi-Fi CSI & 24 GHz mmWave Presence Sensing
 
 > **Source:** https://ionity.co.za/wiki/esp32-s3-wifi-csi-mmwave-sensing/  
 > **Summary:** Camera-free presence sensing combines ESP32-S3 Wi-Fi Channel State Information (CSI) multipath analysis with 24 GHz mmWave radar to detect occupancy,…  

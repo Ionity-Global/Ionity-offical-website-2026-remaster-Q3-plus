@@ -1,4 +1,4 @@
-﻿# AI Automation, MCP Servers & Custom Software for Sydney & Australia
+# AI Automation, MCP Servers & Custom Software for Sydney & Australia
 
 > **Source:** https://ionity.co.za/ai-automation-sydney/  
 > **Summary:** Ionity Global builds Native-AI automation for Sydney and Australian businesses: custom MCP servers, AI agents, RAG assistants, WhatsApp and web onboarding, ERP integrations, AEO visibility.  
@@ -7,7 +7,7 @@
 
 Native-AI · MCP · Sydney, Australia &amp; APAC
 
-**Ionity Global builds Native-AI automation for Sydney and Australian organisations:** custom Model Context Protocol (MCP) servers, AI agents and copilots, private RAG assistants, automation of document-heavy workflows, ERP/CRM integrations and Answer Engine Optimization. Our South African team works asynchronously with morning Sydney calls; we travel for discovery, workshops and on-site 3D scanning or LiDAR capture in mining, plants and construction.
+**Ionity Global builds Native-AI automation for Sydney and Australian organisations:** custom Model Context Protocol (MCP) servers, AI agents and copilots, private RAG assistants, automation of document-heavy workflows, ERP/CRM integrations and Answer Engine Optimization. Our South African team works asynchronously with morning Sydney calls; we travel for discovery, workshops and remote engineering delivery.
 
 ## What we build for Australian businesses
 
@@ -34,10 +34,6 @@ We hold overlapping calls in your morning (our late afternoon) and work asynchro
 ### Can you host data in Australia?
 
 Yes. We can deploy to Google Cloud australia-southeast (Sydney) or Cloudflare Australian edge locations, or inside your own cloud tenancy, depending on your data-residency requirements.
-
-### Do you offer on-site 3D scanning and LiDAR in Australia?
-
-Yes — for mine sites, processing plants, factories and commercial buildings. We plan mobilisation, site inductions and shutdown windows with your team; parts can also be couriered for lab metrology.
 
 ### What does an engagement look like?
 

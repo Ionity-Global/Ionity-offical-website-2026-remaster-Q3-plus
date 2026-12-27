@@ -1,4 +1,4 @@
-﻿# How to get cited in AI search: 9-step AEO checklist
+# How to get cited in AI search: 9-step AEO checklist
 
 > **Source:** https://ionity.co.za/insights/how-to-get-cited-in-ai-search/  
 > **Summary:** To get cited in AI search engines, make your business facts easy to verify and reuse: publish a connected entity graph, keep pages crawlable without…  

@@ -1,4 +1,4 @@
-﻿# Automated WhatsApp Business AI Agents, KYC Onboarding & CRM Workflows.
+# Automated WhatsApp Business AI Agents, KYC Onboarding & CRM Workflows.
 
 > **Source:** https://ionity.co.za/services/whatsapp-ai-onboarding-automation/  
 > **Summary:** Custom WhatsApp Cloud API AI agents, FICA/CIPC/SARS OCR verification, ECTA digital mandate signing, and omnichannel CRM automation by Ionity Global.  

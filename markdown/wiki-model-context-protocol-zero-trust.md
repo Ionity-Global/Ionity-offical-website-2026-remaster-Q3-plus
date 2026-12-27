@@ -1,4 +1,4 @@
-﻿# Zero-Trust Model Context Protocol (MCP) Architecture
+# Zero-Trust Model Context Protocol (MCP) Architecture
 
 > **Source:** https://ionity.co.za/wiki/model-context-protocol-zero-trust/  
 > **Summary:** Model Context Protocol (MCP) is an open JSON-RPC 2.0 standard that connects AI agents to enterprise databases, files and APIs through typed tools. A…  

@@ -1,4 +1,4 @@
-﻿# AI, Custom Software & Edge IoT Engineering Headquartered in Centurion
+# AI, Custom Software & Edge IoT Engineering Headquartered in Centurion
 
 > **Source:** https://ionity.co.za/ai-centurion/  
 > **Summary:** Headquartered in Roodepoort (1724), Gauteng: Ionity Global (Pty) Ltd builds Native-AI agents, custom B2B software, WhatsApp KYC automation, POPIA local LLMs & ESP32 Edge IoT hardware.  

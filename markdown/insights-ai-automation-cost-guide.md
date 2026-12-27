@@ -1,4 +1,4 @@
-﻿# How Much Does AI Automation Cost in 2027?
+# How Much Does AI Automation Cost in 2027?
 
 > **Source:** https://ionity.co.za/insights/ai-automation-cost-guide/  
 > **Summary:** A practical 2027 guide to AI automation costs: discovery and pilot budgets, MCP server and AI agent build ranges, WhatsApp onboarding bots, RAG assistants, running costs and how to structure fixed-scope phases.  

@@ -1,4 +1,4 @@
-﻿# Enterprise AI Automation, Sovereign LLMs & Custom Software for Johannesburg
+# Enterprise AI Automation, Sovereign LLMs & Custom Software for Johannesburg
 
 > **Source:** https://ionity.co.za/ai-johannesburg/  
 > **Summary:** Enterprise AI engineering for Johannesburg, Sandton, Rosebank & Midrand: africa-south1 POPIA Sovereign LLMs, 24/7 WhatsApp FICA/KYC onboarding, custom MCP agents & industrial IoT.  

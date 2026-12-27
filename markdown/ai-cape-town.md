@@ -1,4 +1,4 @@
-﻿# AI Company in Cape Town
+# AI Company in Cape Town
 
 > **Source:** https://ionity.co.za/ai-cape-town/  
 > **Summary:** AI company serving Cape Town: AI automation, WhatsApp AI agents, custom MCP servers, POPIA-compliant local LLMs and custom software built by Ionity Global.  

@@ -1,4 +1,4 @@
-﻿# AI SEO Agency in South Africa
+# AI SEO Agency in South Africa
 
 > **Source:** https://ionity.co.za/ai-seo-agency-south-africa/  
 > **Summary:** AI SEO and AEO agency in South Africa. Rank on Google and get cited by ChatGPT, Perplexity, Copilot and Google AI Mode — zero-mutation delivery.  

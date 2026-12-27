@@ -1,4 +1,4 @@
-﻿# WhatsApp Business AI Agents
+# WhatsApp Business AI Agents
 
 > **Source:** https://ionity.co.za/wiki/whatsapp-business-ai-agents/  
 > **Summary:** WhatsApp Business AI agents are automated assistants connected to the official WhatsApp Cloud API that handle customer conversations — answering…  

@@ -1,4 +1,4 @@
-﻿# Structured Data (Schema.org)
+# Structured Data (Schema.org)
 
 > **Source:** https://ionity.co.za/wiki/structured-data/  
 > **Summary:** Structured data is machine-readable markup — most commonly JSON-LD using Schema.org vocabulary — added to a page to describe entities such as an…  

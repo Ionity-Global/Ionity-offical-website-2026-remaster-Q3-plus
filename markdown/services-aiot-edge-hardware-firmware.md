@@ -1,4 +1,4 @@
-﻿# Custom AIoT Hardware, PCB Design, ESP32 Firmware & Edge AI.
+# Custom AIoT Hardware, PCB Design, ESP32 Firmware & Edge AI.
 
 > **Source:** https://ionity.co.za/services/aiot-edge-hardware-firmware/  
 > **Summary:** End-to-end KiCad PCB layout, ESP32-S3 C/Rust firmware, Hailo/Jetson TinyML inference, and LiFePO4 grid-resilient industrial IoT hardware by Ionity Global.  

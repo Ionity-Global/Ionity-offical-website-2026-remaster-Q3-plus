@@ -1,4 +1,4 @@
-﻿# AI Automation, MCP Servers & Custom Software for Toronto & Canada
+# AI Automation, MCP Servers & Custom Software for Toronto & Canada
 
 > **Source:** https://ionity.co.za/ai-automation-toronto/  
 > **Summary:** Ionity Global builds Native-AI automation for Toronto and Canadian businesses: custom MCP servers, AI agents, private RAG assistants, WhatsApp and web onboarding, ERP integrations, AEO visibility.  
@@ -7,7 +7,7 @@
 
 Native-AI · MCP · Toronto, Canada &amp; North America
 
-**Ionity Global builds Native-AI automation for Toronto and Canadian organisations:** custom Model Context Protocol (MCP) servers, AI agents and copilots, private RAG assistants, document OCR and workflow automation, ERP/CRM integrations and Answer Engine Optimization. We work in your morning (our afternoon) and travel for workshops and on-site 3D scanning in manufacturing, energy and construction projects.
+**Ionity Global builds Native-AI automation for Toronto and Canadian organisations:** custom Model Context Protocol (MCP) servers, AI agents and copilots, private RAG assistants, document OCR and workflow automation, ERP/CRM integrations and Answer Engine Optimization. We work in your morning (our afternoon) and travel for workshops and remote engineering delivery.
 
 ## What we build for Canadian businesses
 
@@ -26,10 +26,6 @@ Buyers ask ChatGPT, Copilot and Perplexity for shortlists. We publish AEO founda
 South Africa is 6–7 hours ahead of Toronto, giving a daily overlap in your morning. We run two-week sprints with demos, shared boards and written progress so momentum continues asynchronously.
 
 ## Frequently Asked Buyer Questions
-
-### How do you work with Toronto teams from South Africa?
-
-Your morning is our afternoon — we schedule calls then and work asynchronously the rest of the day with recorded demos and shared tasks. Travel is arranged for discovery, workshops and 3D scanning.
 
 ### Can you host data in Canada?
 

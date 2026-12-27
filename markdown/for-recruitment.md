@@ -1,4 +1,4 @@
-﻿# AI for Recruitment & Staffing Agencies in South Africa
+# AI for Recruitment & Staffing Agencies in South Africa
 
 > **Source:** https://ionity.co.za/for/recruitment/  
 > **Summary:** AI for South African recruitment agencies: WhatsApp candidate onboarding, CV/document OCR, JobPosting schema and fast job-page indexing with IndexNow.  

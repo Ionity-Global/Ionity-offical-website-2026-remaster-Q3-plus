@@ -1,4 +1,4 @@
-﻿# Business AI & Cloud. One integrated stack.
+# Business AI & Cloud. One integrated stack.
 
 > **Source:** https://ionity.co.za/services/  
 > **Summary:** 21 enterprise engineering services in Pretoria, Roodepoort, Gauteng & worldwide: AI business automation, WhatsApp KYC chatbots, custom MCP servers, POPIA offline LLMs, ESP32 IoT hardware, B2B cloud software & forensic ROI audits.  
@@ -49,15 +49,15 @@ Pillar 05 · Onboarding & Channels
 [### WhatsApp Business & Chat Automation WhatsApp Business 24/7 AI Agents Lead Routing](https://ionity.co.za/services/contact.html?service=whatsapp-channels)
 [### Omnichannel & Webhook Integrations Google Chat Webhooks Cloudflare + Firebase](https://ionity.co.za/services/contact.html?service=omnichannel)
 
-Pillar 06 · 3D Scanning & Spatial Mapping
+Pillar 06 · 3D Part Scanning & Metrology
 
-## 3D Scanning — Parts, Factories & Commercial Mapping
+## 3D Part Scanning & Reverse Engineering
 
-[### 3D Scanning Parts & Metrology ±0.02 mm Scan-to-CAD GD&T QA](https://ionity.co.za/3dscan/#parts)
-[### Factory & Industrial LiDAR 360° LiDAR Plant Retrofits Digital Twins](https://ionity.co.za/3dscan/#factories)
-[### Commercial & Site Mapping Scan-to-BIM Revit / IFC Drone Aerial](https://ionity.co.za/3dscan/#commercial)
+[### 3D Part Scanning & Scan-to-CAD ±0.02 mm STEP / IGES Legacy Spares](https://ionity.co.za/3dscan/#reverse)
+[### Moulds, Castings & GD&T QA Toolmaking Deviation Maps First-Article](https://ionity.co.za/3dscan/#tooling)
+[### 3D Print Meshes & Prototyping STL / 3MF Custom Fitment Lab / Courier](https://ionity.co.za/3dscan/#prototyping)
 
-[Explore 3D Scanning & Bookings](https://ionity.co.za/3dscan/)
+[Explore 3D Part Scanning](https://ionity.co.za/3dscan/)
 [Enquire / Contact for More](https://ionity.co.za/contact.html?service=3dscan)
 
 Deep-Dive Architecture Specifications
@@ -66,7 +66,7 @@ Deep-Dive Architecture Specifications
 
 Detailed deliverables tables, compliance guardrails, stack specifications, and buyer FAQs for each flagship practice.
 
-[Dedicated Spoke ### Custom MCP Servers, RAG & AI Agents Ionity Global engineers zero-trust Model Context Protocol (MCP) servers, SHA-256 RAG pipelines, and autonomous enterprise AI agents in South Africa & globally.](https://ionity.co.za/services/native-ai-mcp-integration/)[Dedicated Spoke ### Private On-Premise & POPIA-Compliant Local LLMs Deploy air-gapped on-premise local LLMs and africa-south1 Sovereign AI infrastructure with Ionity Global for full POPIA Section 72 & GDPR compliance.](https://ionity.co.za/services/sovereign-offline-ai/)[Dedicated Spoke ### AIoT, ESP32 Firmware & Edge AI Hardware Design End-to-end KiCad PCB layout, ESP32-S3 C/Rust firmware, Hailo/Jetson TinyML inference, and LiFePO4 grid-resilient industrial IoT hardware by Ionity Global.](https://ionity.co.za/services/aiot-edge-hardware-firmware/)[Dedicated Spoke ### WhatsApp Business AI Agents & Client Onboarding Custom WhatsApp Cloud API AI agents, FICA/CIPC/SARS OCR verification, ECTA digital mandate signing, and omnichannel CRM automation by Ionity Global.](https://ionity.co.za/services/whatsapp-ai-onboarding-automation/)[Dedicated Spoke ### Custom B2B Software, APIs & Cloud Infrastructure Full-stack custom B2B web platforms, multi-tenant SaaS, ERP API integrations, AI Reporting and Notifications, and GCP/Azure/Cloudflare architecture by Ionity Global.](https://ionity.co.za/services/custom-b2b-software-cloud/)[Dedicated Spoke ### AI Red-Teaming, Prompt Injection & Cyber Defence Preemptive AI security red-teaming, indirect prompt-injection testing, MCP tool-abuse audits, and zero-trust guardrails engineered by Ionity Global.](https://ionity.co.za/services/ai-security-red-teaming/)[Dedicated Spoke ### Technical Website, Security, SEO & AEO Audits Evidence-first technical SEO, Answer Engine Optimization (AEO/GEO), 2027 Agent2Agent discovery, Core Web Vitals, and forensic IT audits by Ionity Global.](https://ionity.co.za/services/technical-seo-aeo-forensic-audits/)
+[Dedicated Spoke ### Custom AI Agents & Tool Integration Secure enterprise AI agents and private knowledge systems wired directly into your daily operations.](https://ionity.co.za/services/native-ai-mcp-integration/)[Dedicated Spoke ### Private On-Premise & POPIA Sovereign AI Private, offline-capable AI deployed inside your own borders for strict POPIA and GDPR compliance.](https://ionity.co.za/services/sovereign-offline-ai/)[Dedicated Spoke ### Industrial Edge AI & Smart Hardware End-to-end connected hardware, resilient power design, and smart on-site automation built for reliability.](https://ionity.co.za/services/aiot-edge-hardware-firmware/)[Dedicated Spoke ### WhatsApp Business AI & Client Onboarding 24/7 WhatsApp onboarding assistants with automated document checks, legal signing, and CRM sync.](https://ionity.co.za/services/whatsapp-ai-onboarding-automation/)[Dedicated Spoke ### Custom B2B Software & Cloud Platforms Full-stack business portals, live AI reporting dashboards, and resilient managed cloud architecture.](https://ionity.co.za/services/custom-b2b-software-cloud/)[Dedicated Spoke ### AI Security & Cyber Defence Proactive AI safety testing, data-leak prevention, and strict access controls for enterprise systems.](https://ionity.co.za/services/ai-security-red-teaming/)[Dedicated Spoke ### Technical Website, SEO & AI Visibility Audits Evidence-first audits covering speed, search visibility, AI discovery, security, and measurable ROI.](https://ionity.co.za/services/technical-seo-aeo-forensic-audits/)
 
 Dedicated Capability & Regional Hubs
 
@@ -74,7 +74,7 @@ Dedicated Capability & Regional Hubs
 
 Direct specification sheets, architecture matrices, and GDPR / POPIA / Industrial procurement hubs engineered for technical buyers across Africa, Europe, the UK, and North America.
 
-[3D Scanning — Parts Metrology, Factory LiDAR & Commercial Mapping →](https://ionity.co.za/3dscan/)
+[3D Part Scanning — Metrology, Reverse Engineering & Scan-to-CAD →](https://ionity.co.za/3dscan/)
 [Custom MCP Servers, RAG & AI Agents →](https://ionity.co.za/services/native-ai-mcp-integration/)
 [Sovereign Air-Gapped & POPIA/GDPR Local LLMs →](https://ionity.co.za/services/sovereign-offline-ai/)
 [AIoT, KiCad PCB, ESP32-S3 & Hailo Firmware →](https://ionity.co.za/services/aiot-edge-hardware-firmware/)
@@ -88,6 +88,17 @@ Direct specification sheets, architecture matrices, and GDPR / POPIA / Industria
 [South Africa (Roodepoort 1724) & Africa →](https://ionity.co.za/regions/south-africa-africa/)
 [Software & Offline AI Comparison Matrix →](https://ionity.co.za/software/comparisons/)
 [Official Entity & Directory Fact Sheet →](https://ionity.co.za/press/)
+
+Pillar 08 · AI Services & Stack
+
+## AI services, local AI help, AI engineers & software development
+
+[### AI Services AI services in South Africa by Ionity Global: AI strategy and audits, custom MCP servers, AI agents and copilots, WhatsApp AI onboarding, RAG knowledge assistants, private local AI, AIoT and edge AI.](https://ionity.co.za/services/ai-services/)
+[### Local AI Help Local AI help in South Africa: we install and configure private AI models (Ollama, LM Studio, llama.cpp, vLLM) on your own PCs or servers, connect them to your documents with private RAG, and help you use them day to day.](https://ionity.co.za/services/local-ai-help/)
+[### AI Professional Near Me Looking for an AI professional near you? Ionity Global is a senior-led AI consultancy in Centurion, Gauteng: AI strategy, audits, MCP servers, AI agents, RAG and local AI.](https://ionity.co.za/ai-professional-near-me/)
+[### Hire an AI Engineer Hire a senior AI engineer in South Africa: MCP servers, RAG pipelines, AI agents, evaluations, local LLM deployment, AIoT and cloud.](https://ionity.co.za/hire-ai-engineer/)
+[### Software Development Custom software development in South Africa by Ionity Global: web apps and portals, APIs and integrations, internal tools and dashboards, AI and MCP features, workflow automation, hosting and maintenance — built with modern web, cloud and AI engineering..](https://ionity.co.za/services/software-development/)
+[### AI Technology Stack The Ionity Global AI technology stack explained: frontier and open-weight models, MCP servers, RAG and vector search, AI agents, Ollama/llama.cpp/vLLM local LLMs, Cloudflare Workers, Firebase, Google Cloud africa-south1, edge AI hardware, OAuth 2.1 and POPIA-aware governance..](https://ionity.co.za/ai-technology-stack/)
 
 ---
 

@@ -1,4 +1,4 @@
-﻿# Sovereign & Air-Gapped Local AI Built for POPIA & GDPR.
+# Sovereign & Air-Gapped Local AI Built for POPIA & GDPR.
 
 > **Source:** https://ionity.co.za/services/sovereign-offline-ai/  
 > **Summary:** Deploy air-gapped on-premise local LLMs and africa-south1 Sovereign AI infrastructure with Ionity Global for full POPIA Section 72 & GDPR compliance.  

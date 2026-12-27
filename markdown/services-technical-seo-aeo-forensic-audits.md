@@ -1,4 +1,4 @@
-﻿# Evidence-First Infrastructure, Security, Performance & SEO/AEO Audits.
+# Evidence-First Infrastructure, Security, Performance & SEO/AEO Audits.
 
 > **Source:** https://ionity.co.za/services/technical-seo-aeo-forensic-audits/  
 > **Summary:** Evidence-first technical SEO, Answer Engine Optimization (AEO/GEO), 2027 Agent2Agent discovery, Core Web Vitals, and forensic IT audits by Ionity Global.  

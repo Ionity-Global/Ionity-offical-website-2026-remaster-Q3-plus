@@ -1,4 +1,4 @@
-﻿# WIPO IP & UNGM Hub
+# WIPO IP & UNGM Hub
 
 > **Source:** https://ionity.co.za/wipo/  
 > **Summary:** WIPO global treaties, WIPO Lex national statutes, Frontier AI & IP policy, PATENTSCOPE, UDRP domain protection, and UNGM WIPO Individual Consultant procurement notices.  

@@ -1,4 +1,4 @@
-﻿# AI Pretoria — Practical Business AI Automation, Custom Software & Edge IoT
+# AI Pretoria — Practical Business AI Automation, Custom Software & Edge IoT
 
 > **Source:** https://ionity.co.za/ai-pretoria/  
 > **Summary:** Looking for AI in Pretoria? Ionity Global (Roodepoort & Pretoria, Gauteng) builds practical business AI automation, 24/7 WhatsApp KYC chatbots, POPIA offline LLMs, custom B2B software & ESP32 IoT hardware.  

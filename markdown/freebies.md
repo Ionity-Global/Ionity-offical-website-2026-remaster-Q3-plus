@@ -1,4 +1,4 @@
-﻿# Free to play. Free to use.
+# Free to play. Free to use.
 
 > **Source:** https://ionity.co.za/freebies/  
 > **Summary:** Free from Ionity: play IO-MAN, our ASCII beat-em-up, on ionity.fun — plus ProGramerly, FANZi IO-nity 4.7.0 (fan control, RGB Studio, thermal AI for Windows, macOS and Linux), the Edge Lab micro-audit, the AEDi assistant and open-source code. No sign-up.  
@@ -7,7 +7,7 @@
 
 Freebies · by Ionity
 
-Tools and software from Ionity - no sign-up, no paywall. Explore **ProGramerly** and **FANZi IO-nity 4.7.0** for Windows, macOS and Linux - and the full [software suite](https://ionity.co.za/software.html), including **Iam** for Android.
+Tools and software from Ionity — no sign-up, no paywall. Explore **ProGramerly** and **FANZi IO-nity 4.7.0** for Windows, macOS and Linux — and the full [software suite](https://ionity.co.za/freebies/software.html), including **Iam** for Android.
 
 100% free
 Windows · macOS · Linux · Android

@@ -1,4 +1,4 @@
-﻿# Production MCP Servers, Embedded AIoT Hardware & Evidence-First Audits for North American Teams
+# Production MCP Servers, Embedded AIoT Hardware & Evidence-First Audits for North American Teams
 
 > **Source:** https://ionity.co.za/regions/united-states/  
 > **Summary:** Production Model Context Protocol (MCP) servers, KiCad/ESP32-S3/Hailo industrial IoT hardware, and cloud-agnostic Azure, GCP & Cloudflare software for North American buyers.  

@@ -1,4 +1,4 @@
-﻿# AI Voice Agents
+# AI Voice Agents
 
 > **Source:** https://ionity.co.za/wiki/ai-voice-agents/  
 > **Summary:** AI voice agents combine speech recognition, a language model and speech synthesis so callers can speak naturally to a business, get accurate answers…  

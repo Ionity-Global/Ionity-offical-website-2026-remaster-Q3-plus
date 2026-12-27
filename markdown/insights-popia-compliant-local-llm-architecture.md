@@ -1,4 +1,4 @@
-﻿# Deploying Air-Gapped Local LLMs On-Premise for Full POPIA Sec 72 & GDPR Data Residency
+# Deploying Air-Gapped Local LLMs On-Premise for Full POPIA Sec 72 & GDPR Data Residency
 
 > **Source:** https://ionity.co.za/insights/popia-compliant-local-llm-architecture/  
 > **Summary:** A layered blueprint for running large language models in South Africa while keeping personal information inside a POPIA-aligned environment.  

@@ -1,4 +1,4 @@
-﻿# Standards Globally
+# Standards Globally
 
 > **Source:** https://ionity.co.za/compliance-global/  
 > **Summary:** Official Ionity Global resource hub for international AI governance, EU AI Act, GDPR, South African POPIA, ISO/NIST frameworks, and WIPO intellectual-property standards.  

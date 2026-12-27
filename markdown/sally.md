@@ -1,4 +1,4 @@
-﻿# Sally (Si-Ai). 24/7 WhatsApp AI Client Onboarding.
+# Sally (Si-Ai). 24/7 WhatsApp AI Client Onboarding.
 
 > **Source:** https://ionity.co.za/sally/  
 > **Summary:** Sally (Si-Ai) by Ionity Global (Pty) Ltd — sovereign WhatsApp AI client onboarding, document OCR verification, ECTA digital signing, Semantic Folder RAG, Multi-Framework AEDi Model Persistence, 14-Control POPIA/FICA Guardrails & Sunday Midnight 30d-WORM Coldline Vault in Johannesburg (africa-south1).  

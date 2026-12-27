@@ -1,4 +1,4 @@
-﻿# Scope — Terms & Conditions
+# Scope — Terms & Conditions
 
 > **Source:** https://www.ionity.co.za/terms-scope/  
 > **Summary:** Terms & Conditions for Scope — Forensic Software Analysis by Ionity Global (Pty) Ltd: authorised use, Scope Drive, privacy and POPIA, third-party software, desktop client and liability.  

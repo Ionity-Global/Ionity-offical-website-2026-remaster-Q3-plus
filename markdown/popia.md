@@ -1,4 +1,4 @@
-﻿# South Africa POPIA & ECTA
+# South Africa POPIA & ECTA
 
 > **Source:** https://ionity.co.za/popia/  
 > **Summary:** Official South African data-protection, automated decision-making (Section 71), transborder cloud governance (Section 72), ECTA electronic signing, and CIPC statutory references.  

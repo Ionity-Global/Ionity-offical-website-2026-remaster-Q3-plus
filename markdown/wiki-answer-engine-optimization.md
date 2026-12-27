@@ -1,4 +1,4 @@
-﻿# Answer Engine Optimization (AEO)
+# Answer Engine Optimization (AEO)
 
 > **Source:** https://ionity.co.za/wiki/answer-engine-optimization/  
 > **Summary:** Answer Engine Optimization (AEO) is the practice of structuring a website  

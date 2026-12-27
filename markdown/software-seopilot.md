@@ -1,4 +1,4 @@
-﻿# SEOPilot with AEDi — Zero-Mutation SEO, AEO & Search Console Autopilot
+# SEOPilot with AEDi — Zero-Mutation SEO, AEO & Search Console Autopilot
 
 > **Source:** https://ionity.co.za/software/seopilot/  
 > **Summary:** Free AI SEO & AEO platform by Ionity Global: zero-breakage metadata and schema injection, Search Console & GA4 sync, llms.txt, agent discovery and 60 directories.  

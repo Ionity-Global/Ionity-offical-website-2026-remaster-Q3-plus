@@ -1,4 +1,4 @@
-﻿# Predictive Maintenance
+# Predictive Maintenance
 
 > **Source:** https://ionity.co.za/wiki/predictive-maintenance/  
 > **Summary:** Predictive maintenance uses sensor data and machine-learning models to estimate when equipment is likely to fail, so maintenance happens just in time…  

@@ -1,4 +1,4 @@
-﻿# Frequently asked questions
+# Frequently asked questions
 
 > **Source:** https://ionity.co.za/faq/  
 > **Summary:** Answers about Ionity Global — what we are, how we differ from the IONITY EV network, our services, the Edge Micro-Audit, AEDi, and how to reach us.  

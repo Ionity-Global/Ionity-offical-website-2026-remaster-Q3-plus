@@ -1,4 +1,4 @@
-﻿# Retrieval-Augmented Generation (RAG)
+# Retrieval-Augmented Generation (RAG)
 
 > **Source:** https://ionity.co.za/wiki/rag-retrieval-augmented-generation/  
 > **Summary:** Retrieval-Augmented Generation (RAG) is a pattern that grounds a large language model in a specific corpus: relevant passages are retrieved from a…  

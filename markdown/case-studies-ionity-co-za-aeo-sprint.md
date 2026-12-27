@@ -1,4 +1,4 @@
-﻿# Case Study: ionity.co.za AEO Sprint
+# Case Study: ionity.co.za AEO Sprint
 
 > **Source:** https://ionity.co.za/case-studies/ionity-co-za-aeo-sprint/  
 > **Summary:** How Ionity Global ran its AEO Visibility Sprint on ionity.co.za: hreflang repair, 21 new answer pages, connected schema and sitemap growth 51 to 75.  

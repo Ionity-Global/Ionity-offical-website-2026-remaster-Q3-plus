@@ -1,4 +1,4 @@
-﻿# Be the answer — in Google, ChatGPT and AI Mode
+# Be the answer — in Google, ChatGPT and AI Mode
 
 > **Source:** https://ionity.co.za/aeo-visibility/  
 > **Summary:** We make your business readable and citable by Google, Bing, ChatGPT, Perplexity and Google AI Mode — zero risk to your website. Free AEO score.  

@@ -1,4 +1,4 @@
-﻿# How to choose an AI consultant in South Africa
+# How to choose an AI consultant in South Africa
 
 > **Source:** https://ionity.co.za/insights/how-to-choose-an-ai-consultant-south-africa/  
 > **Summary:** Choose an AI consultant in South Africa by checking three things: vendor-neutral advice, proof of delivery (not just slides), and POPIA-aware…  

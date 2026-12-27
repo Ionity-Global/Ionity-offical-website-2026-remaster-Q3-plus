@@ -1,4 +1,4 @@
-﻿# Prompt Engineering
+# Prompt Engineering
 
 > **Source:** https://ionity.co.za/wiki/prompt-engineering/  
 > **Summary:** Prompt engineering is the practice of designing instructions, examples and context for a large language model so it produces accurate, consistent and…  

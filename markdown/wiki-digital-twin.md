@@ -1,4 +1,4 @@
-﻿# Digital Twin
+# Digital Twin
 
 > **Source:** https://ionity.co.za/wiki/digital-twin/  
 > **Summary:** A digital twin is a live virtual model of a physical asset, process or facility, kept synchronised with real-time sensor data so teams can monitor…  

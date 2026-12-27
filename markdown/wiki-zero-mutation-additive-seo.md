@@ -1,4 +1,4 @@
-﻿# Zero-Mutation Additive SEO & AEO
+# Zero-Mutation Additive SEO & AEO
 
 > **Source:** https://ionity.co.za/wiki/zero-mutation-additive-seo/  
 > **Summary:** Zero-mutation additive SEO is an approach where automation improves a site  

@@ -1,4 +1,4 @@
-﻿# Engineering Glossary & Standards Wiki.
+# Engineering Glossary & Standards Wiki.
 
 > **Source:** https://ionity.co.za/wiki/  
 > **Summary:** Authoritative engineering definitions for POPIA Section 72 Sovereign AI, Zero-Trust MCP Servers, ESP32-S3 mmWave/CSI sensing, ECTA signatures, and A2A v1.0.1 discovery.  

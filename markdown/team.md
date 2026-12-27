@@ -1,4 +1,4 @@
-﻿# The team behind Ionity Global
+# The team behind Ionity Global
 
 > **Source:** https://ionity.co.za/team/  
 > **Summary:** Meet the people behind Ionity Global (Pty) Ltd — solutionists across AI, IoT, engineering and operations in Roodepoort & Pretoria, South Africa. Download the business portfolio.  

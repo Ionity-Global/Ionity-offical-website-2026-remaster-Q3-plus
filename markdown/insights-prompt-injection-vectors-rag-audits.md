@@ -1,4 +1,4 @@
-﻿# Red-Teaming Enterprise RAG & Agent Pipelines: 7 Prompt-Injection Vectors Found in Audits
+# Red-Teaming Enterprise RAG & Agent Pipelines: 7 Prompt-Injection Vectors Found in Audits
 
 > **Source:** https://ionity.co.za/insights/prompt-injection-vectors-rag-audits/  
 > **Summary:** Seven prompt-injection and data-leakage vectors found in production RAG and agent audits, and the controls that close them.  

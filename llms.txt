@@ -176,6 +176,15 @@
 - [MCP Server Development in 2027: Cost, Timeline, Architecture & Security Checklist](https://ionity.co.za/insights/mcp-server-development-cost/): What a custom Model Context Protocol (MCP) server costs in 2027, what it includes, timeline, architecture patterns, OAuth vs API keys, tool design, audit logging and a security checklist for exposing business systems to AI assistants.
 - [Offshore AI Development from South Africa: Cost, Time Zones, Skills & Compliance (2027)](https://ionity.co.za/insights/offshore-ai-development-south-africa/): Why companies in the US, UK, Europe, Australia and the Gulf outsource AI, MCP and software development to South Africa: senior talent, favourable rates, 1–2 hour UK overlap, strong English, data-protection awareness and local cloud regions.
 
+## AI Services, Local AI Help, AI Engineers & Software Development (added 2026-12-27)
+
+- [AI Services South Africa | AI Agents and MCP — Ionity Global](https://ionity.co.za/services/ai-services/): AI services in South Africa: AI audits, custom MCP servers, AI agents, WhatsApp onboarding, RAG assistants and private local AI. Fixed-scope, POPIA-aware.
+- [Local AI Help Near Me | Private Offline AI — Ionity Global](https://ionity.co.za/services/local-ai-help/): Local AI help in South Africa: we set up private AI on your own PCs with Ollama or LM Studio, connect your documents and train your team. On-site in Gauteng.
+- [AI Professional Near Me | Senior AI Expert — Ionity Global](https://ionity.co.za/ai-professional-near-me/): Looking for an AI professional near you? Ionity Global is a senior-led AI consultancy in Centurion, Gauteng — on-site in Gauteng, remote across South Africa.
+- [Hire an AI Engineer in South Africa | Ionity Global](https://ionity.co.za/hire-ai-engineer/): Hire a senior AI engineer in South Africa: MCP servers, RAG pipelines, AI agents, local LLMs and AIoT. Fixed-scope, code in your accounts, POPIA-aware.
+- [Custom Software Development South Africa | Ionity Global](https://ionity.co.za/services/software-development/): Custom software development in South Africa: web apps, APIs, dashboards, integrations and AI features — React, TypeScript, Python, Cloudflare, Firebase.
+- [AI Technology Stack: MCP, RAG, Local LLMs and Agents | Ionity](https://ionity.co.za/ai-technology-stack/): Inside the Ionity AI stack: Claude, ChatGPT, Gemini and local LLMs via Ollama; MCP servers, RAG, agents, Cloudflare, Firebase, Google Cloud and edge AI.
+
 ## Markdown for AI Agents (.md mirrors)
 
 - [Ionity Global Agent Guide (/agents.md)](https://ionity.co.za/agents.md): Master machine guide — what Ionity does, entity facts, endpoints, how to cite and contact.

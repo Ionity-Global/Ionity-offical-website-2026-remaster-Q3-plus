@@ -1,4 +1,4 @@
-﻿# AEO vs GEO vs SEO: what’s the difference?
+# AEO vs GEO vs SEO: what’s the difference?
 
 > **Source:** https://ionity.co.za/insights/aeo-vs-geo-vs-seo/  
 > **Summary:** SEO earns rankings in classic search results. AEO (Answer Engine Optimization) structures content and machine-readable files so AI assistants can…  

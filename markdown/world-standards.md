@@ -1,4 +1,4 @@
-﻿# World Standards
+# World Standards
 
 > **Source:** https://ionity.co.za/world-standards/  
 > **Summary:** International directory of AI legislation trackers, statutory instruments, privacy regulators (GDPR & POPIA), ISO/NIST frameworks, and WIPO intellectual-property treaties.  

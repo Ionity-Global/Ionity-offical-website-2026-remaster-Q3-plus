@@ -1,4 +1,4 @@
-﻿# Word die antwoord — in Google, ChatGPT en KI-modusse
+# Word die antwoord — in Google, ChatGPT en KI-modusse
 
 > **Source:** https://ionity.co.za/af/aeo-sigbaarheid/  
 > **Summary:** AEO Visibility Engine van Ionity Global: word gevind en aangehaal deur Google, ChatGPT, Perplexity en AI Mode — sonder om jou webwerf te verander.  

@@ -1,4 +1,4 @@
-﻿# AI Agents Built for South African Business
+# AI Agents Built for South African Business
 
 > **Source:** https://ionity.co.za/ai-agents-south-africa/  
 > **Summary:** AI agent development in South Africa: custom MCP servers, RAG pipelines, WhatsApp agents and audited human-in-the-loop workflows by Ionity Global.  

@@ -1,4 +1,4 @@
-﻿# KI-outomatisering, sagteware en KI-soeksigbaarheid
+# KI-outomatisering, sagteware en KI-soeksigbaarheid
 
 > **Source:** https://ionity.co.za/af/  
 > **Summary:** Ionity Global in Roodepoort: KI-agente, pasgemaakte sagteware, MCP-bediensers, POPIA-plaaslike LLM’s en AEO-sigbaarheid vir Google en ChatGPT.  

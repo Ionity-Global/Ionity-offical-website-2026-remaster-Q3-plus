@@ -1,4 +1,4 @@
-﻿# Generative Engine Optimization (GEO)
+# Generative Engine Optimization (GEO)
 
 > **Source:** https://ionity.co.za/wiki/generative-engine-optimization/  
 > **Summary:** Generative Engine Optimization (GEO) is the discipline of increasing the likelihood that a brand, page or document is included and cited in answers…  

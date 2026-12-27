@@ -1,4 +1,4 @@
-﻿# AI Consultant in South Africa
+# AI Consultant in South Africa
 
 > **Source:** https://ionity.co.za/ai-consultant-south-africa/  
 > **Summary:** Independent AI consultant in South Africa: AI strategy, POPIA-compliant architecture, vendor-neutral model selection and implementation roadmaps.  

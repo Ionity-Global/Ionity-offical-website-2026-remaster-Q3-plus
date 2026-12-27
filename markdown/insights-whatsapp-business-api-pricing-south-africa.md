@@ -1,4 +1,4 @@
-﻿# WhatsApp Business API pricing in South Africa: what you actually pay
+# WhatsApp Business API pricing in South Africa: what you actually pay
 
 > **Source:** https://ionity.co.za/insights/whatsapp-business-api-pricing-south-africa/  
 > **Summary:** WhatsApp Business API costs in South Africa combine Meta’s conversation-based fees (which vary by category and market), a business solution provider…  

@@ -1,4 +1,4 @@
-﻿# Ionity Global (Pty) Ltd — Canonical Entity Fact Sheet & Verification Hub
+# Ionity Global (Pty) Ltd — Canonical Entity Fact Sheet & Verification Hub
 
 > **Source:** https://ionity.co.za/press/  
 > **Summary:** Canonical legal entity verification, E.164 contact data, 45-word and 105-word directory bios, cloud stack rationale, and IONITY GmbH disambiguation for Ionity Global (Pty) Ltd.  

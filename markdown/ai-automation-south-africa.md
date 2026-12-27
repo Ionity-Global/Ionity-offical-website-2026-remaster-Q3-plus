@@ -1,4 +1,4 @@
-﻿# AI Automation Company in South Africa
+# AI Automation Company in South Africa
 
 > **Source:** https://ionity.co.za/ai-automation-south-africa/  
 > **Summary:** AI automation agency in South Africa: WhatsApp AI agents, KYC document capture, ERP/CRM integrations and AI reporting built by Ionity Global.  

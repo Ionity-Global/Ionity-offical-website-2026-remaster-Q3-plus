@@ -1,4 +1,4 @@
-﻿# Sovereign AI
+# Sovereign AI
 
 > **Source:** https://ionity.co.za/wiki/sovereign-ai/  
 > **Summary:** Sovereign AI is the practice of running AI models and data pipelines under the control of a specific jurisdiction or organisation — using locally…  

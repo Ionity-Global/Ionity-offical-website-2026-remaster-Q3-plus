@@ -1,4 +1,4 @@
-﻿# Ionity Software Suite — Technical Capabilities, Residency & Alternatives Matrix
+# Ionity Software Suite — Technical Capabilities, Residency & Alternatives Matrix
 
 > **Source:** https://ionity.co.za/software/comparisons/  
 > **Summary:** Structured feature, privacy, and architecture comparison matrix for SEOPilot with AEDi, ProGramerly, Sally WhatsApp Onboarding, The DOME, FANZi, and Edge Lab.  

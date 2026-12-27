@@ -1,4 +1,4 @@
-﻿# International GDPR Hub
+# International GDPR Hub
 
 > **Source:** https://ionity.co.za/gdpr/  
 > **Summary:** European Union General Data Protection Regulation (GDPR), EDPB AI model guidance, Chapter V international transfers, Convention 108+, and UK/Global privacy alignment.  
