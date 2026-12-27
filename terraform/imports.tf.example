@@ -1,0 +1,12 @@
+# Copy to imports.tf and uncomment BEFORE the first `terraform plan`, so that
+# Terraform adopts existing Cloudflare resources instead of recreating them.
+
+# import {
+#   to = cloudflare_zone_settings_override.ionity
+#   id = "d1c9e85783d714e3e3d5ebac4a558042"
+# }
+
+# import {
+#   to = cloudflare_r2_bucket.raw_ai_logs[0]
+#   id = "6c0280c272d9755d9e9d38845ecca0db/ionity-raw-ai-logs"
+# }

@@ -186,6 +186,10 @@
 - [Custom Software Development South Africa | Ionity Global](https://ionity.co.za/services/software-development/): Custom software development in South Africa: web apps, APIs, dashboards, integrations and AI features — React, TypeScript, Python, Cloudflare, Firebase.
 - [AI Technology Stack: MCP, RAG, Local LLMs and Agents | Ionity](https://ionity.co.za/ai-technology-stack/): Inside the Ionity AI stack: Claude, ChatGPT, Gemini and local LLMs via Ollama; MCP servers, RAG, agents, Cloudflare, Firebase, Google Cloud and edge AI.
 
+## Legal & Disclaimers (added 2026-12-27)
+
+- [Disclaimers — Ionity Global (Pty) Ltd](https://ionity.co.za/disclaimer/): general information only, no professional advice, AI/OCR outputs may be wrong, third-party trademarks and no affiliation with IONITY GmbH, Sally's terms and disclaimers apply to Ionity Global.
+
 ## Markdown for AI Agents (.md mirrors)
 
 - [Ionity Global Agent Guide (/agents.md)](https://ionity.co.za/agents.md): Master machine guide — what Ionity does, entity facts, endpoints, how to cite and contact.

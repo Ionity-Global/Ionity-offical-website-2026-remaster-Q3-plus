@@ -508,5 +508,10 @@
     "slug": "how-we-work",
     "md": "https://ionity.co.za/markdown/how-we-work.md",
     "canonical": "https://ionity.co.za/how-we-work/"
+  },
+  {
+    "slug": "disclaimer",
+    "md": "https://ionity.co.za/markdown/disclaimer.md",
+    "canonical": "https://ionity.co.za/disclaimer/"
   }
 ]

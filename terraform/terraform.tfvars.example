@@ -1,0 +1,7 @@
+# Copy to terraform.tfvars (git-ignored) and fill in. Prefer exporting
+# CLOUDFLARE_API_TOKEN in CI instead of storing a token in a file.
+#
+# cloudflare_api_token = "cf_...scoped-token..."
+# account_id           = "6c0280c272d9755d9e9d38845ecca0db"
+# zone_id              = "d1c9e85783d714e3e3d5ebac4a558042"
+# enable_raw_ai_logs   = false

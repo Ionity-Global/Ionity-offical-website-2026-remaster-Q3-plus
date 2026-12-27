@@ -66,9 +66,6 @@ Still fuzzy on the jargon? Think of a Native-AI ecosystem like a living organism
 8. 8 ### Cloud Solutions = the backbone Sovereign multi-cloud architecture, serverless Workers, zero-downtime migrations, and POPIA-compliant South African residency. Multi-CloudServerlessEdge ComputePOPIA Sovereign
 9. 9 ### AI Infrastructure & Web Development = the grid & storefront High-speed Native-AI web platforms, local AI mainframes, edge compute nodes, and SEO/AEO-ready digital ecosystems. AI InfrastructureWeb DevelopmentEdge NodesSEO & AEO
 
-[Build your AI anatomy](https://ionity.co.za/contact.html)
-[Native-AI & MCP services](https://ionity.co.za/services.html#native-ai)
-
 04 · What we do
 
 ## Five pillars, twenty‑one services.
@@ -124,8 +121,6 @@ Meet clients and staff where they already chat — automated onboarding and supp
 - [AI Client & Staff Onboarding](https://ionity.co.za/contact.html?service=ai-onboarding)Fast digital intake, document verification, and guided staff setup.
 - [WhatsApp Business & Chat Automation](https://ionity.co.za/contact.html?service=whatsapp-channels)24/7 WhatsApp assistants for bookings, support, alerts, and leads.
 - [Omnichannel & Messaging Integrations](https://ionity.co.za/contact.html?service=omnichannel)Unified email, chat, web, and SMS connected into one workflow.
-
-[Explore all twenty-one services](https://ionity.co.za/services.html)
 
 05 · The disciplines
 

@@ -684,8 +684,8 @@ main > section { scroll-margin-top: calc(var(--nav-h) + var(--crt-bezel)); }
 
 /* disciplines — live 3D mindmap (disciplines-graph.js) */
 .disc-stage { position:relative; width:100%; height:clamp(380px,52vw,560px); margin-top:1.4rem;
-  border:1px solid var(--line); border-radius:var(--radius); overflow:hidden; cursor:grab;
-  background:radial-gradient(circle at 50% 45%, rgba(0,121,227,.08), transparent 72%); touch-action:pan-y; }
+  border:0; border-radius:0; overflow:visible; cursor:grab;
+  background:transparent; touch-action:pan-y; }
 .disc-stage:active { cursor:grabbing; }
 #discCanvas { display:block; width:100%; height:100%; }
 /* the <ul> is a screen-reader / SEO / no-JS fallback — the canvas shows the labels */
@@ -2392,3 +2392,14 @@ canvas#aether-matrix {
     mix-blend-mode: normal;
   }
 }
+
+/* Disclaimers (footer + standalone page) */
+.foot-disclaimer { max-width:1040px; margin:1.1rem auto .4rem; padding:.85rem 1rem; border:1px solid rgba(255,255,255,.1); border-radius:12px; background:rgba(255,255,255,.03); font-size:.72rem; line-height:1.6; color:rgba(226,236,255,.82); text-align:left; }
+.foot-disclaimer p { margin:0; }
+.foot-disclaimer strong { color:#fff; }
+.foot-disclaimer a { color:var(--cyan, #22d3ee); text-decoration:underline; text-underline-offset:2px; }
+.disc-page h2 { margin-top:1.8rem; font-size:1.25rem; }
+.disc-page p, .disc-page li { font-size:.95rem; line-height:1.7; opacity:.9; }
+.disc-page ul { margin:.6rem 0 1rem 1.1rem; }
+.disc-page li { margin-bottom:.45rem; }
+.ion-answer { border-left:3px solid var(--cyan, #22d3ee); padding:1rem 1.25rem; background:rgba(0,210,255,.07); border-radius:0 14px 14px 0; font-size:1rem; line-height:1.65; margin:0 0 1.6rem; }
