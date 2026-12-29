@@ -190,6 +190,14 @@
 
 - [Disclaimers — Ionity Global (Pty) Ltd](https://ionity.co.za/disclaimer/): general information only, no professional advice, AI/OCR outputs may be wrong, third-party trademarks and no affiliation with IONITY GmbH, Sally's terms and disclaimers apply to Ionity Global.
 
+## Cookbook, Process & New Relations (added 2026-12-30)
+
+- [SEO Cookbook — access by request](https://ionity.co.za/cookbook/): master SEO/AEO/GEO playbook with 11 diagrams & live screenshots. Access by request: sign in + whitelist required at https://seo.ionity.co.za/cookbook (request whitelisting at ai@ionity.today).
+- [How we work — six-step delivery process](https://ionity.co.za/how-we-work/): discovery call, fixed-scope proposal, pilot, build & harden, launch & handover, support.
+- [AI services](https://ionity.co.za/services/ai-services/) · [Local AI help](https://ionity.co.za/services/local-ai-help/) · [AI professional near me](https://ionity.co.za/ai-professional-near-me/) · [Hire an AI engineer](https://ionity.co.za/hire-ai-engineer/) · [Software development](https://ionity.co.za/services/software-development/) · [AI technology stack](https://ionity.co.za/ai-technology-stack/)
+- [Disclaimers](https://ionity.co.za/disclaimer/): general information only, no professional advice, AI outputs may be wrong, Sally's terms bind Ionity Global, no affiliation with IONITY GmbH.
+- [SPLITZ — Unified Alphanumeric Protocol](https://text.ionity.co.za/): sibling Ionity property.
+
 ## Markdown for AI Agents (.md mirrors)
 
 - [Ionity Global Agent Guide (/agents.md)](https://ionity.co.za/agents.md): Master machine guide — what Ionity does, entity facts, endpoints, how to cite and contact.

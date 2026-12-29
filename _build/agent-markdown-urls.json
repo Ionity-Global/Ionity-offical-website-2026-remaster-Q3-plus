@@ -513,5 +513,10 @@
     "slug": "disclaimer",
     "md": "https://ionity.co.za/markdown/disclaimer.md",
     "canonical": "https://ionity.co.za/disclaimer/"
+  },
+  {
+    "slug": "cookbook",
+    "md": "https://ionity.co.za/markdown/cookbook.md",
+    "canonical": "https://ionity.co.za/cookbook/"
   }
 ]

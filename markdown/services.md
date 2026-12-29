@@ -101,6 +101,20 @@ Pillar 08 · AI Services & Stack
 [### AI Technology Stack The Ionity Global AI technology stack explained: frontier and open-weight models, MCP servers, RAG and vector search, AI agents, Ollama/llama.cpp/vLLM local LLMs, Cloudflare Workers, Firebase, Google Cloud africa-south1, edge AI hardware, OAuth 2.1 and POPIA-aware governance..](https://ionity.co.za/ai-technology-stack/)
 [### How We Work Our six-step delivery process: free discovery call, fixed-scope proposal, measured pilot, secure build, launch and handover, then optional support.](https://ionity.co.za/how-we-work/)
 
+Resource · SEO Cookbook · Access by request
+
+## The Ionity SEO Cookbook — for whitelisted clients & partners
+
+The master SEO, AEO, GEO, directory and zero-mutation automation playbook is now part of our services. It packs the 8-Stage Autopilot, the discovery layer across all 23 Ionity hosts, the MCP hub, the AEO visibility loop, CI/CD + IndexNow, our six-step delivery process and 11 diagrams & live screenshots into one protected reference.
+
+**Access is by request only.** You need to sign in and be on the whitelist before the cookbook opens — unauthenticated visitors only see the access page.
+
+[Open the SEO Cookbook page →](https://ionity.co.za/cookbook/)
+[Request access →](mailto:ai@ionity.today?subject=SEO%20Cookbook%20access%20request&body=Please%20whitelist%20my%20account%20for%20the%20Ionity%20Global%20SEO%20Cookbook.%0A%0AAccount%20email%3A%20%0ACompany%20%2F%20role%3A%20%0A)
+[Member sign-in](https://seo.ionity.co.za/cookbook)
+
+[🔒 Login + whitelist required ### SEO Cookbook — Master Playbook 8-Stage Autopilot Discovery layer MCP hub AEO loop CI/CD + IndexNow 11 diagrams Request access at ai@ionity.today with your account email; once whitelisted, sign in at seo.ionity.co.za/cookbook .](https://ionity.co.za/cookbook/)
+
 ---
 
 _Canonical HTML page: https://ionity.co.za/services/ · Agent guide: https://ionity.co.za/agents.md · Markdown directory: https://ionity.co.za/markdown/index.md_

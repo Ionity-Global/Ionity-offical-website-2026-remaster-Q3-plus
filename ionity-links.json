@@ -2,8 +2,8 @@
   "meta": {
     "title": "Ionity Global - Official Links & Identity Assets",
     "document_id": "DOC-2026-07-001",
-    "version": "1.1",
-    "updated": "2026-12-24",
+    "version": "1.2",
+    "updated": "2026-12-30",
     "timezone": "UTC+2 (SAST)",
     "classification": "PUBLIC",
     "author": "Johan Wilhelm van Antwerp",
@@ -55,7 +55,18 @@
     "wordpress": "https://ionityearth.wordpress.com",
     "wordpress_base64_logo": "https://ionityearth.wordpress.com/base64",
     "legacy_maintenance": "http://antwerpdesigns.com",
-    "three_d_scanning": "https://ionity.co.za/3dscan/"
+    "three_d_scanning": "https://ionity.co.za/3dscan/",
+    "ai_services": "https://ionity.co.za/services/ai-services/",
+    "local_ai_help": "https://ionity.co.za/services/local-ai-help/",
+    "ai_professional_near_me": "https://ionity.co.za/ai-professional-near-me/",
+    "hire_ai_engineer": "https://ionity.co.za/hire-ai-engineer/",
+    "software_development": "https://ionity.co.za/services/software-development/",
+    "ai_technology_stack": "https://ionity.co.za/ai-technology-stack/",
+    "how_we_work": "https://ionity.co.za/how-we-work/",
+    "disclaimer": "https://ionity.co.za/disclaimer/",
+    "seo_cookbook": "https://ionity.co.za/cookbook/",
+    "seo_cookbook_gated": "https://seo.ionity.co.za/cookbook",
+    "splitz_text_protocol": "https://text.ionity.co.za/"
   },
   "youtube": {
     "channel_handle": "https://www.youtube.com/@Ionityglobal",
